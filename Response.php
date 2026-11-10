@@ -12,19 +12,44 @@ class Response
         public int $StatusCode = 200,
         public array $Headers = ['content-type' => 'text/plain; charset=UTF-8'],
     ) {
-        if ($StatusCode < 100 || $StatusCode > 599) { throw new \InvalidArgumentException('Invalid HTTP status.'); }
-        foreach ($Headers as $Name => $Value) {
-            if (!is_string($Name) || !is_string($Value) || str_contains($Name, "\r") || str_contains($Name, "\n")
-                || str_contains($Value, "\r") || str_contains($Value, "\n")) {
-                throw new \InvalidArgumentException('Invalid response header.');
-            }
+        if ($StatusCode < 100 || $StatusCode > 599) {
+            throw new \InvalidArgumentException('Invalid HTTP status.');
         }
+        foreach ($Headers as $Name => $Value) { self::AssertHeader($Name, $Value); }
+    }
+
+    public function Header(string $Name, ?string $Default = null): ?string
+    {
+        foreach ($this->Headers as $Header => $Value) {
+            if (strcasecmp($Name, $Header) === 0) { return $Value; }
+        }
+        return $Default;
+    }
+
+    /** Returns an independent response with a validated header. */
+    public function WithHeader(string $Name, string $Value): static
+    {
+        self::AssertHeader($Name, $Value);
+        $New = clone $this;
+        foreach (array_keys($New->Headers) as $ExistingName) {
+            if (strcasecmp($ExistingName, $Name) === 0) { unset($New->Headers[$ExistingName]); }
+        }
+        $New->Headers[strtolower($Name)] = $Value;
+        return $New;
     }
 
     public function Send(): void
     {
         http_response_code($this->StatusCode);
         foreach ($this->Headers as $Name => $Value) { header($Name . ': ' . $Value); }
-        echo $this->Content;
+        if ($this->StatusCode !== 204 && $this->StatusCode !== 304) { echo $this->Content; }
+    }
+
+    private static function AssertHeader(mixed $Name, mixed $Value): void
+    {
+        if (!is_string($Name) || $Name === '' || !preg_match("/\\A[!#$%&'*+.^_`|~0-9A-Za-z-]+\\z/D", $Name)
+            || !is_string($Value) || str_contains($Value, "\r") || str_contains($Value, "\n")) {
+            throw new \InvalidArgumentException('Invalid response header.');
+        }
     }
 }

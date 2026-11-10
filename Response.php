@@ -6,6 +6,9 @@ namespace GalacticShrine\Ender\HttpFoundation;
 
 class Response
 {
+    /** @var list<Cookie> Multiple Set-Cookie headers must be sent separately. */
+    public array $Cookies = [];
+
     /** @param array<string,string> $Headers */
     public function __construct(
         public string $Content = '',
@@ -38,10 +41,20 @@ class Response
         return $New;
     }
 
+    public function WithCookie(Cookie $Cookie): static
+    {
+        $New = clone $this;
+        $New->Cookies = array_values(array_filter($New->Cookies,
+            static fn (Cookie $Existing): bool => $Existing->Name !== $Cookie->Name));
+        $New->Cookies[] = $Cookie;
+        return $New;
+    }
+
     public function Send(): void
     {
         http_response_code($this->StatusCode);
         foreach ($this->Headers as $Name => $Value) { header($Name . ': ' . $Value); }
+        foreach ($this->Cookies as $Cookie) { header('Set-Cookie: ' . $Cookie->ToHeaderValue(), false); }
         if ($this->StatusCode !== 204 && $this->StatusCode !== 304) { echo $this->Content; }
     }
 

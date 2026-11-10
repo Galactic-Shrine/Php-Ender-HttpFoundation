@@ -16,6 +16,7 @@ final readonly class Request
         public array $Headers = [],
         public string $Body = '',
         public array $Query = [],
+        public array $Attributes = [],
     ) {
         if ($Method === '' || $Path === '' || $Path[0] !== '/') {
             throw new \InvalidArgumentException('Invalid HTTP request method or path.');
@@ -59,6 +60,42 @@ final readonly class Request
     public function QueryParameter(string $Name, mixed $Default = null): mixed
     {
         return $this->Query[$Name] ?? $Default;
+    }
+
+    /** Request attributes are server-side only, never derived from client headers. */
+    public function WithAttribute(string $Name, mixed $Value): self
+    {
+        if ($Name === '') { throw new \InvalidArgumentException('Attribute name cannot be empty.'); }
+        $Attributes = $this->Attributes;
+        $Attributes[$Name] = $Value;
+        return new self($this->Method, $this->Path, $this->Headers, $this->Body, $this->Query, $Attributes);
+    }
+
+    public function Attribute(string $Name, mixed $Default = null): mixed
+    {
+        return $this->Attributes[$Name] ?? $Default;
+    }
+
+    public function Cookie(string $Name): ?string
+    {
+        $Header = $this->Header('cookie');
+        if ($Header === null) { return null; }
+        foreach (explode(';', $Header) as $Part) {
+            $Pair = explode('=', trim($Part), 2);
+            if (count($Pair) === 2 && trim($Pair[0]) === $Name) {
+                return rawurldecode(trim($Pair[1]));
+            }
+        }
+        return null;
+    }
+
+    public function FormParameter(string $Name, mixed $Default = null): mixed
+    {
+        $Type = strtolower(trim(explode(';', $this->Header('content-type', ''), 2)[0]));
+        if ($Type !== 'application/x-www-form-urlencoded') { return $Default; }
+        $Values = [];
+        parse_str($this->Body, $Values);
+        return $Values[$Name] ?? $Default;
     }
 
     /** @return array<string,mixed>|list<mixed> */

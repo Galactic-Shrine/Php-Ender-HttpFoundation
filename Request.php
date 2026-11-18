@@ -46,7 +46,7 @@ final readonly class Request
         }
         $Body = file_get_contents('php://input');
         return new self($Method, is_string($Path) && $Path !== '' ? $Path : '/', $Headers,
-            $Body === false ? '' : $Body, $Query);
+            $Body === false ? '' : $Body, $Query, ['client_ip' => (string)($Server['REMOTE_ADDR'] ?? '')]);
     }
 
     public function Header(string $Name, ?string $Default = null): ?string

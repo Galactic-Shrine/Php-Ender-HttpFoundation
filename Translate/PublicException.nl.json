@@ -1,0 +1,18 @@
+{
+  "ender.http.request_failed": "Verzoek mislukt",
+  "ender.http.access_denied": "Toegang geweigerd",
+  "ender.http.cookie_lifetime_invalid": "De cookielevensduur is ongeldig.",
+  "ender.http.cookie_name_or_path_invalid": "De cookienaam of -pad is ongeldig.",
+  "ender.http.cookie_policy_invalid": "Het cookiebeleid is ongeldig.",
+  "ender.http.cookie_security_invalid": "De cookie voldoet niet aan het vereiste beveiligingsbeleid.",
+  "ender.http.exception_status_invalid": "Een HTTP-foutstatus is vereist.",
+  "ender.http.problem_response_invalid": "Het foutantwoord vereist een HTTP-foutstatus en een titel.",
+  "ender.http.redirect_destination_invalid": "De bestemming omleiden is ongeldig.",
+  "ender.http.redirect_status_invalid": "De redirect status is ongeldig.",
+  "ender.http.request_attribute_required": "Een verzoek attribuutnaam is vereist.",
+  "ender.http.request_json_invalid": "De aanvraag-instantie bevat ongeldige JSON.",
+  "ender.http.request_json_structure": "De aangezochte instantie moet een JSON-object of -array zijn.",
+  "ender.http.request_target_invalid": "De aanvraagmethode of -pad is ongeldig.",
+  "ender.http.response_header_invalid": "Een antwoordkop is ongeldig.",
+  "ender.http.response_status_invalid": "De responsstatus is ongeldig."
+}

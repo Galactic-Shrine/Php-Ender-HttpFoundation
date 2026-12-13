@@ -1,0 +1,18 @@
+{
+  "ender.http.request_failed": "Permohonan iku gagal",
+  "ender.http.access_denied": "Aksesipun ditolak",
+  "ender.http.cookie_lifetime_invalid": "Cookie iku kekalahan.",
+  "ender.http.cookie_name_or_path_invalid": "Nama cookie utawa laluan iku tidak sah.",
+  "ender.http.cookie_policy_invalid": "Kebijakan cookies iku tidak sah.",
+  "ender.http.cookie_security_invalid": "Cookie iku tidak sesuai dengan kebijakan keamanan sing dituntut.",
+  "ender.http.exception_status_invalid": "Iki perlu status error HTTP.",
+  "ender.http.problem_response_invalid": "Jawaban error kudu status error HTTP lan judul.",
+  "ender.http.redirect_destination_invalid": "Destinasi redirect iku tidak sah.",
+  "ender.http.redirect_status_invalid": "Status redirect iku tidak sah.",
+  "ender.http.request_attribute_required": "A nama atribut permohonan diperlukan.",
+  "ender.http.request_json_invalid": "Kanthi permohonan ngandung JSON ora gagal.",
+  "ender.http.request_json_structure": "Badan permintaan kudu dadi objek JSON utawa array.",
+  "ender.http.request_target_invalid": "Metode utawa jalur permintaan iku tidak sah.",
+  "ender.http.response_header_invalid": "A respons header iku tidak sah.",
+  "ender.http.response_status_invalid": "Status respons iku tidak sah."
+}

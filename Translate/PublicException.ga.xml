@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Iarratas Failed</text>
+  <text key="ender.http.access_denied">Rochtain Diúscairt</text>
+  <text key="ender.http.cookie_lifetime_invalid">Tá saol an fhianáin neamhbhailí.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">Tá an t-ainm fianán nó an cosán neamhbhailí.</text>
+  <text key="ender.http.cookie_policy_invalid">Tá an polasaí fianán neamhbhailí.</text>
+  <text key="ender.http.cookie_security_invalid">Ní chomhlíonann an fianán an beartas slándála is gá.</text>
+  <text key="ender.http.exception_status_invalid">Tá gá le stádas earráide HTTP.</text>
+  <text key="ender.http.problem_response_invalid">Éilíonn an freagra earráid stádas earráide HTTP agus teideal.</text>
+  <text key="ender.http.redirect_destination_invalid">Is é an ceann scríbe atreorú neamhbhailí.</text>
+  <text key="ender.http.redirect_status_invalid">Tá an stádas atreorú neamhbhailí.</text>
+  <text key="ender.http.request_attribute_required">Tá ainm tréith iarraidh ag teastáil.</text>
+  <text key="ender.http.request_json_invalid">Tá JSON neamhbhailí sa chomhlacht iarrata.</text>
+  <text key="ender.http.request_json_structure">Ní mór don chomhlacht iarrata a bheith ina rud JSON nó eagar.</text>
+  <text key="ender.http.request_target_invalid">Tá an modh nó an cosán a iarraidh neamhbhailí.</text>
+  <text key="ender.http.response_header_invalid">Tá header freagartha neamhbhailí.</text>
+  <text key="ender.http.response_status_invalid">Tá an stádas freagartha neamhbhailí.</text>
+</translations>

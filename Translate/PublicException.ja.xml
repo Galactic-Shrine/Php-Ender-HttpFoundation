@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">失敗したリクエスト</text>
+  <text key="ender.http.access_denied">アクセス 拒否</text>
+  <text key="ender.http.cookie_lifetime_invalid">クッキーの寿命は無効です。</text>
+  <text key="ender.http.cookie_name_or_path_invalid">クッキー名またはパスが無効です。</text>
+  <text key="ender.http.cookie_policy_invalid">クッキーポリシーは無効です。</text>
+  <text key="ender.http.cookie_security_invalid">クッキーは、必要なセキュリティポリシーを満たしていません。</text>
+  <text key="ender.http.exception_status_invalid">HTTP エラーステータスが必要です。</text>
+  <text key="ender.http.problem_response_invalid">エラー応答には、HTTP エラーステータスとタイトルが必要です。</text>
+  <text key="ender.http.redirect_destination_invalid">リダイレクト先は無効です。</text>
+  <text key="ender.http.redirect_status_invalid">リダイレクトステータスが無効です。</text>
+  <text key="ender.http.request_attribute_required">属性のリクエストは必須です。</text>
+  <text key="ender.http.request_json_invalid">ボディは無効なJSONを要求します。</text>
+  <text key="ender.http.request_json_structure">ボディは JSON オブジェクトまたは配列でなければなりません。</text>
+  <text key="ender.http.request_target_invalid">メソッドまたはパスは無効です。</text>
+  <text key="ender.http.response_header_invalid">応答ヘッダーは無効です。</text>
+  <text key="ender.http.response_status_invalid">応答状態が無効です。</text>
+</translations>

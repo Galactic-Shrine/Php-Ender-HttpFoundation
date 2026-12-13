@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Petu al Failed</text>
+  <text key="ender.http.access_denied">Aliro Denied</text>
+  <text key="ender.http.cookie_lifetime_invalid">La fosaĵvivo estas malvalida.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">La kuketo nomo aŭ pado estas malvalidaj.</text>
+  <text key="ender.http.cookie_policy_invalid">La kuketo politiko estas malvalida.</text>
+  <text key="ender.http.cookie_security_invalid">La kuketo ne renkontas la postulatan sekurecpolitikon.</text>
+  <text key="ender.http.exception_status_invalid">HTTP-erarostatuso estas postulata.</text>
+  <text key="ender.http.problem_response_invalid">La erarrespondo postulas HTTP-erarostatuson kaj titolon.</text>
+  <text key="ender.http.redirect_destination_invalid">La redirekta celloko estas malvalida.</text>
+  <text key="ender.http.redirect_status_invalid">La religostatuso estas malvalida.</text>
+  <text key="ender.http.request_attribute_required">Peta atributnomo estas postulata.</text>
+  <text key="ender.http.request_json_invalid">La peto-korpo enhavas malvalidan JSON.</text>
+  <text key="ender.http.request_json_structure">La petkorpo devas esti JSON objekto aŭ aro.</text>
+  <text key="ender.http.request_target_invalid">La metodo aŭ vojo estas malvalida.</text>
+  <text key="ender.http.response_header_invalid">Respondeca titolo estas malvalida.</text>
+  <text key="ender.http.response_status_invalid">La respondstatuso estas malvalida.</text>
+</translations>

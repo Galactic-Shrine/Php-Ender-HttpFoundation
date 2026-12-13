@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Imikhiqizo Letihlobene</text>
+  <text key="ender.http.access_denied">inguqulelo</text>
+  <text key="ender.http.cookie_lifetime_invalid">I-cookie kuyinto lokushisa.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">Iwebhusayithi ye-cookie ye-cookie ye-cookie ye-cookie ye-cookie ye-cookie ye-cookie ye-cookie ye-cookie ye-cookie ye-cookie.</text>
+  <text key="ender.http.cookie_policy_invalid">Iwebhusayithi ye-cookie isikhumba.</text>
+  <text key="ender.http.cookie_security_invalid">Kuhlolwe kulungile nge-Safety Policy.</text>
+  <text key="ender.http.exception_status_invalid">Ngena ngemvume nge-HTTP.</text>
+  <text key="ender.http.problem_response_invalid">Ukubonisa yonke imiphumela imiphumela imiphumela imiphumela imiphumela.</text>
+  <text key="ender.http.redirect_destination_invalid">Ukubonisa yonke imiphumela.</text>
+  <text key="ender.http.redirect_status_invalid">Ngena ngemvume nge-Status ye-Redirect.</text>
+  <text key="ender.http.request_attribute_required">Umhlahlandlela umhlahlandlela umhlahlandlela.</text>
+  <text key="ender.http.request_json_invalid">Kuhlolwe kulungile nge JSON-SE.</text>
+  <text key="ender.http.request_json_structure">Iwebhusayithi ye-JSON ayikeza noma iwebhusayithi ye-JSON.</text>
+  <text key="ender.http.request_target_invalid">Ukulungiswa kwe-methode noma kwe-way isikhumba.</text>
+  <text key="ender.http.response_header_invalid">Iwebhusayithi yewebhusayithi yewebhusayithi yewebhusayithi yewebhusayithi yewebhusayithi</text>
+  <text key="ender.http.response_status_invalid">Uhlobo lokukhipha lokukhipha.</text>
+</translations>

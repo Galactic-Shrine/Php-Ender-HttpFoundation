@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="oc" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.http.request_failed" xml:space="preserve"><source>Request Failed</source><target>La peticion es fallida</target></trans-unit>
+      <trans-unit id="ender.http.access_denied" xml:space="preserve"><source>Access Denied</source><target>Accés negat</target></trans-unit>
+      <trans-unit id="ender.http.cookie_lifetime_invalid" xml:space="preserve"><source>The cookie lifetime is invalid.</source><target>La vida de la cookie es invalida.</target></trans-unit>
+      <trans-unit id="ender.http.cookie_name_or_path_invalid" xml:space="preserve"><source>The cookie name or path is invalid.</source><target>Lo nom o la ruta de la cookie es invalida.</target></trans-unit>
+      <trans-unit id="ender.http.cookie_policy_invalid" xml:space="preserve"><source>The cookie policy is invalid.</source><target>La politica de cookies es invalida.</target></trans-unit>
+      <trans-unit id="ender.http.cookie_security_invalid" xml:space="preserve"><source>The cookie does not meet the required security policy.</source><target>Lo cookie se complèt pas la politica de seguretat exigida.</target></trans-unit>
+      <trans-unit id="ender.http.exception_status_invalid" xml:space="preserve"><source>An HTTP error status is required.</source><target>Es necessari un estat d&#x27;error HTTP.</target></trans-unit>
+      <trans-unit id="ender.http.problem_response_invalid" xml:space="preserve"><source>The error response requires an HTTP error status and a title.</source><target>La responsa d&#x27;errors requere un estat d&#x27;errors HTTP e un títol.</target></trans-unit>
+      <trans-unit id="ender.http.redirect_destination_invalid" xml:space="preserve"><source>The redirect destination is invalid.</source><target>Lo destinatari de la redirecion es invalida.</target></trans-unit>
+      <trans-unit id="ender.http.redirect_status_invalid" xml:space="preserve"><source>The redirect status is invalid.</source><target>Lo estat de redirect es invalid.</target></trans-unit>
+      <trans-unit id="ender.http.request_attribute_required" xml:space="preserve"><source>A request attribute name is required.</source><target>Se pòt demandar un nom d&#x27;atribut.</target></trans-unit>
+      <trans-unit id="ender.http.request_json_invalid" xml:space="preserve"><source>The request body contains invalid JSON.</source><target>L&#x27;òrdre de peticion contenguèt una JSON invalida.</target></trans-unit>
+      <trans-unit id="ender.http.request_json_structure" xml:space="preserve"><source>The request body must be a JSON object or array.</source><target>L&#x27;òrdre de demandas pòt èsser un objecte JSON o un array.</target></trans-unit>
+      <trans-unit id="ender.http.request_target_invalid" xml:space="preserve"><source>The request method or path is invalid.</source><target>Lo mètode o la rota de la demanda es invalida.</target></trans-unit>
+      <trans-unit id="ender.http.response_header_invalid" xml:space="preserve"><source>A response header is invalid.</source><target>Una responsa qu&#x27;ei inexistenta.</target></trans-unit>
+      <trans-unit id="ender.http.response_status_invalid" xml:space="preserve"><source>The response status is invalid.</source><target>Lo estat de responsa es inexistent.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

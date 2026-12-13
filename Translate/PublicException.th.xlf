@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="th" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.http.request_failed" xml:space="preserve"><source>Request Failed</source><target>การร้องขอล้มเหลว</target></trans-unit>
+      <trans-unit id="ender.http.access_denied" xml:space="preserve"><source>Access Denied</source><target>ถูกปฏิเสธการเข้าใช้งาน</target></trans-unit>
+      <trans-unit id="ender.http.cookie_lifetime_invalid" xml:space="preserve"><source>The cookie lifetime is invalid.</source><target>ช่วงชีวิตของคุกกี้นั้นไม่ถูกต้อง</target></trans-unit>
+      <trans-unit id="ender.http.cookie_name_or_path_invalid" xml:space="preserve"><source>The cookie name or path is invalid.</source><target>ชื่อหรือพาธของคุกกี้ไม่ถูกต้อง</target></trans-unit>
+      <trans-unit id="ender.http.cookie_policy_invalid" xml:space="preserve"><source>The cookie policy is invalid.</source><target>ข้อกําหนดของคุกกี้ไม่ถูกต้อง</target></trans-unit>
+      <trans-unit id="ender.http.cookie_security_invalid" xml:space="preserve"><source>The cookie does not meet the required security policy.</source><target>คุกกี้ไม่ตรงกับนโยบายรักษาความปลอดภัยที่ต้องการ</target></trans-unit>
+      <trans-unit id="ender.http.exception_status_invalid" xml:space="preserve"><source>An HTTP error status is required.</source><target>ต้องการสถานะข้อผิดพลาดของ HTTP</target></trans-unit>
+      <trans-unit id="ender.http.problem_response_invalid" xml:space="preserve"><source>The error response requires an HTTP error status and a title.</source><target>การตอบสนองผิดพลาดต้องการสถานะข้อผิดพลาด HTTP และชื่อ</target></trans-unit>
+      <trans-unit id="ender.http.redirect_destination_invalid" xml:space="preserve"><source>The redirect destination is invalid.</source><target>จุดหมายปลายทางไม่ถูกต้อง</target></trans-unit>
+      <trans-unit id="ender.http.redirect_status_invalid" xml:space="preserve"><source>The redirect status is invalid.</source><target>สถานะการเปลี่ยนเส้นทางไม่ถูกต้อง</target></trans-unit>
+      <trans-unit id="ender.http.request_attribute_required" xml:space="preserve"><source>A request attribute name is required.</source><target>ต้องการชื่อแอททริบิวต์ที่ต้องการ</target></trans-unit>
+      <trans-unit id="ender.http.request_json_invalid" xml:space="preserve"><source>The request body contains invalid JSON.</source><target>ร่างที่ร้องขอนั้น มี Json ที่ใช้ไม่ได้</target></trans-unit>
+      <trans-unit id="ender.http.request_json_structure" xml:space="preserve"><source>The request body must be a JSON object or array.</source><target>ร่างที่ร้องขอต้องเป็น Json วัตถุหรืออาร์เรย์</target></trans-unit>
+      <trans-unit id="ender.http.request_target_invalid" xml:space="preserve"><source>The request method or path is invalid.</source><target>วิธีการหรือพาธที่ต้องการไม่ถูกต้อง</target></trans-unit>
+      <trans-unit id="ender.http.response_header_invalid" xml:space="preserve"><source>A response header is invalid.</source><target>หัวจดหมายสําหรับตอบกลับไม่ถูกต้อง</target></trans-unit>
+      <trans-unit id="ender.http.response_status_invalid" xml:space="preserve"><source>The response status is invalid.</source><target>สถานะการตอบกลับไม่ถูกต้อง</target></trans-unit>
+    </body>
+  </file>
+</xliff>

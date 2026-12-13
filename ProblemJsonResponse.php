@@ -4,6 +4,8 @@ declare(strict_types=1);
 
 namespace GalacticShrine\Ender\HttpFoundation;
 
+use GalacticShrine\Translation\Contracts\ExceptionMessages;
+
 /** Minimal RFC 9457 problem details response; do not expose internal stack traces. */
 final class ProblemJsonResponse extends Response
 {
@@ -15,7 +17,10 @@ final class ProblemJsonResponse extends Response
         ?string $Instance = null,
     ) {
         if ($StatusCode < 400 || $StatusCode > 599 || $Title === '') {
-            throw new \InvalidArgumentException('Problem response needs an HTTP error code and a title.');
+            throw ExceptionMessages::Attach(
+                new \InvalidArgumentException('Problem response needs an HTTP error code and a title.'),
+                'ender.http.problem_response_invalid',
+            );
         }
         $Data = ['type' => $Type, 'title' => $Title, 'status' => $StatusCode];
         if ($Detail !== null) { $Data['detail'] = $Detail; }

@@ -1,0 +1,18 @@
+{
+  "ender.http.request_failed": "Maombi ya kushindwa",
+  "ender.http.access_denied": "Upatikanaji wa Kukataliwa",
+  "ender.http.cookie_lifetime_invalid": "Maisha ya cookies ni bure.",
+  "ender.http.cookie_name_or_path_invalid": "Jina la kidakuzi au njia ni batili.",
+  "ender.http.cookie_policy_invalid": "Sera ya kilimo ni batili.",
+  "ender.http.cookie_security_invalid": "Sera ya faragha haikidhi mahitaji ya sera ya usalama.",
+  "ender.http.exception_status_invalid": "Hali ya makosa ya HTTP inahitajika.",
+  "ender.http.problem_response_invalid": "Jibu la kosa linahitaji hali ya makosa ya HTTP na jina.",
+  "ender.http.redirect_destination_invalid": "Njia ya kurudi ni batili.",
+  "ender.http.redirect_status_invalid": "Hali ya kurudiwa ni batili.",
+  "ender.http.request_attribute_required": "Maombi ya jina la kikoa inahitajika.",
+  "ender.http.request_json_invalid": "Mwili wa mtuhumiwa huyo ulikutwa na JSON.",
+  "ender.http.request_json_structure": "Mwili wa maombi lazima uwe chombo cha JSON au safu.",
+  "ender.http.request_target_invalid": "Njia ya maombi au njia ni batili.",
+  "ender.http.response_header_invalid": "Majibu ya kichwa ni batili.",
+  "ender.http.response_status_invalid": "Hali ya majibu ni batili."
+}

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="my" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.http.request_failed" xml:space="preserve"><source>Request Failed</source><target>အဆိုပါ ပြန်ကြားချက်</target></trans-unit>
+      <trans-unit id="ender.http.access_denied" xml:space="preserve"><source>Access Denied</source><target>အဆိုပါ Access ကို</target></trans-unit>
+      <trans-unit id="ender.http.cookie_lifetime_invalid" xml:space="preserve"><source>The cookie lifetime is invalid.</source><target>အဆိုပါ cookie ကိုအဘယ်သူမျှမအဘယ်သူမျှမအဘယ်သူမျှမအဘယ်သူမျှမအဘယ်သူမျှမအဘယ်သူမျှမ</target></trans-unit>
+      <trans-unit id="ender.http.cookie_name_or_path_invalid" xml:space="preserve"><source>The cookie name or path is invalid.</source><target>အဆိုပါ cookie name ကို သို့မဟုတ် route ကို invalid ဖြစ်ပါသည်.</target></trans-unit>
+      <trans-unit id="ender.http.cookie_policy_invalid" xml:space="preserve"><source>The cookie policy is invalid.</source><target>အဆိုပါ Cookie Policy ကိုအဆိုပါ invalid ဖြစ်ပါသည်.</target></trans-unit>
+      <trans-unit id="ender.http.cookie_security_invalid" xml:space="preserve"><source>The cookie does not meet the required security policy.</source><target>အဆိုပါ cookie ကိုအလိုအပ်သောအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြား</target></trans-unit>
+      <trans-unit id="ender.http.exception_status_invalid" xml:space="preserve"><source>An HTTP error status is required.</source><target>အဆိုပါ HTTP error status ကိုအလိုအပ်ပါသည်။</target></trans-unit>
+      <trans-unit id="ender.http.problem_response_invalid" xml:space="preserve"><source>The error response requires an HTTP error status and a title.</source><target>အဆိုပါ error response ကို HTTP error status ကိုနှင့် Title ကိုကိုလိုအပ်ပါသည်။</target></trans-unit>
+      <trans-unit id="ender.http.redirect_destination_invalid" xml:space="preserve"><source>The redirect destination is invalid.</source><target>အဆိုပါ redirect destination ကို invalid ဖြစ်ပါသည်.</target></trans-unit>
+      <trans-unit id="ender.http.redirect_status_invalid" xml:space="preserve"><source>The redirect status is invalid.</source><target>အဆိုပါ redirect status ကို invalid ဖြစ်ပါသည်.</target></trans-unit>
+      <trans-unit id="ender.http.request_attribute_required" xml:space="preserve"><source>A request attribute name is required.</source><target>အဆိုပါ Application Attribute Name အဆိုပါ Application Attribute Name အဆိုပါ Application Attribute Name အဆိုပါ Application Attribute Name အဆိုပါ Application Attribute Name အဆိုပါ Application Attribute Name အဆိုပါ Application Attribute Name အဆိုပါ Application</target></trans-unit>
+      <trans-unit id="ender.http.request_json_invalid" xml:space="preserve"><source>The request body contains invalid JSON.</source><target>အဆိုပါ JSON အဆိုပါ JSON အဆိုပါ JSON အဆိုပါ JSON အဆိုပါ JSON အဆိုပါ JSON အဆိုပါ JSON အဆိုပါ</target></trans-unit>
+      <trans-unit id="ender.http.request_json_structure" xml:space="preserve"><source>The request body must be a JSON object or array.</source><target>အဆိုပါ Request Body ကို JSON အဆိုပါ Object သို့မဟုတ် Array ကိုဖြစ်ပါသည်.</target></trans-unit>
+      <trans-unit id="ender.http.request_target_invalid" xml:space="preserve"><source>The request method or path is invalid.</source><target>သို့မဟုတ် သို့မဟုတ် သို့မဟုတ် သို့မဟုတ် သို့မဟုတ် သို့မဟုတ် သို့မဟုတ် သို့မဟုတ် သို့မဟုတ် သို့မဟုတ်</target></trans-unit>
+      <trans-unit id="ender.http.response_header_invalid" xml:space="preserve"><source>A response header is invalid.</source><target>အဆိုပါ Reply Header ကို invalid ဖြစ်ပါသည်။</target></trans-unit>
+      <trans-unit id="ender.http.response_status_invalid" xml:space="preserve"><source>The response status is invalid.</source><target>အဆိုပါ respons status ကို invalid ဖြစ်ပါသည်.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

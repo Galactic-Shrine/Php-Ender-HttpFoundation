@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Pedido Falhou</text>
+  <text key="ender.http.access_denied">Acesso Negado</text>
+  <text key="ender.http.cookie_lifetime_invalid">O tempo de vida do cookie é inválido.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">O nome ou caminho do cookie é inválido.</text>
+  <text key="ender.http.cookie_policy_invalid">A política de cookies é inválida.</text>
+  <text key="ender.http.cookie_security_invalid">O cookie não atende à política de segurança exigida.</text>
+  <text key="ender.http.exception_status_invalid">É necessário um estado de erro HTTP.</text>
+  <text key="ender.http.problem_response_invalid">A resposta de erro requer um estado de erro HTTP e um título.</text>
+  <text key="ender.http.redirect_destination_invalid">O destino de redirecionamento é inválido.</text>
+  <text key="ender.http.redirect_status_invalid">O estado de redirecionamento é inválido.</text>
+  <text key="ender.http.request_attribute_required">É necessário um nome de atributo de requisição.</text>
+  <text key="ender.http.request_json_invalid">O corpo de solicitação contém JSON inválido.</text>
+  <text key="ender.http.request_json_structure">O corpo de solicitação deve ser um objeto ou array JSON.</text>
+  <text key="ender.http.request_target_invalid">O método ou caminho da requisição é inválido.</text>
+  <text key="ender.http.response_header_invalid">Um cabeçalho de resposta é inválido.</text>
+  <text key="ender.http.response_status_invalid">O estado de resposta é inválido.</text>
+</translations>

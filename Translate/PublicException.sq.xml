@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Kërkesa dështoi</text>
+  <text key="ender.http.access_denied">Nuk u lejua hyrja</text>
+  <text key="ender.http.cookie_lifetime_invalid">Jeta e biskotave është e pavlefshme.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">Emri apo shtegu është i pavlefshëm.</text>
+  <text key="ender.http.cookie_policy_invalid">Politika e biskotave është e pavlefshme.</text>
+  <text key="ender.http.cookie_security_invalid">Biskota nuk përmbush politikën e kërkuar të sigurisë.</text>
+  <text key="ender.http.exception_status_invalid">Nevoitet gjendja e një gabimi në HTTP.</text>
+  <text key="ender.http.problem_response_invalid">Përgjigja e gabimit kërkon një status gabimi HTTP dhe një titull.</text>
+  <text key="ender.http.redirect_destination_invalid">Destinacioni i ridrejtimit është i pavlefshëm.</text>
+  <text key="ender.http.redirect_status_invalid">Gjendja e ridrejtimit është e pavlefshme.</text>
+  <text key="ender.http.request_attribute_required">Nevoitet një emër për atributin.</text>
+  <text key="ender.http.request_json_invalid">Trupi i kërkesës përmban JSON të pavlefshëm.</text>
+  <text key="ender.http.request_json_structure">Trupi i kërkesës duhet të jetë një objekt apo grup.</text>
+  <text key="ender.http.request_target_invalid">Metoda ose shtegu i kërkesës është e pavlefshme.</text>
+  <text key="ender.http.response_header_invalid">Një titull është i pavlefshëm.</text>
+  <text key="ender.http.response_status_invalid">Gjendja e përgjigjes është e pavlefshme.</text>
+</translations>

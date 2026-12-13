@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Ang pagbabayad nagpadala</text>
+  <text key="ender.http.access_denied">Ang pag-aw sa negasyon</text>
+  <text key="ender.http.cookie_lifetime_invalid">Ang cookies mao ang kalibotan sa kalibotan.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">Ang cookie nga ngalan o lalong mao ang invalid.</text>
+  <text key="ender.http.cookie_policy_invalid">Ang Cookie Policy mao ang invalid.</text>
+  <text key="ender.http.cookie_security_invalid">Ang cookies wala miingon sa ang pag-usud nga politika sa pag-usud.</text>
+  <text key="ender.http.exception_status_invalid">Ang HTTP error status mao ang kinahanglan nga.</text>
+  <text key="ender.http.problem_response_invalid">Ang error response mao ang usa ka HTTP error status ug usa ka title.</text>
+  <text key="ender.http.redirect_destination_invalid">Ang redirect destination mao ang invalid.</text>
+  <text key="ender.http.redirect_status_invalid">Ang status sa redirect mao ang invalid.</text>
+  <text key="ender.http.request_attribute_required">Ang pag-awan sa pag-awan sa pag-awan sa pag-awan sa pag-awan.</text>
+  <text key="ender.http.request_json_invalid">Ang pag-an-an nga body mao ang usa ka invalid JSON.</text>
+  <text key="ender.http.request_json_structure">Ang demand body mao ang usa ka JSON object o array.</text>
+  <text key="ender.http.request_target_invalid">Ang methode o ang patay sa pagpatay mao ang invalid.</text>
+  <text key="ender.http.response_header_invalid">Ang usa ka respons header mao ang invalid.</text>
+  <text key="ender.http.response_status_invalid">Ang status sa pag-uuggan mao ang invalid.</text>
+</translations>

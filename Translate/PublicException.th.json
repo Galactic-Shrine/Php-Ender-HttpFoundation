@@ -1,0 +1,18 @@
+{
+  "ender.http.request_failed": "การร้องขอล้มเหลว",
+  "ender.http.access_denied": "ถูกปฏิเสธการเข้าใช้งาน",
+  "ender.http.cookie_lifetime_invalid": "ช่วงชีวิตของคุกกี้นั้นไม่ถูกต้อง",
+  "ender.http.cookie_name_or_path_invalid": "ชื่อหรือพาธของคุกกี้ไม่ถูกต้อง",
+  "ender.http.cookie_policy_invalid": "ข้อกําหนดของคุกกี้ไม่ถูกต้อง",
+  "ender.http.cookie_security_invalid": "คุกกี้ไม่ตรงกับนโยบายรักษาความปลอดภัยที่ต้องการ",
+  "ender.http.exception_status_invalid": "ต้องการสถานะข้อผิดพลาดของ HTTP",
+  "ender.http.problem_response_invalid": "การตอบสนองผิดพลาดต้องการสถานะข้อผิดพลาด HTTP และชื่อ",
+  "ender.http.redirect_destination_invalid": "จุดหมายปลายทางไม่ถูกต้อง",
+  "ender.http.redirect_status_invalid": "สถานะการเปลี่ยนเส้นทางไม่ถูกต้อง",
+  "ender.http.request_attribute_required": "ต้องการชื่อแอททริบิวต์ที่ต้องการ",
+  "ender.http.request_json_invalid": "ร่างที่ร้องขอนั้น มี Json ที่ใช้ไม่ได้",
+  "ender.http.request_json_structure": "ร่างที่ร้องขอต้องเป็น Json วัตถุหรืออาร์เรย์",
+  "ender.http.request_target_invalid": "วิธีการหรือพาธที่ต้องการไม่ถูกต้อง",
+  "ender.http.response_header_invalid": "หัวจดหมายสําหรับตอบกลับไม่ถูกต้อง",
+  "ender.http.response_status_invalid": "สถานะการตอบกลับไม่ถูกต้อง"
+}

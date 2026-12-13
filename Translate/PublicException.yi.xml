@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">נאכן נאכן נאכן נאכן</text>
+  <text key="ender.http.access_denied">נייַך נייַך</text>
+  <text key="ender.http.cookie_lifetime_invalid">דער קוקי איז אַ קוואלינט.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">דער שם או שביל איז אפקט.</text>
+  <text key="ender.http.cookie_policy_invalid">די קובייקט איז אפקטיבי.</text>
+  <text key="ender.http.cookie_security_invalid">די קובייקט איז לא עומד באקראן מדיניות אבטחה.</text>
+  <text key="ender.http.exception_status_invalid">אַ HTTP שגיאה סטאַטיע איז נדרש.</text>
+  <text key="ender.http.problem_response_invalid">די שגיאה ענטפער דורש אַ HTTP שגיאה מצב און אַ כותרת.</text>
+  <text key="ender.http.redirect_destination_invalid">דער דיקטע דיקטע אין פוגע.</text>
+  <text key="ender.http.redirect_status_invalid">די מעגדיט איז אפקט.</text>
+  <text key="ender.http.request_attribute_required">דעריבער איז דעריבער דעריבער.</text>
+  <text key="ender.http.request_json_invalid">דער טעלעפאָנירן אַלאַבלע JSON.</text>
+  <text key="ender.http.request_json_structure">די ביקוש גוף חייב להיות א JSON אובייקט או ראַרי.</text>
+  <text key="ender.http.request_target_invalid">דער שיטה או שביל איז אפקט.</text>
+  <text key="ender.http.response_header_invalid">די כותרת תגובה אין פוגע.</text>
+  <text key="ender.http.response_status_invalid">די ענטפער איז אין פאַנטפער.</text>
+</translations>

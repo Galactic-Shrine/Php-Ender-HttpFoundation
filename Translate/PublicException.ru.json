@@ -1,0 +1,18 @@
+{
+  "ender.http.request_failed": "Запрос провалился",
+  "ender.http.access_denied": "Доступ запрещен",
+  "ender.http.cookie_lifetime_invalid": "Срок службы печенья недействителен.",
+  "ender.http.cookie_name_or_path_invalid": "Имя или путь куки недействительны.",
+  "ender.http.cookie_policy_invalid": "Политика cookie является недействительной.",
+  "ender.http.cookie_security_invalid": "Файл cookie не соответствует требуемой политике безопасности.",
+  "ender.http.exception_status_invalid": "Требуется статус ошибки HTTP.",
+  "ender.http.problem_response_invalid": "Для ответа на ошибку требуется статус ошибки HTTP и заголовок.",
+  "ender.http.redirect_destination_invalid": "Пункт назначения перенаправления недействителен.",
+  "ender.http.redirect_status_invalid": "Статус перенаправления недействителен.",
+  "ender.http.request_attribute_required": "Требуется имя атрибута запроса.",
+  "ender.http.request_json_invalid": "Орган запроса содержит недействительный JSON.",
+  "ender.http.request_json_structure": "Орган запроса должен быть объектом или массивом JSON.",
+  "ender.http.request_target_invalid": "Метод или путь запроса недействительны.",
+  "ender.http.response_header_invalid": "Заголовок ответа недействителен.",
+  "ender.http.response_status_invalid": "Статус ответа является недействительным."
+}

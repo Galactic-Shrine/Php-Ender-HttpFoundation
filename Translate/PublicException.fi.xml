@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Pyyntö epäonnistui</text>
+  <text key="ender.http.access_denied">Pääsy evätty</text>
+  <text key="ender.http.cookie_lifetime_invalid">Evästeen käyttöikä on virheellinen.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">Evästeen nimi tai polku on virheellinen.</text>
+  <text key="ender.http.cookie_policy_invalid">Evästekäytäntö on virheellinen.</text>
+  <text key="ender.http.cookie_security_invalid">Eväste ei vastaa vaadittua turvallisuuskäytäntöä.</text>
+  <text key="ender.http.exception_status_invalid">HTTP- virhetila vaaditaan.</text>
+  <text key="ender.http.problem_response_invalid">Virhevastaus edellyttää HTTP- virhetilaa ja otsikkoa.</text>
+  <text key="ender.http.redirect_destination_invalid">Kohdistuskohde on virheellinen.</text>
+  <text key="ender.http.redirect_status_invalid">Uudelleenohjaustila on virheellinen.</text>
+  <text key="ender.http.request_attribute_required">Pyynnön attribuutin nimi vaaditaan.</text>
+  <text key="ender.http.request_json_invalid">Pyyntöelin sisältää pätemättömän JSON:n.</text>
+  <text key="ender.http.request_json_structure">Pyynnön esittävän elimen on oltava JSON-esine tai -matriisi.</text>
+  <text key="ender.http.request_target_invalid">Pyyntötapa tai -polku on virheellinen.</text>
+  <text key="ender.http.response_header_invalid">Vastausotsikko on virheellinen.</text>
+  <text key="ender.http.response_status_invalid">Vastaustila on virheellinen.</text>
+</translations>

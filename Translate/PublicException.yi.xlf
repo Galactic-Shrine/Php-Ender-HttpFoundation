@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="yi" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.http.request_failed" xml:space="preserve"><source>Request Failed</source><target>נאכן נאכן נאכן נאכן</target></trans-unit>
+      <trans-unit id="ender.http.access_denied" xml:space="preserve"><source>Access Denied</source><target>נייַך נייַך</target></trans-unit>
+      <trans-unit id="ender.http.cookie_lifetime_invalid" xml:space="preserve"><source>The cookie lifetime is invalid.</source><target>דער קוקי איז אַ קוואלינט.</target></trans-unit>
+      <trans-unit id="ender.http.cookie_name_or_path_invalid" xml:space="preserve"><source>The cookie name or path is invalid.</source><target>דער שם או שביל איז אפקט.</target></trans-unit>
+      <trans-unit id="ender.http.cookie_policy_invalid" xml:space="preserve"><source>The cookie policy is invalid.</source><target>די קובייקט איז אפקטיבי.</target></trans-unit>
+      <trans-unit id="ender.http.cookie_security_invalid" xml:space="preserve"><source>The cookie does not meet the required security policy.</source><target>די קובייקט איז לא עומד באקראן מדיניות אבטחה.</target></trans-unit>
+      <trans-unit id="ender.http.exception_status_invalid" xml:space="preserve"><source>An HTTP error status is required.</source><target>אַ HTTP שגיאה סטאַטיע איז נדרש.</target></trans-unit>
+      <trans-unit id="ender.http.problem_response_invalid" xml:space="preserve"><source>The error response requires an HTTP error status and a title.</source><target>די שגיאה ענטפער דורש אַ HTTP שגיאה מצב און אַ כותרת.</target></trans-unit>
+      <trans-unit id="ender.http.redirect_destination_invalid" xml:space="preserve"><source>The redirect destination is invalid.</source><target>דער דיקטע דיקטע אין פוגע.</target></trans-unit>
+      <trans-unit id="ender.http.redirect_status_invalid" xml:space="preserve"><source>The redirect status is invalid.</source><target>די מעגדיט איז אפקט.</target></trans-unit>
+      <trans-unit id="ender.http.request_attribute_required" xml:space="preserve"><source>A request attribute name is required.</source><target>דעריבער איז דעריבער דעריבער.</target></trans-unit>
+      <trans-unit id="ender.http.request_json_invalid" xml:space="preserve"><source>The request body contains invalid JSON.</source><target>דער טעלעפאָנירן אַלאַבלע JSON.</target></trans-unit>
+      <trans-unit id="ender.http.request_json_structure" xml:space="preserve"><source>The request body must be a JSON object or array.</source><target>די ביקוש גוף חייב להיות א JSON אובייקט או ראַרי.</target></trans-unit>
+      <trans-unit id="ender.http.request_target_invalid" xml:space="preserve"><source>The request method or path is invalid.</source><target>דער שיטה או שביל איז אפקט.</target></trans-unit>
+      <trans-unit id="ender.http.response_header_invalid" xml:space="preserve"><source>A response header is invalid.</source><target>די כותרת תגובה אין פוגע.</target></trans-unit>
+      <trans-unit id="ender.http.response_status_invalid" xml:space="preserve"><source>The response status is invalid.</source><target>די ענטפער איז אין פאַנטפער.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

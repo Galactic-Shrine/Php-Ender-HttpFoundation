@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Сураныч аткарылбай калды</text>
+  <text key="ender.http.access_denied">Колдонуудан баш тартуу</text>
+  <text key="ender.http.cookie_lifetime_invalid">Кукилердин өмүрү жараксыз.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">Кукилердин аталышы же жолу жараксыз.</text>
+  <text key="ender.http.cookie_policy_invalid">Куки саясаты жараксыз.</text>
+  <text key="ender.http.cookie_security_invalid">Куки талап кылынган коопсуздук саясатына жооп бербейт.</text>
+  <text key="ender.http.exception_status_invalid">HTTP ката статусу талап кылынат.</text>
+  <text key="ender.http.problem_response_invalid">Катага жооп берүү үчүн HTTP ката статусу жана аталышы талап кылынат.</text>
+  <text key="ender.http.redirect_destination_invalid">Башка багытка багыттоо жараксыз.</text>
+  <text key="ender.http.redirect_status_invalid">Башка жакка багыттоо статусу жараксыз.</text>
+  <text key="ender.http.request_attribute_required">Суранычтын атрибутунун аталышы талап кылынат.</text>
+  <text key="ender.http.request_json_invalid">Сураныч берүүчү органда жараксыз JSON бар.</text>
+  <text key="ender.http.request_json_structure">Сураныч берүүчү орган JSON объектиси же массиви болушу керек.</text>
+  <text key="ender.http.request_target_invalid">Суранычтын ыкмасы же жолу жараксыз.</text>
+  <text key="ender.http.response_header_invalid">Жооп берүүчү баш тамга жараксыз.</text>
+  <text key="ender.http.response_status_invalid">Жооп берүү статусу жараксыз.</text>
+</translations>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Permohonan iku gagal</text>
+  <text key="ender.http.access_denied">Aksesipun ditolak</text>
+  <text key="ender.http.cookie_lifetime_invalid">Cookie iku kekalahan.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">Nama cookie utawa laluan iku tidak sah.</text>
+  <text key="ender.http.cookie_policy_invalid">Kebijakan cookies iku tidak sah.</text>
+  <text key="ender.http.cookie_security_invalid">Cookie iku tidak sesuai dengan kebijakan keamanan sing dituntut.</text>
+  <text key="ender.http.exception_status_invalid">Iki perlu status error HTTP.</text>
+  <text key="ender.http.problem_response_invalid">Jawaban error kudu status error HTTP lan judul.</text>
+  <text key="ender.http.redirect_destination_invalid">Destinasi redirect iku tidak sah.</text>
+  <text key="ender.http.redirect_status_invalid">Status redirect iku tidak sah.</text>
+  <text key="ender.http.request_attribute_required">A nama atribut permohonan diperlukan.</text>
+  <text key="ender.http.request_json_invalid">Kanthi permohonan ngandung JSON ora gagal.</text>
+  <text key="ender.http.request_json_structure">Badan permintaan kudu dadi objek JSON utawa array.</text>
+  <text key="ender.http.request_target_invalid">Metode utawa jalur permintaan iku tidak sah.</text>
+  <text key="ender.http.response_header_invalid">A respons header iku tidak sah.</text>
+  <text key="ender.http.response_status_invalid">Status respons iku tidak sah.</text>
+</translations>

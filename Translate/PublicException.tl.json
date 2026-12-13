@@ -1,0 +1,18 @@
+{
+  "ender.http.request_failed": "Bigo ang Paghingi",
+  "ender.http.access_denied": "Isinumpa ang Access",
+  "ender.http.cookie_lifetime_invalid": "Ang habang - buhay ng cookie ay walang bisa.",
+  "ender.http.cookie_name_or_path_invalid": "Walang bisa ang pangalan o landas ng cookie.",
+  "ender.http.cookie_policy_invalid": "Ang patakarang cookie ay walang bisa.",
+  "ender.http.cookie_security_invalid": "Hindi natutugunan ng cookie ang kinakailangang patakarang panseguridad.",
+  "ender.http.exception_status_invalid": "Kailangan ang isang HTTP error status.",
+  "ender.http.problem_response_invalid": "Ang maling tugon ay nangangailangan ng katayuang pang-HTP error at isang titulo.",
+  "ender.http.redirect_destination_invalid": "Walang bisa ang lugar na iyon.",
+  "ender.http.redirect_status_invalid": "Walang bisa ang kalagayang redirect.",
+  "ender.http.request_attribute_required": "Kailangan ang isang kahilingang attribute.",
+  "ender.http.request_json_invalid": "Ang request body ay naglalaman ng imbalidong JSON.",
+  "ender.http.request_json_structure": "Ang hinihinging katawan ay dapat na isang JSON o array.",
+  "ender.http.request_target_invalid": "Ang paraan o landas ng paghiling ay hindi tanggap.",
+  "ender.http.response_header_invalid": "Ang isang headater ay walang bisa.",
+  "ender.http.response_status_invalid": "Ang kalagayan ng pagtugon ay walang bisa."
+}

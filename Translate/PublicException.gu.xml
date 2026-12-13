@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">વિકસાવ્યા વિકસાવ્યા</text>
+  <text key="ender.http.access_denied">access નક્કી</text>
+  <text key="ender.http.cookie_lifetime_invalid">Cookie Life અંદાજિત છે.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">cookie name or path is invalid. (એનઆરઆરઆરઆરઆરઆરઆરઆરઆરઆર)</text>
+  <text key="ender.http.cookie_policy_invalid">Cookie Policy એકાઉન્ટ છે.</text>
+  <text key="ender.http.cookie_security_invalid">Cookie પર જણાવી દઈએ કે આ સામાન્ય સામાન્ય સામાન્ય સામાન્ય સામાન્ય સામાન્ય સામાન્ય સામાન્ય સામાન્ય સામાન્ય સામાન્ય સામાન્ય સામાન્ય</text>
+  <text key="ender.http.exception_status_invalid">HTTP error status નક્કી કરવામાં આવે છે.</text>
+  <text key="ender.http.problem_response_invalid">HTTP error status અને title નો ઉપયોગ કરો.</text>
+  <text key="ender.http.redirect_destination_invalid">અત્યાર સુધીમાં અત્યાર સુધીની અત્યાર સુધીની અત્યાર સુધીની અત્યાર સુધીની અત્યાર સુધીની અત્યાર સુધીની અત્યાર સુધીની અત્યાર સુધીની અત્યાર સુધીની અત્યાર સુધીની અત્યાર સુધીની અત્યાર સુધીની અત્યાર સુધીની અત્યાર સુધીની અત્યાર સુધીની અત્યાર સુધીની.</text>
+  <text key="ender.http.redirect_status_invalid">આઇપીએલના આઇપીએલના આઇપીએલના આઇપીએલના આઇપીએલના આઇપીએલના આઇપીએલના આઇપીએલના આઇપીએલના આઇપીએલના આઇપીએલના આઇપીએલના આઇપીએલના આઇપીએલના આઇપીએલના આઇપીએલના આઇપીએલના આઇપીએલના આઇપીએલના આઇપીએલના આઇપીએલના આ</text>
+  <text key="ender.http.request_attribute_required">સપ્તાહમાં સપ્તાહમાં સપ્તાહમાં સપ્તાહમાં સપ્તાહમાં સપ્તાહમાં સપ્તાહમાં સપ્તાહમાં સપ્તાહમાં સપ્તાહમાં સપ્તાહમાં સપ્તાહમાં.</text>
+  <text key="ender.http.request_json_invalid">આ સંશોધનમાં JSON એકાઉન્ટ છે અને JSON એકાઉન્ટ છે.</text>
+  <text key="ender.http.request_json_structure">JSON કૉપિરાઇટ અથવા કૉપિરાઇટ કૉપિરાઇટ કૉપિરાઇટ છે.</text>
+  <text key="ender.http.request_target_invalid">આ રીતે કિંમત અને કિંમત કિંમત કિંમત કિંમત કિંમત કિંમત કિંમત કિંમત કિંમત છે.</text>
+  <text key="ender.http.response_header_invalid">Reply Headline એકાઉન્ટ છે, તે એકાઉન્ટ છે.</text>
+  <text key="ender.http.response_status_invalid">આ પ્રક્રિયામાં પ્રક્રિયાને અસરકારક બનાવી શકાય છે.</text>
+</translations>

@@ -1,0 +1,18 @@
+{
+  "ender.http.request_failed": "Pedido Falhou.",
+  "ender.http.access_denied": "Acesso negado.",
+  "ender.http.cookie_lifetime_invalid": "O tempo de vida do biscoito é inválido.",
+  "ender.http.cookie_name_or_path_invalid": "O nome do cookie ou caminho é inválido.",
+  "ender.http.cookie_policy_invalid": "A política de cookies é inválida.",
+  "ender.http.cookie_security_invalid": "O biscoito não atende à política de segurança necessária.",
+  "ender.http.exception_status_invalid": "Um estado de erro HTTP é necessário.",
+  "ender.http.problem_response_invalid": "A resposta de erro requer um status de erro HTTP e um título.",
+  "ender.http.redirect_destination_invalid": "O destino de redirecionamento é inválido.",
+  "ender.http.redirect_status_invalid": "O estado de redirecionamento é inválido.",
+  "ender.http.request_attribute_required": "Um atributo de pedido é necessário.",
+  "ender.http.request_json_invalid": "O corpo do pedido contém JSON inválido.",
+  "ender.http.request_json_structure": "O corpo de solicitação deve ser um objeto ou uma matriz JSON.",
+  "ender.http.request_target_invalid": "O método de solicitação ou caminho é inválido.",
+  "ender.http.response_header_invalid": "Um cabeçalho de resposta é inválido.",
+  "ender.http.response_status_invalid": "O estado de resposta é inválido."
+}

@@ -1,0 +1,18 @@
+{
+  "ender.http.request_failed": "Agbiruk iti",
+  "ender.http.access_denied": "Agbiruk iti",
+  "ender.http.cookie_lifetime_invalid": "Ti cookies ket inaramid iti kalidad.",
+  "ender.http.cookie_name_or_path_invalid": "Ti maysa a cookie ket maysa a cookie ket maysa a cookie.",
+  "ender.http.cookie_policy_invalid": "Ti politika ti cookies ket inaramidda.",
+  "ender.http.cookie_security_invalid": "Ti cookies ket agturong iti agturo nga politika ti seguridad.",
+  "ender.http.exception_status_invalid": "Agbiruk iti HTTP error status.",
+  "ender.http.problem_response_invalid": "Ti error response ket maysa a HTTP error status ket maysa a title.",
+  "ender.http.redirect_destination_invalid": "Ti redirect destination ket inaramid.",
+  "ender.http.redirect_status_invalid": "Ti redirect status ket inaramid.",
+  "ender.http.request_attribute_required": "Agtawenak idi iti maysa a nominal.",
+  "ender.http.request_json_invalid": "Agtawenak idi iti inaramid ni JSON.",
+  "ender.http.request_json_structure": "Ti maysa ket ti maysa ket ti maysa ket ti maysa ket ti maysa ket ti maysa ket ti maysa.",
+  "ender.http.request_target_invalid": "Ti meto o ti laluan ket inaramidda.",
+  "ender.http.response_header_invalid": "Agtawenak idi iti Invalid response.",
+  "ender.http.response_status_invalid": "Ti reaksion ket isu iti invalidity."
+}

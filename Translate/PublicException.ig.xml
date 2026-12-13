@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Ọnụ Ọnụ</text>
+  <text key="ender.http.access_denied">Ịkwụ ụgwọ ịkwụ ụgwọ</text>
+  <text key="ender.http.cookie_lifetime_invalid">The cookie elu ọsọ bụ na-anọgide.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">The cookie name or path is invalid. - N&#x27;ime ma ọ bụ n&#x27;ime ma ọ bụ n&#x27;ime ma ọ bụ n&#x27;ime ma ọ bụ n&#x27;ime.</text>
+  <text key="ender.http.cookie_policy_invalid">The Cookie Policy bụ na-agba.</text>
+  <text key="ender.http.cookie_security_invalid">The cookie ma ọ bụghị na-akpọ na-akpọ na-akpọ ikike.</text>
+  <text key="ender.http.exception_status_invalid">Ọ bụrụ na a HTTP error status bụ mkpa.</text>
+  <text key="ender.http.problem_response_invalid">The error response requires a HTTP error status na a title.</text>
+  <text key="ender.http.redirect_destination_invalid">The redirect destination na-akwụ ụgwọ.</text>
+  <text key="ender.http.redirect_status_invalid">The redirect status bụ ọgwụgwụ.</text>
+  <text key="ender.http.request_attribute_required">Ọ bụrụ na ị na-enye a na-enye a na-enye a na-enye a.</text>
+  <text key="ender.http.request_json_invalid">The request body na-akpọ JSON.</text>
+  <text key="ender.http.request_json_structure">The request body must be a JSON ihe ma ọ bụ array.</text>
+  <text key="ender.http.request_target_invalid">Ụdị ma ọ bụ usoro ma ọ bụ usoro ma ọ bụ usoro ma ọ bụ usoro ma ọ bụ.</text>
+  <text key="ender.http.response_header_invalid">N&#x27;ihi ya, a response header bụ nnukwu.</text>
+  <text key="ender.http.response_status_invalid">Ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ.</text>
+</translations>

@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace GalacticShrine\Ender\HttpFoundation;
 
+use GalacticShrine\Translation\Contracts\ExceptionMessages;
 use JsonException;
 
 /** Small immutable HTTP request. This is not yet a complete PSR-7 implementation. */
@@ -19,7 +20,10 @@ final readonly class Request
         public array $Attributes = [],
     ) {
         if ($Method === '' || $Path === '' || $Path[0] !== '/') {
-            throw new \InvalidArgumentException('Invalid HTTP request method or path.');
+            throw ExceptionMessages::Attach(
+                new \InvalidArgumentException('Invalid HTTP request method or path.'),
+                'ender.http.request_target_invalid',
+            );
         }
     }
 
@@ -65,7 +69,12 @@ final readonly class Request
     /** Request attributes are server-side only, never derived from client headers. */
     public function WithAttribute(string $Name, mixed $Value): self
     {
-        if ($Name === '') { throw new \InvalidArgumentException('Attribute name cannot be empty.'); }
+        if ($Name === '') {
+            throw ExceptionMessages::Attach(
+                new \InvalidArgumentException('Attribute name cannot be empty.'),
+                'ender.http.request_attribute_required',
+            );
+        }
         $Attributes = $this->Attributes;
         $Attributes[$Name] = $Value;
         return new self($this->Method, $this->Path, $this->Headers, $this->Body, $this->Query, $Attributes);
@@ -102,8 +111,18 @@ final readonly class Request
     public function Json(): array
     {
         try { $Value = json_decode($this->Body, true, 512, JSON_THROW_ON_ERROR); }
-        catch (JsonException $Error) { throw new \InvalidArgumentException('Invalid request JSON.', previous: $Error); }
-        if (!is_array($Value)) { throw new \InvalidArgumentException('Expected a JSON array or object.'); }
+        catch (JsonException $Error) {
+            throw ExceptionMessages::Attach(
+                new \InvalidArgumentException('Invalid request JSON.', previous: $Error),
+                'ender.http.request_json_invalid',
+            );
+        }
+        if (!is_array($Value)) {
+            throw ExceptionMessages::Attach(
+                new \InvalidArgumentException('Expected a JSON array or object.'),
+                'ender.http.request_json_structure',
+            );
+        }
         return $Value;
     }
 }

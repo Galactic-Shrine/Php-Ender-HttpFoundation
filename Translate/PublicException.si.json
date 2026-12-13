@@ -1,0 +1,18 @@
+{
+  "ender.http.request_failed": "ඉල්ලීම අසාර්ථක",
+  "ender.http.access_denied": "ප් රතික්ෂේප",
+  "ender.http.cookie_lifetime_invalid": "Cookie lifetime එක අසාර්ථකයි.",
+  "ender.http.cookie_name_or_path_invalid": "cookie නම හෝ මාර්ගය අසාර්ථක වේ.",
+  "ender.http.cookie_policy_invalid": "Cookie Policy එක අසාර්ථකයි.",
+  "ender.http.cookie_security_invalid": "මෙම cookie අවශ්ය ආරක්ෂක පෞද්ගලිකත්වය පෞද්ගලිකත්වය පෞද්ගලිකත්වය පෞද්ගලිකත්වය පෞද්ගලිකත්වය.",
+  "ender.http.exception_status_invalid": "HTTP error status අවශ් ය වේ.",
+  "ender.http.problem_response_invalid": "වැරදි ප්රශ්නය සඳහා HTTP වැරදි තත්ත්වය සහ ලිපිනය අවශ්ය වේ.",
+  "ender.http.redirect_destination_invalid": "ප් රදර්ශන ඉලක්කය අසාර්ථකයි.",
+  "ender.http.redirect_status_invalid": "ප් රතිපත්ති තත්වය අසාර්ථකයි.",
+  "ender.http.request_attribute_required": "ඉල්ලීම සඳහා අංකයක් අවශ් ය වේ.",
+  "ender.http.request_json_invalid": "ප්රශ්න කොමිසම අසාධාරණ JSON ඇතුළත් වේ.",
+  "ender.http.request_json_structure": "ඉල්ලුම ශරීරයක් JSON object හෝ array විය යුතුය.",
+  "ender.http.request_target_invalid": "ප්රශ්න ක් රමය හෝ ක් රමය අසාර්ථක වේ.",
+  "ender.http.response_header_invalid": "ප් රතිචාර අංකය අසාර්ථකයි.",
+  "ender.http.response_status_invalid": "ප් රතිචාර තත්වය අසාර්ථකයි."
+}

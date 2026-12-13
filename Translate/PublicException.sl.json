@@ -1,0 +1,18 @@
+{
+  "ender.http.request_failed": "Zahteva ni uspela",
+  "ender.http.access_denied": "Dostop zavrnjen",
+  "ender.http.cookie_lifetime_invalid": "Življenje s piškoti je neveljavno.",
+  "ender.http.cookie_name_or_path_invalid": "Ime ali pot piškotka je neveljavna.",
+  "ender.http.cookie_policy_invalid": "Pravila o piškotih so neveljavna.",
+  "ender.http.cookie_security_invalid": "Piškotek ne ustreza zahtevani varnostni politiki.",
+  "ender.http.exception_status_invalid": "Potrebno je stanje napake HTTP.",
+  "ender.http.problem_response_invalid": "Odziv napake zahteva status napake HTTP in naslov.",
+  "ender.http.redirect_destination_invalid": "Cilj preusmeritve je neveljaven.",
+  "ender.http.redirect_status_invalid": "Status preusmeritve je neveljaven.",
+  "ender.http.request_attribute_required": "Ime atributa zahteve je potrebno.",
+  "ender.http.request_json_invalid": "Organ za zahtevo vsebuje neveljaven JSON.",
+  "ender.http.request_json_structure": "Organ za zahtevo mora biti predmet ali niz JSON.",
+  "ender.http.request_target_invalid": "Način ali pot zahteve je neveljavna.",
+  "ender.http.response_header_invalid": "Odzivna glava je neveljavna.",
+  "ender.http.response_status_invalid": "Stanje odziva je neveljavno."
+}

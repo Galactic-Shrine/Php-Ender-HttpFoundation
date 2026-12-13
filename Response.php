@@ -4,6 +4,8 @@ declare(strict_types=1);
 
 namespace GalacticShrine\Ender\HttpFoundation;
 
+use GalacticShrine\Translation\Contracts\ExceptionMessages;
+
 class Response
 {
     /** @var list<Cookie> Multiple Set-Cookie headers must be sent separately. */
@@ -16,7 +18,10 @@ class Response
         public array $Headers = ['content-type' => 'text/plain; charset=UTF-8'],
     ) {
         if ($StatusCode < 100 || $StatusCode > 599) {
-            throw new \InvalidArgumentException('Invalid HTTP status.');
+            throw ExceptionMessages::Attach(
+                new \InvalidArgumentException('Invalid HTTP status.'),
+                'ender.http.response_status_invalid',
+            );
         }
         foreach ($Headers as $Name => $Value) { self::AssertHeader($Name, $Value); }
     }
@@ -62,7 +67,10 @@ class Response
     {
         if (!is_string($Name) || $Name === '' || !preg_match("/\\A[!#$%&'*+.^_`|~0-9A-Za-z-]+\\z/D", $Name)
             || !is_string($Value) || str_contains($Value, "\r") || str_contains($Value, "\n")) {
-            throw new \InvalidArgumentException('Invalid response header.');
+            throw ExceptionMessages::Attach(
+                new \InvalidArgumentException('Invalid response header.'),
+                'ender.http.response_header_invalid',
+            );
         }
     }
 }

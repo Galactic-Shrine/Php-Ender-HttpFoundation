@@ -1,0 +1,18 @@
+{
+  "ender.http.request_failed": "Verzoek misluk",
+  "ender.http.access_denied": "Die toegang ontken",
+  "ender.http.cookie_lifetime_invalid": "Die cookie se levensduur is vals.",
+  "ender.http.cookie_name_or_path_invalid": "Die naam of pad van die cookie is vals.",
+  "ender.http.cookie_policy_invalid": "Die cookie-beleid is nie-valid.",
+  "ender.http.cookie_security_invalid": "Die cookie voldoen nie aan die vereiste veiligheidsbeleid nie.",
+  "ender.http.exception_status_invalid": "Daar is 'n HTTP foutstatus nodig.",
+  "ender.http.problem_response_invalid": "Die fout antwoord vereis 'n HTTP foutstatus en 'n titel.",
+  "ender.http.redirect_destination_invalid": "Die redirect bestemming is ongeldig.",
+  "ender.http.redirect_status_invalid": "Die redirect-status is onvoldoende.",
+  "ender.http.request_attribute_required": "'N Vraag om 'n naam is vereis.",
+  "ender.http.request_json_invalid": "Die verzoek bod bevat ongeldig JSON.",
+  "ender.http.request_json_structure": "Die aanvraagorgan moet 'n JSON-objekte of array wees.",
+  "ender.http.request_target_invalid": "Die verzoek methode of pad is ongeldig.",
+  "ender.http.response_header_invalid": "'N Reaktiewe Header is onvoldoende nie.",
+  "ender.http.response_status_invalid": "Die reaksie-status is onvoldoende."
+}

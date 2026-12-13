@@ -1,0 +1,18 @@
+{
+  "ender.http.request_failed": "Cerere eșuată",
+  "ender.http.access_denied": "Acces refuzat",
+  "ender.http.cookie_lifetime_invalid": "Durata de viaţă a prăjiturilor nu este valabilă.",
+  "ender.http.cookie_name_or_path_invalid": "Numele sau calea cookie-ului nu este validă.",
+  "ender.http.cookie_policy_invalid": "Politica cookie-ului este invalidă.",
+  "ender.http.cookie_security_invalid": "Cookie-ul nu îndeplinește politica de securitate necesară.",
+  "ender.http.exception_status_invalid": "Este necesar un status de eroare HTTP.",
+  "ender.http.problem_response_invalid": "Răspunsul de eroare necesită un statut de eroare HTTP și un titlu.",
+  "ender.http.redirect_destination_invalid": "Destinaţia de redirecţionare este invalidă.",
+  "ender.http.redirect_status_invalid": "Starea de redirecţionare este invalidă.",
+  "ender.http.request_attribute_required": "Este necesară o denumire a atributului cererii.",
+  "ender.http.request_json_invalid": "Organismul de solicitare conține JSON invalid.",
+  "ender.http.request_json_structure": "Corpul de cerere trebuie să fie un obiect JSON sau matrice.",
+  "ender.http.request_target_invalid": "Metoda de solicitare sau calea este invalidă.",
+  "ender.http.response_header_invalid": "Un antet de răspuns este invalid.",
+  "ender.http.response_status_invalid": "Starea de răspuns este invalidă."
+}

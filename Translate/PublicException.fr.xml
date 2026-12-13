@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">La requête a échoué</text>
+  <text key="ender.http.access_denied">Accès refusé</text>
+  <text key="ender.http.cookie_lifetime_invalid">La durée de validité du cookie est invalide.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">Le nom ou le chemin du cookie est invalide.</text>
+  <text key="ender.http.cookie_policy_invalid">La politique du cookie est invalide.</text>
+  <text key="ender.http.cookie_security_invalid">Le cookie ne respecte pas la politique de sécurité requise.</text>
+  <text key="ender.http.exception_status_invalid">Un statut d’erreur HTTP est requis.</text>
+  <text key="ender.http.problem_response_invalid">La réponse d’erreur nécessite un statut HTTP d’erreur et un titre.</text>
+  <text key="ender.http.redirect_destination_invalid">La destination de la redirection est invalide.</text>
+  <text key="ender.http.redirect_status_invalid">Le statut de redirection est invalide.</text>
+  <text key="ender.http.request_attribute_required">Un nom d’attribut de requête est requis.</text>
+  <text key="ender.http.request_json_invalid">Le corps de la requête contient du JSON invalide.</text>
+  <text key="ender.http.request_json_structure">Le corps de la requête doit être un objet ou un tableau JSON.</text>
+  <text key="ender.http.request_target_invalid">La méthode ou le chemin de la requête est invalide.</text>
+  <text key="ender.http.response_header_invalid">Un en-tête de réponse est invalide.</text>
+  <text key="ender.http.response_status_invalid">Le statut de la réponse est invalide.</text>
+</translations>

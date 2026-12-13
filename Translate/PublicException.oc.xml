@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">La peticion es fallida</text>
+  <text key="ender.http.access_denied">Accés negat</text>
+  <text key="ender.http.cookie_lifetime_invalid">La vida de la cookie es invalida.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">Lo nom o la ruta de la cookie es invalida.</text>
+  <text key="ender.http.cookie_policy_invalid">La politica de cookies es invalida.</text>
+  <text key="ender.http.cookie_security_invalid">Lo cookie se complèt pas la politica de seguretat exigida.</text>
+  <text key="ender.http.exception_status_invalid">Es necessari un estat d&#x27;error HTTP.</text>
+  <text key="ender.http.problem_response_invalid">La responsa d&#x27;errors requere un estat d&#x27;errors HTTP e un títol.</text>
+  <text key="ender.http.redirect_destination_invalid">Lo destinatari de la redirecion es invalida.</text>
+  <text key="ender.http.redirect_status_invalid">Lo estat de redirect es invalid.</text>
+  <text key="ender.http.request_attribute_required">Se pòt demandar un nom d&#x27;atribut.</text>
+  <text key="ender.http.request_json_invalid">L&#x27;òrdre de peticion contenguèt una JSON invalida.</text>
+  <text key="ender.http.request_json_structure">L&#x27;òrdre de demandas pòt èsser un objecte JSON o un array.</text>
+  <text key="ender.http.request_target_invalid">Lo mètode o la rota de la demanda es invalida.</text>
+  <text key="ender.http.response_header_invalid">Una responsa qu&#x27;ei inexistenta.</text>
+  <text key="ender.http.response_status_invalid">Lo estat de responsa es inexistent.</text>
+</translations>

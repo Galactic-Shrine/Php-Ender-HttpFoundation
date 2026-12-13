@@ -1,0 +1,18 @@
+{
+  "ender.http.request_failed": "Imikhiqizo Letihlobene",
+  "ender.http.access_denied": "inguqulelo",
+  "ender.http.cookie_lifetime_invalid": "I-cookie kuyinto lokushisa.",
+  "ender.http.cookie_name_or_path_invalid": "Iwebhusayithi ye-cookie ye-cookie ye-cookie ye-cookie ye-cookie ye-cookie ye-cookie ye-cookie ye-cookie ye-cookie ye-cookie.",
+  "ender.http.cookie_policy_invalid": "Iwebhusayithi ye-cookie isikhumba.",
+  "ender.http.cookie_security_invalid": "Kuhlolwe kulungile nge-Safety Policy.",
+  "ender.http.exception_status_invalid": "Ngena ngemvume nge-HTTP.",
+  "ender.http.problem_response_invalid": "Ukubonisa yonke imiphumela imiphumela imiphumela imiphumela imiphumela.",
+  "ender.http.redirect_destination_invalid": "Ukubonisa yonke imiphumela.",
+  "ender.http.redirect_status_invalid": "Ngena ngemvume nge-Status ye-Redirect.",
+  "ender.http.request_attribute_required": "Umhlahlandlela umhlahlandlela umhlahlandlela.",
+  "ender.http.request_json_invalid": "Kuhlolwe kulungile nge JSON-SE.",
+  "ender.http.request_json_structure": "Iwebhusayithi ye-JSON ayikeza noma iwebhusayithi ye-JSON.",
+  "ender.http.request_target_invalid": "Ukulungiswa kwe-methode noma kwe-way isikhumba.",
+  "ender.http.response_header_invalid": "Iwebhusayithi yewebhusayithi yewebhusayithi yewebhusayithi yewebhusayithi yewebhusayithi",
+  "ender.http.response_status_invalid": "Uhlobo lokukhipha lokukhipha."
+}

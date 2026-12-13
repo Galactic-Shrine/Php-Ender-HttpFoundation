@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Հաղթանակը կորցրել է</text>
+  <text key="ender.http.access_denied">Հաղթանակը հրաժարվել է</text>
+  <text key="ender.http.cookie_lifetime_invalid">Cookie-ի կյանքը դժվար է լինել.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">Cookie-ի անունը կամ ճանապարհը անպայման է:</text>
+  <text key="ender.http.cookie_policy_invalid">Cookie-ի պայմանագրերը անպայման են.</text>
+  <text key="ender.http.cookie_security_invalid">Cookie-ը չպետք է համոզվեք անհրաժեշտ ապահովագրական տեղեկատվության մասին:</text>
+  <text key="ender.http.exception_status_invalid">HTTP սխալը անհրաժեշտ է.</text>
+  <text key="ender.http.problem_response_invalid">Արդյոք սխալ պատասխանը անհրաժեշտ է HTTP սխալը եւ անունը:</text>
+  <text key="ender.http.redirect_destination_invalid">Ճանապարհորդության նպատակը անպայման է.</text>
+  <text key="ender.http.redirect_status_invalid">Հրատարակման պայմանագիրը անպայման է.</text>
+  <text key="ender.http.request_attribute_required">Անունը անհրաժեշտ է տրամադրել.</text>
+  <text key="ender.http.request_json_invalid">Մարկոսյանը ցավով նշում է, որ Թուրքիայում ապրող հայաստանցի ծնողները չեն ցանկանում, որ իրենց զավակները հայկական դպրոցներ հաճախեն.</text>
+  <text key="ender.http.request_json_structure">Մարկոսյանը ցավով նշում է, որ Թուրքիայում ապրող հայաստանցի ծնողները չեն ցանկանում, որ իրենց զավակները հայկական դպրոցներ հաճախեն, ինչ է թե՝ ուսուցումը արեւմտահայերեն է:</text>
+  <text key="ender.http.request_target_invalid">Մարկոսյանը ցավով նշում է, որ Թուրքիայում ապրող հայաստանցի ծնողները չեն ցանկանում, որ իրենց զավակները հայկական դպրոցներ հաճախեն.</text>
+  <text key="ender.http.response_header_invalid">Մեկնաբանական պատասխանը անպայման է.</text>
+  <text key="ender.http.response_status_invalid">Ճանապարհորդության արդյունքները անպայման են.</text>
+</translations>

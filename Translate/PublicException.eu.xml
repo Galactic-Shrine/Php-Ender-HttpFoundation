@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Eskaerak huts egin du</text>
+  <text key="ender.http.access_denied">Sarbidea ukatuta</text>
+  <text key="ender.http.cookie_lifetime_invalid">Cookiearen bizitza baliogabea da.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">Cookie-aren izena edo bide-izena ez da baliozkoa.</text>
+  <text key="ender.http.cookie_policy_invalid">Cookie-politika ez da baliozkoa.</text>
+  <text key="ender.http.cookie_security_invalid">Cookieak ez du beharrezko segurtasun-politika betetzen.</text>
+  <text key="ender.http.exception_status_invalid">HTTP errore-egoera bat behar da.</text>
+  <text key="ender.http.problem_response_invalid">Errorearen erantzunak HTTP errore-egoera eta titulu bat behar ditu.</text>
+  <text key="ender.http.redirect_destination_invalid">Birbideratze-helburua ez da baliozkoa.</text>
+  <text key="ender.http.redirect_status_invalid">Birbideratzearen egoera ez da baliozkoa.</text>
+  <text key="ender.http.request_attribute_required">Eskaera-atributuaren izena behar da.</text>
+  <text key="ender.http.request_json_invalid">Eskaera-gorputzak JSON baliogabea dauka.</text>
+  <text key="ender.http.request_json_structure">Eskatzailearen gorputzak JSON objektu edo matrize bat izan behar du.</text>
+  <text key="ender.http.request_target_invalid">Eskaera-metodoa edo bide-izena baliogabea da.</text>
+  <text key="ender.http.response_header_invalid">Erantzun-goiburu bat baliogabea da.</text>
+  <text key="ender.http.response_status_invalid">Erantzun-egoera ez da baliozkoa.</text>
+</translations>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Ymchwiliad</text>
+  <text key="ender.http.access_denied">Ymchwiliad</text>
+  <text key="ender.http.cookie_lifetime_invalid">Mae&#x27;r cwsmeriaid cookie yn cael ei ddefnyddio.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">Mae&#x27;r nom o cookie neu&#x27;r tragedio yn cael ei ddefnyddio.</text>
+  <text key="ender.http.cookie_policy_invalid">Mae&#x27;r ffeil cookie yn cael ei ffeil.</text>
+  <text key="ender.http.cookie_security_invalid">Mae&#x27;r cookie yn cael ei wneud yn cael ei wneud yn cael ei wneud yn cael ei wneud yn cael ei wneud yn cael ei wneud yn cael ei wneud yn cael ei wneud yn ôl.</text>
+  <text key="ender.http.exception_status_invalid">Mae&#x27;r ffeil HTTP yn cael ei ddefnyddio.</text>
+  <text key="ender.http.problem_response_invalid">Mae&#x27;r defnyddiwr y defnyddiwr yn cael ei ddefnyddio i&#x27;r status y defnyddiwr HTTP a&#x27;r titl.</text>
+  <text key="ender.http.redirect_destination_invalid">Mae&#x27;r cwsmeriaid ar gyfer y cwsmeriaid yn defnydd.</text>
+  <text key="ender.http.redirect_status_invalid">Mae&#x27;r status redirect yn defnyddiol.</text>
+  <text key="ender.http.request_attribute_required">Mae&#x27;r cwsmeriaid yn cael ei ddefnyddio i&#x27;r cwsmeriaid.</text>
+  <text key="ender.http.request_json_invalid">Mae&#x27;r cwsmeriaid yn cynnwys JSON yn defnyddiol.</text>
+  <text key="ender.http.request_json_structure">Mae&#x27;r cwsmeriaid yn cael ei wneud yn y cwsmeriaid JSON neu array.</text>
+  <text key="ender.http.request_target_invalid">Mae&#x27;r metodau o yr yr yr yr yr yr yr yr yr yr yr yr yr yr yr yr yr yr yr yr yr yr yr yr yr.</text>
+  <text key="ender.http.response_header_invalid">Mae&#x27;r cwsmeriaid y cwsmeriaid yn defnydd.</text>
+  <text key="ender.http.response_status_invalid">Mae&#x27;r rheoli yn defnyddol.</text>
+</translations>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Maombi ya kushindwa</text>
+  <text key="ender.http.access_denied">Upatikanaji wa Kukataliwa</text>
+  <text key="ender.http.cookie_lifetime_invalid">Maisha ya cookies ni bure.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">Jina la kidakuzi au njia ni batili.</text>
+  <text key="ender.http.cookie_policy_invalid">Sera ya kilimo ni batili.</text>
+  <text key="ender.http.cookie_security_invalid">Sera ya faragha haikidhi mahitaji ya sera ya usalama.</text>
+  <text key="ender.http.exception_status_invalid">Hali ya makosa ya HTTP inahitajika.</text>
+  <text key="ender.http.problem_response_invalid">Jibu la kosa linahitaji hali ya makosa ya HTTP na jina.</text>
+  <text key="ender.http.redirect_destination_invalid">Njia ya kurudi ni batili.</text>
+  <text key="ender.http.redirect_status_invalid">Hali ya kurudiwa ni batili.</text>
+  <text key="ender.http.request_attribute_required">Maombi ya jina la kikoa inahitajika.</text>
+  <text key="ender.http.request_json_invalid">Mwili wa mtuhumiwa huyo ulikutwa na JSON.</text>
+  <text key="ender.http.request_json_structure">Mwili wa maombi lazima uwe chombo cha JSON au safu.</text>
+  <text key="ender.http.request_target_invalid">Njia ya maombi au njia ni batili.</text>
+  <text key="ender.http.response_header_invalid">Majibu ya kichwa ni batili.</text>
+  <text key="ender.http.response_status_invalid">Hali ya majibu ni batili.</text>
+</translations>

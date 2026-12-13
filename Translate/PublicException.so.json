@@ -1,0 +1,18 @@
+{
+  "ender.http.request_failed": "QEEBE EEBE EEBE",
+  "ender.http.access_denied": "QEEBE HAYAN",
+  "ender.http.cookie_lifetime_invalid": "Haku ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee.",
+  "ender.http.cookie_name_or_path_invalid": "Ku'aan ku'aan ku'aan ku'aan ku'aan ku'aan ku'aan ku'aan ku'aan ku'aan ku'aan ku'aan.",
+  "ender.http.cookie_policy_invalid": "Hakuqaalka ee cookies waa inalka.",
+  "ender.http.cookie_security_invalid": "Kuqiyo ayaa la soo xiriir ka dib markii ay ku dib markii ay ku dib markii ay ku dib markii ay ku dib markii ay ku dib markii ay ku dib markii.",
+  "ender.http.exception_status_invalid": "HTTP error status waa mid ka mid ah.",
+  "ender.http.problem_response_invalid": "Sida loo soo soo xiriir, waxaan ku soo soo xiriir HTTP iyo soo xiriir.",
+  "ender.http.redirect_destination_invalid": "Haku soo xiriir oo ku saabsan uu uu uu uu uu uu uu uu uu uu uu.",
+  "ender.http.redirect_status_invalid": "Haku soo xiriir oo ku saabsan uu uu uu ka mid ah.",
+  "ender.http.request_attribute_required": "Ka dib markii ay ku dib markii ay ku dib markii ay ku dib markii ay ku dib markii ay ku dib markii ay ku dib markii ay ku dib markii.",
+  "ender.http.request_json_invalid": "Haku waa mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid.",
+  "ender.http.request_json_structure": "Qalabka ah oo ku dib markii ay ka mid ah ee JSON ama array.",
+  "ender.http.request_target_invalid": "Haku ku saabsan la ka mid ah ama ka mid ah oo ku saabsan la mid ah oo ku saabsan la mid ah oo ku saabsan la mid ah.",
+  "ender.http.response_header_invalid": "Qalabka soo soo soo xiriir waa inaal.",
+  "ender.http.response_status_invalid": "Xalabka soo xiriir waa inalka."
+}

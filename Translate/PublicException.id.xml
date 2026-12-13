@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Permintaan Gagal</text>
+  <text key="ender.http.access_denied">Akses Ditolak</text>
+  <text key="ender.http.cookie_lifetime_invalid">Seumur hidup kue tidak valid.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">Nama cookie atau path tidak valid.</text>
+  <text key="ender.http.cookie_policy_invalid">Kebijakan cookie tidak valid.</text>
+  <text key="ender.http.cookie_security_invalid">Kue tidak memenuhi kebijakan keamanan yang diperlukan.</text>
+  <text key="ender.http.exception_status_invalid">Status galat HTTP diperlukan.</text>
+  <text key="ender.http.problem_response_invalid">Respon galat memerlukan status galat HTTP dan judul.</text>
+  <text key="ender.http.redirect_destination_invalid">Tujuan redirect tidak valid.</text>
+  <text key="ender.http.redirect_status_invalid">Status redirect tidak valid.</text>
+  <text key="ender.http.request_attribute_required">Sebuah nama atribut permintaan diperlukan.</text>
+  <text key="ender.http.request_json_invalid">Tubuh permintaan berisi JSON tidak valid.</text>
+  <text key="ender.http.request_json_structure">Tubuh permintaan harus menjadi objek JSON atau array.</text>
+  <text key="ender.http.request_target_invalid">Metode permintaan atau path tak valid.</text>
+  <text key="ender.http.response_header_invalid">Sebuah header response tidak valid.</text>
+  <text key="ender.http.response_status_invalid">Status respons tidak valid.</text>
+</translations>

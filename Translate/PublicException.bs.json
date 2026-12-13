@@ -1,0 +1,18 @@
+{
+  "ender.http.request_failed": "Zahtjev neuspješan",
+  "ender.http.access_denied": "Odbijanje pristupa",
+  "ender.http.cookie_lifetime_invalid": "Životni vijek kolačića je nevažeći.",
+  "ender.http.cookie_name_or_path_invalid": "Ime kolačića ili put je nevažeći.",
+  "ender.http.cookie_policy_invalid": "Politika kolačića je nevažeća.",
+  "ender.http.cookie_security_invalid": "Kolačić ne ispunjava potrebnu sigurnosnu politiku.",
+  "ender.http.exception_status_invalid": "Potrebna je HTTP greška.",
+  "ender.http.problem_response_invalid": "Odgovor na grešku zahtijeva status greške HTTP i naslov.",
+  "ender.http.redirect_destination_invalid": "Odredište za preusmjeravanje je nevažeće.",
+  "ender.http.redirect_status_invalid": "Stanje preusmjeravanja je nevažeće.",
+  "ender.http.request_attribute_required": "Potrebno je dodijeliti ime za prijavu.",
+  "ender.http.request_json_invalid": "Zahtjevni organ sadrži nevažeći JSON.",
+  "ender.http.request_json_structure": "Zahtjevni organ mora biti JSON objekt ili red.",
+  "ender.http.request_target_invalid": "Metoda ili put zahteva je nevažeći.",
+  "ender.http.response_header_invalid": "Naslov odgovora je nevažeći.",
+  "ender.http.response_status_invalid": "Status odgovora je nevažeći."
+}

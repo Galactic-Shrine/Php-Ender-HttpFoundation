@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ta" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.http.request_failed" xml:space="preserve"><source>Request Failed</source><target>தேசிய விருது நஷ்டம்</target></trans-unit>
+      <trans-unit id="ender.http.access_denied" xml:space="preserve"><source>Access Denied</source><target>Access நிராகரிப்பு</target></trans-unit>
+      <trans-unit id="ender.http.cookie_lifetime_invalid" xml:space="preserve"><source>The cookie lifetime is invalid.</source><target>வாழ்க்கை காலம் cookie invalid ஆகும்.</target></trans-unit>
+      <trans-unit id="ender.http.cookie_name_or_path_invalid" xml:space="preserve"><source>The cookie name or path is invalid.</source><target>* கோப்பை பெயர் அல்லது வழி தவறானது.</target></trans-unit>
+      <trans-unit id="ender.http.cookie_policy_invalid" xml:space="preserve"><source>The cookie policy is invalid.</source><target>Cookie Policy தவறானது.</target></trans-unit>
+      <trans-unit id="ender.http.cookie_security_invalid" xml:space="preserve"><source>The cookie does not meet the required security policy.</source><target>பாதுகாப்பு கொள்கை தேவையான பாதுகாப்பு கொள்கைகளை நிறைவேற்றவில்லை.</target></trans-unit>
+      <trans-unit id="ender.http.exception_status_invalid" xml:space="preserve"><source>An HTTP error status is required.</source><target>HTTP error status தேவைப்படுகிறது.</target></trans-unit>
+      <trans-unit id="ender.http.problem_response_invalid" xml:space="preserve"><source>The error response requires an HTTP error status and a title.</source><target>error response ஒரு HTTP error status மற்றும் ஒரு தலைப்பு தேவை.</target></trans-unit>
+      <trans-unit id="ender.http.redirect_destination_invalid" xml:space="preserve"><source>The redirect destination is invalid.</source><target>மாற்று இலக்கு அநியாயமாக உள்ளது.</target></trans-unit>
+      <trans-unit id="ender.http.redirect_status_invalid" xml:space="preserve"><source>The redirect status is invalid.</source><target>மாற்றுத் திறனாளிகள் நிலைமை நியாயமானது.</target></trans-unit>
+      <trans-unit id="ender.http.request_attribute_required" xml:space="preserve"><source>A request attribute name is required.</source><target>தேவைப்படும் ஒரு பெயர் தேவைப்படும்.</target></trans-unit>
+      <trans-unit id="ender.http.request_json_invalid" xml:space="preserve"><source>The request body contains invalid JSON.</source><target>தேவையான அம்சம் தவறான JSON உள்ளது.</target></trans-unit>
+      <trans-unit id="ender.http.request_json_structure" xml:space="preserve"><source>The request body must be a JSON object or array.</source><target>தேவையான அம்சம் ஒரு JSON பொருள் அல்லது துண்டு ஆக இருக்க வேண்டும்.</target></trans-unit>
+      <trans-unit id="ender.http.request_target_invalid" xml:space="preserve"><source>The request method or path is invalid.</source><target>வழக்கறிஞர் அல்லது வழக்கறிஞர் அந்நிய செலாவணி அந்நிய செலாவணி அந்நிய செலாவணி அந்நிய செலாவணி அந்நிய செலாவணி அந்நிய செலாவணி அந்நிய செலாவணி அந்நிய செலாவணி அந்நிய செலாவணி</target></trans-unit>
+      <trans-unit id="ender.http.response_header_invalid" xml:space="preserve"><source>A response header is invalid.</source><target>Reaction header தவறானது.</target></trans-unit>
+      <trans-unit id="ender.http.response_status_invalid" xml:space="preserve"><source>The response status is invalid.</source><target>Reaction status நியாயமானது.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

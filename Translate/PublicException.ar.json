@@ -1,0 +1,18 @@
+{
+  "ender.http.request_failed": "الطلب فشل",
+  "ender.http.access_denied": "رُفض الوصول",
+  "ender.http.cookie_lifetime_invalid": "حياة الكعكة باطلة",
+  "ender.http.cookie_name_or_path_invalid": "اسم البسكويت أو المسار باطل",
+  "ender.http.cookie_policy_invalid": "سياسة البسكويت باطلة",
+  "ender.http.cookie_security_invalid": "البسكويت لا يفي بالسياسة الأمنية المطلوبة.",
+  "ender.http.exception_status_invalid": "ولا بد من وجود حالة خطأ في برنامج HTTP.",
+  "ender.http.problem_response_invalid": "ويقتضي رد الفعل الخطأ وضع خطأ من جانب شركة HTTP ولقبها.",
+  "ender.http.redirect_destination_invalid": "الوجهة المعاد توجيهها باطلة",
+  "ender.http.redirect_status_invalid": "مركز إعادة التوجيه غير صحيح.",
+  "ender.http.request_attribute_required": "ويُطلب اسم إسناد الطلب.",
+  "ender.http.request_json_invalid": "يحتوي متن الطلب على JSON غير صالح.",
+  "ender.http.request_json_structure": "يجب أن يكون متن الطلب كائن JSON أو مصفوفة JSON.",
+  "ender.http.request_target_invalid": "وطريقة الطلب أو المسار غير صحيح.",
+  "ender.http.response_header_invalid": "رئيس الرد باطل",
+  "ender.http.response_status_invalid": "رمز حالة الاستجابة غير صالح."
+}

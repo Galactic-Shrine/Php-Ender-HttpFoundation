@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Запрос провалился</text>
+  <text key="ender.http.access_denied">Доступ запрещен</text>
+  <text key="ender.http.cookie_lifetime_invalid">Срок службы печенья недействителен.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">Имя или путь куки недействительны.</text>
+  <text key="ender.http.cookie_policy_invalid">Политика cookie является недействительной.</text>
+  <text key="ender.http.cookie_security_invalid">Файл cookie не соответствует требуемой политике безопасности.</text>
+  <text key="ender.http.exception_status_invalid">Требуется статус ошибки HTTP.</text>
+  <text key="ender.http.problem_response_invalid">Для ответа на ошибку требуется статус ошибки HTTP и заголовок.</text>
+  <text key="ender.http.redirect_destination_invalid">Пункт назначения перенаправления недействителен.</text>
+  <text key="ender.http.redirect_status_invalid">Статус перенаправления недействителен.</text>
+  <text key="ender.http.request_attribute_required">Требуется имя атрибута запроса.</text>
+  <text key="ender.http.request_json_invalid">Орган запроса содержит недействительный JSON.</text>
+  <text key="ender.http.request_json_structure">Орган запроса должен быть объектом или массивом JSON.</text>
+  <text key="ender.http.request_target_invalid">Метод или путь запроса недействительны.</text>
+  <text key="ender.http.response_header_invalid">Заголовок ответа недействителен.</text>
+  <text key="ender.http.response_status_invalid">Статус ответа является недействительным.</text>
+</translations>

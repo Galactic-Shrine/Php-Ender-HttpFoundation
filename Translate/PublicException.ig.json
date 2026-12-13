@@ -1,0 +1,18 @@
+{
+  "ender.http.request_failed": "Ọnụ Ọnụ",
+  "ender.http.access_denied": "Ịkwụ ụgwọ ịkwụ ụgwọ",
+  "ender.http.cookie_lifetime_invalid": "The cookie elu ọsọ bụ na-anọgide.",
+  "ender.http.cookie_name_or_path_invalid": "The cookie name or path is invalid. - N'ime ma ọ bụ n'ime ma ọ bụ n'ime ma ọ bụ n'ime ma ọ bụ n'ime.",
+  "ender.http.cookie_policy_invalid": "The Cookie Policy bụ na-agba.",
+  "ender.http.cookie_security_invalid": "The cookie ma ọ bụghị na-akpọ na-akpọ na-akpọ ikike.",
+  "ender.http.exception_status_invalid": "Ọ bụrụ na a HTTP error status bụ mkpa.",
+  "ender.http.problem_response_invalid": "The error response requires a HTTP error status na a title.",
+  "ender.http.redirect_destination_invalid": "The redirect destination na-akwụ ụgwọ.",
+  "ender.http.redirect_status_invalid": "The redirect status bụ ọgwụgwụ.",
+  "ender.http.request_attribute_required": "Ọ bụrụ na ị na-enye a na-enye a na-enye a na-enye a.",
+  "ender.http.request_json_invalid": "The request body na-akpọ JSON.",
+  "ender.http.request_json_structure": "The request body must be a JSON ihe ma ọ bụ array.",
+  "ender.http.request_target_invalid": "Ụdị ma ọ bụ usoro ma ọ bụ usoro ma ọ bụ usoro ma ọ bụ usoro ma ọ bụ.",
+  "ender.http.response_header_invalid": "N'ihi ya, a response header bụ nnukwu.",
+  "ender.http.response_status_invalid": "Ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ."
+}

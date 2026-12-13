@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Žádost selhala</text>
+  <text key="ender.http.access_denied">Přístup zamítnut</text>
+  <text key="ender.http.cookie_lifetime_invalid">Život sušenek je neplatný.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">Název cookie nebo cesta je neplatná.</text>
+  <text key="ender.http.cookie_policy_invalid">Pravidla pro cookies jsou neplatná.</text>
+  <text key="ender.http.cookie_security_invalid">Cookie nesplňuje požadovanou bezpečnostní politiku.</text>
+  <text key="ender.http.exception_status_invalid">Vyžaduje se HTTP chybový stav.</text>
+  <text key="ender.http.problem_response_invalid">Odpověď na chybu vyžaduje status HTTP chyby a název.</text>
+  <text key="ender.http.redirect_destination_invalid">Přesměrování je neplatné.</text>
+  <text key="ender.http.redirect_status_invalid">Přesměrování je neplatné.</text>
+  <text key="ender.http.request_attribute_required">Požaduje se název atributu žádosti.</text>
+  <text key="ender.http.request_json_invalid">Subjekt žádosti obsahuje neplatný JSON.</text>
+  <text key="ender.http.request_json_structure">Subjekt žádosti musí být objekt nebo pole JSON.</text>
+  <text key="ender.http.request_target_invalid">Metoda nebo cesta požadavku je neplatná.</text>
+  <text key="ender.http.response_header_invalid">Záhlaví odpovědi je neplatné.</text>
+  <text key="ender.http.response_status_invalid">Stav odezvy je neplatný.</text>
+</translations>

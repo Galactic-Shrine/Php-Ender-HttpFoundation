@@ -1,0 +1,18 @@
+{
+  "ender.http.request_failed": "A kérelem nem sikerült",
+  "ender.http.access_denied": "Hozzáférés megtagadva",
+  "ender.http.cookie_lifetime_invalid": "A süti élete érvénytelen.",
+  "ender.http.cookie_name_or_path_invalid": "A cookie név vagy útvonal érvénytelen.",
+  "ender.http.cookie_policy_invalid": "A sütis szabály érvénytelen.",
+  "ender.http.cookie_security_invalid": "A cookie nem felel meg a szükséges biztonsági politikának.",
+  "ender.http.exception_status_invalid": "HTTP hibaállapot szükséges.",
+  "ender.http.problem_response_invalid": "A hibajelzés HTTP hibaállapotot és címet igényel.",
+  "ender.http.redirect_destination_invalid": "Az átirányított célállomás érvénytelen.",
+  "ender.http.redirect_status_invalid": "Az átirányított állapot érvénytelen.",
+  "ender.http.request_attribute_required": "Kérés attribútum név szükséges.",
+  "ender.http.request_json_invalid": "A kérvényező szerv érvénytelen JSON-t tartalmaz.",
+  "ender.http.request_json_structure": "A kérõ szerv legyen JSON objektum vagy tömb.",
+  "ender.http.request_target_invalid": "A kérési módszer vagy útvonal érvénytelen.",
+  "ender.http.response_header_invalid": "A válaszfejléc érvénytelen.",
+  "ender.http.response_status_invalid": "A válasz állapota érvénytelen."
+}

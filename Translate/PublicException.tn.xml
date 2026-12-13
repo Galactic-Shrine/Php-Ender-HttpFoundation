@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">O nama</text>
+  <text key="ender.http.access_denied">O nama</text>
+  <text key="ender.http.cookie_lifetime_invalid">Go Go Go Go Go Go Go Go Go</text>
+  <text key="ender.http.cookie_name_or_path_invalid">O nama go go go go go go go.</text>
+  <text key="ender.http.cookie_policy_invalid">O nama go go go go go.</text>
+  <text key="ender.http.cookie_security_invalid">Go Go Go Go Go Go Go Go Go Go Go Go Go</text>
+  <text key="ender.http.exception_status_invalid">HTTP ya go ya go ya go.</text>
+  <text key="ender.http.problem_response_invalid">O nama o nama o nama o nama.</text>
+  <text key="ender.http.redirect_destination_invalid">O nama o nama o nama.</text>
+  <text key="ender.http.redirect_status_invalid">O nama go go go go go go.</text>
+  <text key="ender.http.request_attribute_required">O nama o nama o nama.</text>
+  <text key="ender.http.request_json_invalid">O nama ya go ya go ya go ya go ya go.</text>
+  <text key="ender.http.request_json_structure">O nama morena morena morena morena morena morena.</text>
+  <text key="ender.http.request_target_invalid">O nama o nama o nama o nama o nama o nama.</text>
+  <text key="ender.http.response_header_invalid">O nama ya go ya go ya go ya go.</text>
+  <text key="ender.http.response_status_invalid">O nama o nama.</text>
+</translations>

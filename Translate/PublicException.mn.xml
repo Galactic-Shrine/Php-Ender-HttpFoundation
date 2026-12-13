@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Хамгийн сүүлийн үеийн туршилт</text>
+  <text key="ender.http.access_denied">Долоо хоногийн</text>
+  <text key="ender.http.cookie_lifetime_invalid">Бисквит нь жизнесийн хугацаа негсан байна.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">Бисквиттын нэр эсвэл маршрут ямар ч байдаг.</text>
+  <text key="ender.http.cookie_policy_invalid">Cookie Policy нь ямар ч зүйл юм.</text>
+  <text key="ender.http.cookie_security_invalid">Cookie нь шаардлагагүй аюулгүй байдлын бодлого дагуу байна.</text>
+  <text key="ender.http.exception_status_invalid">Энэ нь HTTP-ийн хуваалтыг харах хэрэгтэй.</text>
+  <text key="ender.http.problem_response_invalid">Эдүүлбэр нь HTTP эдүүлбэр болон нэртэй байх ёстой.</text>
+  <text key="ender.http.redirect_destination_invalid">Дараа нь галт тэрэгний галт тэрэгний галт тэрэгний галт тэрэгний.</text>
+  <text key="ender.http.redirect_status_invalid">Аж үйлдлийн статус нь негэх юм.</text>
+  <text key="ender.http.request_attribute_required">Загварын атрибутын нэр хэрэгтэй.</text>
+  <text key="ender.http.request_json_invalid">Загварын тоног төхөөрөмж нь ямар ч JSON-ийн байдаг.</text>
+  <text key="ender.http.request_json_structure">Загварын орган нь JSON объект эсвэл аррей байх ёстой.</text>
+  <text key="ender.http.request_target_invalid">Загвар метод эсвэл хоолой нь негвартай юм.</text>
+  <text key="ender.http.response_header_invalid">Reaction Head нь хязгааргүй байна.</text>
+  <text key="ender.http.response_status_invalid">Эдүүлбэр нь неадекват юм.</text>
+</translations>

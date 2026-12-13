@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Digg</text>
+  <text key="ender.http.access_denied">Digg</text>
+  <text key="ender.http.cookie_lifetime_invalid">Yu-Gi-Gi-Gi-Gi-Gi-Gi-Gi-Gi-Gi-Gi-Gi-Gi-Gi-Gi-Gi-Gi-Gi</text>
+  <text key="ender.http.cookie_name_or_path_invalid">Yii. yii. yii. yii. yii. yii. yii. yii. yii. yii. yii. yii. yii. yii. yii. yii. yii. yii. yii. yii. yii. yii. yii. yii. yii. yii. yii. yii. yii. yii. yii. yii. yii. yii. yii. yii. yii. yii. yii. yii. yii. yii. y</text>
+  <text key="ender.http.cookie_policy_invalid">Yii. yii. yii. yii. yii. yii. yii. yii.</text>
+  <text key="ender.http.cookie_security_invalid">Yu-Gi-Oh, Yu-Gi-Oh!</text>
+  <text key="ender.http.exception_status_invalid">HTTP error status.</text>
+  <text key="ender.http.problem_response_invalid">Wolof: Wolof: Wolof: Wolof: Wolof: Wolof: Wolof</text>
+  <text key="ender.http.redirect_destination_invalid">Digg-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g</text>
+  <text key="ender.http.redirect_status_invalid">Wolof: Wolof: Wolof: Wolof: Wolof</text>
+  <text key="ender.http.request_attribute_required">Digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg</text>
+  <text key="ender.http.request_json_invalid">Wolof: Wolof: Wolof: Wolof: Wolof: Wolof: Wolof: Wolof: Wolof: Wolof: Wolof: Wolof: Wolof</text>
+  <text key="ender.http.request_json_structure">Wolof: Wolof: Wolof: Wolof: Wolof: Wolof: Wolof: Wolof: Wolof: Wolof: Wolof</text>
+  <text key="ender.http.request_target_invalid">Wolof: Wolof: Wolof: Wolof: Wolof: Wolof: Wolof: Wolof: Wolof: Wolof: Wolof: Wolof: Wolof: Wolof</text>
+  <text key="ender.http.response_header_invalid">Wolof: Wolof: Wolof: Wolof: Wolof</text>
+  <text key="ender.http.response_status_invalid">Saag: Saag: Saag: Saag: Saag: Saag: Saag: Saag: Saag: Saag: Saag</text>
+</translations>

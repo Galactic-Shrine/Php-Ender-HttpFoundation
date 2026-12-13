@@ -1,0 +1,18 @@
+{
+  "ender.http.request_failed": "失敗したリクエスト",
+  "ender.http.access_denied": "アクセス 拒否",
+  "ender.http.cookie_lifetime_invalid": "クッキーの寿命は無効です。",
+  "ender.http.cookie_name_or_path_invalid": "クッキー名またはパスが無効です。",
+  "ender.http.cookie_policy_invalid": "クッキーポリシーは無効です。",
+  "ender.http.cookie_security_invalid": "クッキーは、必要なセキュリティポリシーを満たしていません。",
+  "ender.http.exception_status_invalid": "HTTP エラーステータスが必要です。",
+  "ender.http.problem_response_invalid": "エラー応答には、HTTP エラーステータスとタイトルが必要です。",
+  "ender.http.redirect_destination_invalid": "リダイレクト先は無効です。",
+  "ender.http.redirect_status_invalid": "リダイレクトステータスが無効です。",
+  "ender.http.request_attribute_required": "属性のリクエストは必須です。",
+  "ender.http.request_json_invalid": "ボディは無効なJSONを要求します。",
+  "ender.http.request_json_structure": "ボディは JSON オブジェクトまたは配列でなければなりません。",
+  "ender.http.request_target_invalid": "メソッドまたはパスは無効です。",
+  "ender.http.response_header_invalid": "応答ヘッダーは無効です。",
+  "ender.http.response_status_invalid": "応答状態が無効です。"
+}

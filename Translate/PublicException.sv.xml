@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Begär misslyckad</text>
+  <text key="ender.http.access_denied">Tillgång nekad</text>
+  <text key="ender.http.cookie_lifetime_invalid">Cookiens livslängd är ogiltig.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">Cookiens namn eller bana är ogiltig.</text>
+  <text key="ender.http.cookie_policy_invalid">Cookiepolicyn är ogiltig.</text>
+  <text key="ender.http.cookie_security_invalid">Cookien uppfyller inte den säkerhetspolicy som krävs.</text>
+  <text key="ender.http.exception_status_invalid">En HTTP-felstatus krävs.</text>
+  <text key="ender.http.problem_response_invalid">Felresponsen kräver en HTTP-felstatus och en titel.</text>
+  <text key="ender.http.redirect_destination_invalid">Omdirigeringsdestinationen är ogiltig.</text>
+  <text key="ender.http.redirect_status_invalid">Den omdirigerade statusen är ogiltig.</text>
+  <text key="ender.http.request_attribute_required">En begäran attribut namn krävs.</text>
+  <text key="ender.http.request_json_invalid">Begäran innehåller ogiltig JSON.</text>
+  <text key="ender.http.request_json_structure">Förfrågningsorganet måste vara ett JSON-objekt eller en samling.</text>
+  <text key="ender.http.request_target_invalid">Förfrågningsmetoden eller vägen är ogiltig.</text>
+  <text key="ender.http.response_header_invalid">En svarsrubrik är ogiltig.</text>
+  <text key="ender.http.response_status_invalid">Svarsstatusen är ogiltig.</text>
+</translations>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Pwodwi te pa</text>
+  <text key="ender.http.access_denied">Aksè Nèg</text>
+  <text key="ender.http.cookie_lifetime_invalid">Koutik la nan lavi se inilè.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">Nòm sou sou sou sou sou sou sou sou sou sou sou sou sou sou sou sou sou sou sou sou sou sou sou sou sou sou sou sou sou sou sou sou.</text>
+  <text key="ender.http.cookie_policy_invalid">Polisyèl yo sou cookies se inilè.</text>
+  <text key="ender.http.cookie_security_invalid">Koutik yo pa satisfè politik an sekirite yo.</text>
+  <text key="ender.http.exception_status_invalid">Yon HTTP erè estasyon se bezwen.</text>
+  <text key="ender.http.problem_response_invalid">Resonans an nan erè bezwen yon status erè HTTP ak yon tit.</text>
+  <text key="ender.http.redirect_destination_invalid">Yon redirect destinasyon se invalide.</text>
+  <text key="ender.http.redirect_status_invalid">Sitasyon redirect se invalid.</text>
+  <text key="ender.http.request_attribute_required">Yon apwopriye atribit nom se bezwen.</text>
+  <text key="ender.http.request_json_invalid">Li te gen ladan JSON invalid.</text>
+  <text key="ender.http.request_json_structure">Li yo dwe yon JSON obèsite oswa array.</text>
+  <text key="ender.http.request_target_invalid">Metòd la ou oswa fason la se invalide.</text>
+  <text key="ender.http.response_header_invalid">Yon repozisyon se inilè.</text>
+  <text key="ender.http.response_status_invalid">Sit la nan reponn se inilè.</text>
+</translations>

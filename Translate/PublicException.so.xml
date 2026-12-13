@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">QEEBE EEBE EEBE</text>
+  <text key="ender.http.access_denied">QEEBE HAYAN</text>
+  <text key="ender.http.cookie_lifetime_invalid">Haku ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">Ku&#x27;aan ku&#x27;aan ku&#x27;aan ku&#x27;aan ku&#x27;aan ku&#x27;aan ku&#x27;aan ku&#x27;aan ku&#x27;aan ku&#x27;aan ku&#x27;aan ku&#x27;aan.</text>
+  <text key="ender.http.cookie_policy_invalid">Hakuqaalka ee cookies waa inalka.</text>
+  <text key="ender.http.cookie_security_invalid">Kuqiyo ayaa la soo xiriir ka dib markii ay ku dib markii ay ku dib markii ay ku dib markii ay ku dib markii ay ku dib markii ay ku dib markii.</text>
+  <text key="ender.http.exception_status_invalid">HTTP error status waa mid ka mid ah.</text>
+  <text key="ender.http.problem_response_invalid">Sida loo soo soo xiriir, waxaan ku soo soo xiriir HTTP iyo soo xiriir.</text>
+  <text key="ender.http.redirect_destination_invalid">Haku soo xiriir oo ku saabsan uu uu uu uu uu uu uu uu uu uu uu.</text>
+  <text key="ender.http.redirect_status_invalid">Haku soo xiriir oo ku saabsan uu uu uu ka mid ah.</text>
+  <text key="ender.http.request_attribute_required">Ka dib markii ay ku dib markii ay ku dib markii ay ku dib markii ay ku dib markii ay ku dib markii ay ku dib markii ay ku dib markii.</text>
+  <text key="ender.http.request_json_invalid">Haku waa mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid.</text>
+  <text key="ender.http.request_json_structure">Qalabka ah oo ku dib markii ay ka mid ah ee JSON ama array.</text>
+  <text key="ender.http.request_target_invalid">Haku ku saabsan la ka mid ah ama ka mid ah oo ku saabsan la mid ah oo ku saabsan la mid ah oo ku saabsan la mid ah.</text>
+  <text key="ender.http.response_header_invalid">Qalabka soo soo soo xiriir waa inaal.</text>
+  <text key="ender.http.response_status_invalid">Xalabka soo xiriir waa inalka.</text>
+</translations>

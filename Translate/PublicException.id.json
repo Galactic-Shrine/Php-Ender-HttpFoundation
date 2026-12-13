@@ -1,0 +1,18 @@
+{
+  "ender.http.request_failed": "Permintaan Gagal",
+  "ender.http.access_denied": "Akses Ditolak",
+  "ender.http.cookie_lifetime_invalid": "Seumur hidup kue tidak valid.",
+  "ender.http.cookie_name_or_path_invalid": "Nama cookie atau path tidak valid.",
+  "ender.http.cookie_policy_invalid": "Kebijakan cookie tidak valid.",
+  "ender.http.cookie_security_invalid": "Kue tidak memenuhi kebijakan keamanan yang diperlukan.",
+  "ender.http.exception_status_invalid": "Status galat HTTP diperlukan.",
+  "ender.http.problem_response_invalid": "Respon galat memerlukan status galat HTTP dan judul.",
+  "ender.http.redirect_destination_invalid": "Tujuan redirect tidak valid.",
+  "ender.http.redirect_status_invalid": "Status redirect tidak valid.",
+  "ender.http.request_attribute_required": "Sebuah nama atribut permintaan diperlukan.",
+  "ender.http.request_json_invalid": "Tubuh permintaan berisi JSON tidak valid.",
+  "ender.http.request_json_structure": "Tubuh permintaan harus menjadi objek JSON atau array.",
+  "ender.http.request_target_invalid": "Metode permintaan atau path tak valid.",
+  "ender.http.response_header_invalid": "Sebuah header response tidak valid.",
+  "ender.http.response_status_invalid": "Status respons tidak valid."
+}

@@ -1,0 +1,18 @@
+{
+  "ender.http.request_failed": "Moka Moka",
+  "ender.http.access_denied": "Moka",
+  "ender.http.cookie_lifetime_invalid": "Pitsi ya go ya go ya go ya go ya go ya go ya go ya go.",
+  "ender.http.cookie_name_or_path_invalid": "Pitsi ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go.",
+  "ender.http.cookie_policy_invalid": "Pitsi ya cookie ya go go go go go go go.",
+  "ender.http.cookie_security_invalid": "Pitsi ya Pitsi ya Pitsi ya Pitsi ya Pitsi.",
+  "ender.http.exception_status_invalid": "HTTP ya go go go go go go go go go go go go go.",
+  "ender.http.problem_response_invalid": "Moka ya motolo ya motolo ya motolo ya motolo ya motolo ya motolo ya motolo ya motolo ya motolo ya motolo ya motolo.",
+  "ender.http.redirect_destination_invalid": "Moka go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go",
+  "ender.http.redirect_status_invalid": "Moka ya moka ya moka ya moka ya moka.",
+  "ender.http.request_attribute_required": "Moka ya go ya go ya go ya go ya go ya go ya go.",
+  "ender.http.request_json_invalid": "Pitsi ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go.",
+  "ender.http.request_json_structure": "Pitsi ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go.",
+  "ender.http.request_target_invalid": "Metho ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go.",
+  "ender.http.response_header_invalid": "Moka ya motho ya motho ya motho ya motho ya motho ya motho ya motho.",
+  "ender.http.response_status_invalid": "Moka ya go ya go ya go ya go ya go ya go ya go."
+}

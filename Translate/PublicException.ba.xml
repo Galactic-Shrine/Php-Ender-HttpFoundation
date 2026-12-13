@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Ғаризаларҙы Неуспех</text>
+  <text key="ender.http.access_denied">Цитата килтереү</text>
+  <text key="ender.http.cookie_lifetime_invalid">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда</text>
+  <text key="ender.http.cookie_name_or_path_invalid">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.http.cookie_policy_invalid">Цитата килтереү индексы ағымдағы йылда.</text>
+  <text key="ender.http.cookie_security_invalid">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.http.exception_status_invalid">Цитата килтергән HTTP error status.</text>
+  <text key="ender.http.problem_response_invalid">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.http.redirect_destination_invalid">Цитата килтереү индексы менән сағыштырғанда.</text>
+  <text key="ender.http.redirect_status_invalid">Цитата килтереү индексы менән зарарланыу осрағы – 27,1 процент, вертикаль</text>
+  <text key="ender.http.request_attribute_required">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы.</text>
+  <text key="ender.http.request_json_invalid">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.http.request_json_structure">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.http.request_target_invalid">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.http.response_header_invalid">Цитата килтереү индексы ағымдағы йылда.</text>
+  <text key="ender.http.response_status_invalid">Цитата килтереү индексы менән сағыштырғанда.</text>
+</translations>

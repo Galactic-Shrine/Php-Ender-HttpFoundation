@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">د درخواست ناکام</text>
+  <text key="ender.http.access_denied">د انټرنیټ د رد</text>
+  <text key="ender.http.cookie_lifetime_invalid">د کوکی د عمر نامناسب دی.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">د کوکیو نام یا پړاو نښل کیږي.</text>
+  <text key="ender.http.cookie_policy_invalid">د کوکیو سیاست نلري.</text>
+  <text key="ender.http.cookie_security_invalid">د کوکی د اړتيا د امنیت سیاست سره نده.</text>
+  <text key="ender.http.exception_status_invalid">د HTTP خطا وضعیت اړتیا لري.</text>
+  <text key="ender.http.problem_response_invalid">د خطا جواب د HTTP خطا وضعیت او د عنوان اړتیا لري.</text>
+  <text key="ender.http.redirect_destination_invalid">د مرستې د مقصد نلري.</text>
+  <text key="ender.http.redirect_status_invalid">د رڼا د حالت نلد دی.</text>
+  <text key="ender.http.request_attribute_required">د درخواست د انټیټ نام اړتیا لري.</text>
+  <text key="ender.http.request_json_invalid">د درخواست کچه شامل دي غیرفعال JSON.</text>
+  <text key="ender.http.request_json_structure">د درخواست د بدن باید د JSON د اشیاء او یا د رڼا شي.</text>
+  <text key="ender.http.request_target_invalid">د درخواست د روش یا پړاو نافل دی.</text>
+  <text key="ender.http.response_header_invalid">د ردیابی سر غیرفعال دی.</text>
+  <text key="ender.http.response_status_invalid">د رد وضعیت نامناسب دی.</text>
+</translations>

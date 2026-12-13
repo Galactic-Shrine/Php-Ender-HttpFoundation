@@ -1,0 +1,18 @@
+{
+  "ender.http.request_failed": "Neizdevās pieprasīt",
+  "ender.http.access_denied": "Piekļuve liegta",
+  "ender.http.cookie_lifetime_invalid": "Sīkdatņu kalpošanas laiks nav derīgs.",
+  "ender.http.cookie_name_or_path_invalid": "Sīkdatņu nosaukums vai ceļš nav derīgs.",
+  "ender.http.cookie_policy_invalid": "Sīkdatņu politika nav derīga.",
+  "ender.http.cookie_security_invalid": "Sīkdatne neatbilst nepieciešamajai drošības politikai.",
+  "ender.http.exception_status_invalid": "Nepieciešams HTTP kļūdu statuss.",
+  "ender.http.problem_response_invalid": "Kļūdas atbildei nepieciešams HTTP kļūdas statuss un virsraksts.",
+  "ender.http.redirect_destination_invalid": "Mērķa pārvirzīšana nav derīga.",
+  "ender.http.redirect_status_invalid": "Novirzīšanas statuss nav derīgs.",
+  "ender.http.request_attribute_required": "Nepieciešams pieprasījuma atribūta nosaukums.",
+  "ender.http.request_json_invalid": "Pieprasījuma struktūra satur nederīgu JSON.",
+  "ender.http.request_json_structure": "Pieprasījuma saņēmējai iestādei jābūt JSON objektam vai masīvam.",
+  "ender.http.request_target_invalid": "Pieprasījuma metode vai ceļš nav derīgs.",
+  "ender.http.response_header_invalid": "Atbildes galvene nav derīga.",
+  "ender.http.response_status_invalid": "Atbildes statuss nav derīgs."
+}

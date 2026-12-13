@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="uz" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.http.request_failed" xml:space="preserve"><source>Request Failed</source><target>İsteyizdi</target></trans-unit>
+      <trans-unit id="ender.http.access_denied" xml:space="preserve"><source>Access Denied</source><target>Aksizdan bo‘di</target></trans-unit>
+      <trans-unit id="ender.http.cookie_lifetime_invalid" xml:space="preserve"><source>The cookie lifetime is invalid.</source><target>Cookie&#x27;nin ömür bo‘zadi va‘zadi.</target></trans-unit>
+      <trans-unit id="ender.http.cookie_name_or_path_invalid" xml:space="preserve"><source>The cookie name or path is invalid.</source><target>Cookie&#x27;nin adı ya koʻyʻyʻyʻyʻyʻyʻyʻyʻyʻyʻy.</target></trans-unit>
+      <trans-unit id="ender.http.cookie_policy_invalid" xml:space="preserve"><source>The cookie policy is invalid.</source><target>Cookie politikat bilan valib.</target></trans-unit>
+      <trans-unit id="ender.http.cookie_security_invalid" xml:space="preserve"><source>The cookie does not meet the required security policy.</source><target>Cookie&#x27;nin va&#x27;qiziziziziziziziziziziziz.</target></trans-unit>
+      <trans-unit id="ender.http.exception_status_invalid" xml:space="preserve"><source>An HTTP error status is required.</source><target>Bir HTTP error status va‘zadi.</target></trans-unit>
+      <trans-unit id="ender.http.problem_response_invalid" xml:space="preserve"><source>The error response requires an HTTP error status and a title.</source><target>Bir HTTP error status və bir baştadi va‘zadi.</target></trans-unit>
+      <trans-unit id="ender.http.redirect_destination_invalid" xml:space="preserve"><source>The redirect destination is invalid.</source><target>Tariftir bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan.</target></trans-unit>
+      <trans-unit id="ender.http.redirect_status_invalid" xml:space="preserve"><source>The redirect status is invalid.</source><target>U&#x27;qizga bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan.</target></trans-unit>
+      <trans-unit id="ender.http.request_attribute_required" xml:space="preserve"><source>A request attribute name is required.</source><target>Bir isnami isnami isnami isnami isnami isnami.</target></trans-unit>
+      <trans-unit id="ender.http.request_json_invalid" xml:space="preserve"><source>The request body contains invalid JSON.</source><target>U&#x27;qotni bilan bilan bilan bilan bilan bilan bilan bilan qotni.</target></trans-unit>
+      <trans-unit id="ender.http.request_json_structure" xml:space="preserve"><source>The request body must be a JSON object or array.</source><target>U&#x27;qotni o&#x27;qotni o&#x27;qotni o&#x27;qotni o&#x27;qotni o&#x27;qotni o&#x27;qotni o&#x27;qotni o&#x27;qotni o&#x27;qotni o&#x27;qotni o&#x27;qotni o&#x27;qotni o&#x27;qotni o&#x27;qotni o&#x27;qotni o&#x27;qotni o&#x27;qotni o&#x27;qotni o&#x27;qotni o&#x27;qotni o&#x27;qotni o&#x27;qotni o&#x27;qotni o&#x27;qotni o&#x27;</target></trans-unit>
+      <trans-unit id="ender.http.request_target_invalid" xml:space="preserve"><source>The request method or path is invalid.</source><target>Yiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiy</target></trans-unit>
+      <trans-unit id="ender.http.response_header_invalid" xml:space="preserve"><source>A response header is invalid.</source><target>Reaksiyat bir başlar valib.</target></trans-unit>
+      <trans-unit id="ender.http.response_status_invalid" xml:space="preserve"><source>The response status is invalid.</source><target>Reaksiyat bilan bilan valib.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

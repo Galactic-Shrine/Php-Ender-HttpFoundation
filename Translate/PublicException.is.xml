@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Skiljan er ekki</text>
+  <text key="ender.http.access_denied">Aðgangur neitað</text>
+  <text key="ender.http.cookie_lifetime_invalid">Cookie lifandi er neikvæð.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">Nafn eða leiður á cookie er óþekkt.</text>
+  <text key="ender.http.cookie_policy_invalid">Hugmyndin um cookie er óþægilegt.</text>
+  <text key="ender.http.cookie_security_invalid">Cookie er ekki í samræmi við nauðsynlegur öryggisreglur.</text>
+  <text key="ender.http.exception_status_invalid">Það er nauðsynlegt að hafa HTTP mistök.</text>
+  <text key="ender.http.problem_response_invalid">Það er nauðsynlegt að svara á mistök að HTTP mistökstaða og titla.</text>
+  <text key="ender.http.redirect_destination_invalid">Ákvarðanir um leiðbeiningu eru neikvæð.</text>
+  <text key="ender.http.redirect_status_invalid">Áætlunin er óþægilegt.</text>
+  <text key="ender.http.request_attribute_required">Námskeiðin er nauðsynleg.</text>
+  <text key="ender.http.request_json_invalid">Sjálfsögnunin inniheldur JSON.</text>
+  <text key="ender.http.request_json_structure">Sjálfsögnin verður að vera JSON hlutur eða hliðar.</text>
+  <text key="ender.http.request_target_invalid">Hugmyndin eða leiðin er óþekkt.</text>
+  <text key="ender.http.response_header_invalid">Reaktor header er óþægilegt.</text>
+  <text key="ender.http.response_status_invalid">Ástand viðbrögð er óþekkt.</text>
+</translations>

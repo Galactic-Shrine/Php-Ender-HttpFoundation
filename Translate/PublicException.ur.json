@@ -1,0 +1,18 @@
+{
+  "ender.http.request_failed": "درخواست ناکام ہو گئی",
+  "ender.http.access_denied": "رسائی رسائی",
+  "ender.http.cookie_lifetime_invalid": "کُل‌وقتی خدمت کی زندگی غلط نہیں ہے ۔",
+  "ender.http.cookie_name_or_path_invalid": "کوکو نام یا راہ غلط ہے ۔",
+  "ender.http.cookie_policy_invalid": "کوکو کی پالیسی ناجائز ہے ۔",
+  "ender.http.cookie_security_invalid": "کوکیش لازمی حفاظتی پالیسی کو پورا نہیں کرتا۔",
+  "ender.http.exception_status_invalid": "ایچ ٹی ٹی پی غلطی کی حالت درکار ہے.",
+  "ender.http.problem_response_invalid": "غلطی کے جواب میں HTP غلطی کی حیثیت اور عنوان درکار ہے.",
+  "ender.http.redirect_destination_invalid": "اسکے برعکس ، یہ ایک ایسا کام ہے جس کی وجہ سے اُس کا انجام بُرا ہوتا ہے ۔",
+  "ender.http.redirect_status_invalid": "یہ نامناسب نہیں ہے ۔",
+  "ender.http.request_attribute_required": "درخواست نام مطلوب ہے.",
+  "ender.http.request_json_invalid": "درخواست گزار جسم میں نامناسب جِلد موجود ہے ۔",
+  "ender.http.request_json_structure": "درخواست کردہ جسم جِلد یا قطار ہونا ضروری ہے۔",
+  "ender.http.request_target_invalid": "درخواست طریقہ یا راہ غیر منصفانہ ہے۔",
+  "ender.http.response_header_invalid": "جواب دینے والا غلط ہے ۔",
+  "ender.http.response_status_invalid": "جواب کی حالت ناجائز ہے۔"
+}

@@ -1,0 +1,18 @@
+{
+  "ender.http.request_failed": "La peticion es fallida",
+  "ender.http.access_denied": "Accés negat",
+  "ender.http.cookie_lifetime_invalid": "La vida de la cookie es invalida.",
+  "ender.http.cookie_name_or_path_invalid": "Lo nom o la ruta de la cookie es invalida.",
+  "ender.http.cookie_policy_invalid": "La politica de cookies es invalida.",
+  "ender.http.cookie_security_invalid": "Lo cookie se complèt pas la politica de seguretat exigida.",
+  "ender.http.exception_status_invalid": "Es necessari un estat d'error HTTP.",
+  "ender.http.problem_response_invalid": "La responsa d'errors requere un estat d'errors HTTP e un títol.",
+  "ender.http.redirect_destination_invalid": "Lo destinatari de la redirecion es invalida.",
+  "ender.http.redirect_status_invalid": "Lo estat de redirect es invalid.",
+  "ender.http.request_attribute_required": "Se pòt demandar un nom d'atribut.",
+  "ender.http.request_json_invalid": "L'òrdre de peticion contenguèt una JSON invalida.",
+  "ender.http.request_json_structure": "L'òrdre de demandas pòt èsser un objecte JSON o un array.",
+  "ender.http.request_target_invalid": "Lo mètode o la rota de la demanda es invalida.",
+  "ender.http.response_header_invalid": "Una responsa qu'ei inexistenta.",
+  "ender.http.response_status_invalid": "Lo estat de responsa es inexistent."
+}

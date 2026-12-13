@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Запит на в&#x27;язану</text>
+  <text key="ender.http.access_denied">Доступ до відмов</text>
+  <text key="ender.http.cookie_lifetime_invalid">Термін служби cookie недійсний.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">Назва файлу cookie або шлях недійсний.</text>
+  <text key="ender.http.cookie_policy_invalid">Політика cookie недійсна.</text>
+  <text key="ender.http.cookie_security_invalid">Файл cookie не відповідає за необхідну політику безпеки.</text>
+  <text key="ender.http.exception_status_invalid">Необхідний статус HTTP-повідомлення.</text>
+  <text key="ender.http.problem_response_invalid">Відповідь про помилку вимагає статусу HTTP-повідомлень та заголовку.</text>
+  <text key="ender.http.redirect_destination_invalid">Перенаправлення призначення недійсним.</text>
+  <text key="ender.http.redirect_status_invalid">Недійсний статус перенаправлення.</text>
+  <text key="ender.http.request_attribute_required">Необхідно ім&#x27;я атрибута запиту.</text>
+  <text key="ender.http.request_json_invalid">Корпус запиту містить недійсний JSON.</text>
+  <text key="ender.http.request_json_structure">Корпус запиту повинен бути об&#x27;єктом JSON або масивом.</text>
+  <text key="ender.http.request_target_invalid">Спосіб запиту або шлях недійсний.</text>
+  <text key="ender.http.response_header_invalid">Заголовок відповіді недійсний.</text>
+  <text key="ender.http.response_status_invalid">Статус відповіді недійсний.</text>
+</translations>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Bigo ang Paghingi</text>
+  <text key="ender.http.access_denied">Isinumpa ang Access</text>
+  <text key="ender.http.cookie_lifetime_invalid">Ang habang - buhay ng cookie ay walang bisa.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">Walang bisa ang pangalan o landas ng cookie.</text>
+  <text key="ender.http.cookie_policy_invalid">Ang patakarang cookie ay walang bisa.</text>
+  <text key="ender.http.cookie_security_invalid">Hindi natutugunan ng cookie ang kinakailangang patakarang panseguridad.</text>
+  <text key="ender.http.exception_status_invalid">Kailangan ang isang HTTP error status.</text>
+  <text key="ender.http.problem_response_invalid">Ang maling tugon ay nangangailangan ng katayuang pang-HTP error at isang titulo.</text>
+  <text key="ender.http.redirect_destination_invalid">Walang bisa ang lugar na iyon.</text>
+  <text key="ender.http.redirect_status_invalid">Walang bisa ang kalagayang redirect.</text>
+  <text key="ender.http.request_attribute_required">Kailangan ang isang kahilingang attribute.</text>
+  <text key="ender.http.request_json_invalid">Ang request body ay naglalaman ng imbalidong JSON.</text>
+  <text key="ender.http.request_json_structure">Ang hinihinging katawan ay dapat na isang JSON o array.</text>
+  <text key="ender.http.request_target_invalid">Ang paraan o landas ng paghiling ay hindi tanggap.</text>
+  <text key="ender.http.response_header_invalid">Ang isang headater ay walang bisa.</text>
+  <text key="ender.http.response_status_invalid">Ang kalagayan ng pagtugon ay walang bisa.</text>
+</translations>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">La demanda ye fallida</text>
+  <text key="ender.http.access_denied">Accesu negáu</text>
+  <text key="ender.http.cookie_lifetime_invalid">La duración de la cookie ye invalida.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">El nome o ruta de la cookie ye invalida.</text>
+  <text key="ender.http.cookie_policy_invalid">La política de cookies ye invalida.</text>
+  <text key="ender.http.cookie_security_invalid">La cookie nun cumple la política de seguridá requerida.</text>
+  <text key="ender.http.exception_status_invalid">Un error HTTP ye necesariu.</text>
+  <text key="ender.http.problem_response_invalid">La respuesta d&#x27;error requieren un estatus d&#x27;error HTTP y un títulu.</text>
+  <text key="ender.http.redirect_destination_invalid">El destín de redirigción ye invalida.</text>
+  <text key="ender.http.redirect_status_invalid">El estatus de redirigción ye inadecuáu.</text>
+  <text key="ender.http.request_attribute_required">El nome de l&#x27;atribución ye necesariu.</text>
+  <text key="ender.http.request_json_invalid">El cuerpu de la solicitud contién JSON inadecuáu.</text>
+  <text key="ender.http.request_json_structure">El cuerpu de solicitud debe ser un objetu o array JSON.</text>
+  <text key="ender.http.request_target_invalid">El procedimientu o ruta de la solicitud ye invalida.</text>
+  <text key="ender.http.response_header_invalid">Un xefe de respuesta ye invalida.</text>
+  <text key="ender.http.response_status_invalid">El estatus de respuesta ye inadecuáu.</text>
+</translations>

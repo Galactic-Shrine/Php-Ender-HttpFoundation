@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Pedido Falhou.</text>
+  <text key="ender.http.access_denied">Acesso negado.</text>
+  <text key="ender.http.cookie_lifetime_invalid">O tempo de vida do biscoito é inválido.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">O nome do cookie ou caminho é inválido.</text>
+  <text key="ender.http.cookie_policy_invalid">A política de cookies é inválida.</text>
+  <text key="ender.http.cookie_security_invalid">O biscoito não atende à política de segurança necessária.</text>
+  <text key="ender.http.exception_status_invalid">Um estado de erro HTTP é necessário.</text>
+  <text key="ender.http.problem_response_invalid">A resposta de erro requer um status de erro HTTP e um título.</text>
+  <text key="ender.http.redirect_destination_invalid">O destino de redirecionamento é inválido.</text>
+  <text key="ender.http.redirect_status_invalid">O estado de redirecionamento é inválido.</text>
+  <text key="ender.http.request_attribute_required">Um atributo de pedido é necessário.</text>
+  <text key="ender.http.request_json_invalid">O corpo do pedido contém JSON inválido.</text>
+  <text key="ender.http.request_json_structure">O corpo de solicitação deve ser um objeto ou uma matriz JSON.</text>
+  <text key="ender.http.request_target_invalid">O método de solicitação ou caminho é inválido.</text>
+  <text key="ender.http.response_header_invalid">Um cabeçalho de resposta é inválido.</text>
+  <text key="ender.http.response_status_invalid">O estado de resposta é inválido.</text>
+</translations>

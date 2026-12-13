@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">הבקשה נכשלה</text>
+  <text key="ender.http.access_denied">גישה Denied</text>
+  <text key="ender.http.cookie_lifetime_invalid">חיי ה-Cookie אינם חוקיים.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">שם העוגייה או הנתיב אינו חוקי.</text>
+  <text key="ender.http.cookie_policy_invalid">מדיניות ה-cookie אינה בתוקף.</text>
+  <text key="ender.http.cookie_security_invalid">העוגייה אינה עומדת במדיניות הביטחון הנדרשת.</text>
+  <text key="ender.http.exception_status_invalid">נדרש מצב שגיאה HTTP.</text>
+  <text key="ender.http.problem_response_invalid">תגובת השגיאה דורשת סטטוס שגיאה HTTP ותואר.</text>
+  <text key="ender.http.redirect_destination_invalid">יעד ההפניה הוא בלתי חוקי.</text>
+  <text key="ender.http.redirect_status_invalid">מצב ההפניה הוא בלתי חוקי.</text>
+  <text key="ender.http.request_attribute_required">נדרש שם פרטי בקשה.</text>
+  <text key="ender.http.request_json_invalid">גוף הבקשה מכיל ג&#x27;ייסון לא חוקי.</text>
+  <text key="ender.http.request_json_structure">גוף הבקשה חייב להיות אובייקט או מערך JSON.</text>
+  <text key="ender.http.request_target_invalid">שיטת הבקשה או הנתיב אינה בתוקף.</text>
+  <text key="ender.http.response_header_invalid">ראש תגובה הוא לא חוקי.</text>
+  <text key="ender.http.response_status_invalid">מצב התגובה הוא בלתי חוקי.</text>
+</translations>

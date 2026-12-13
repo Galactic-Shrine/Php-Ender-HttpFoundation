@@ -1,0 +1,18 @@
+{
+  "ender.http.request_failed": "Сураныч аткарылбай калды",
+  "ender.http.access_denied": "Колдонуудан баш тартуу",
+  "ender.http.cookie_lifetime_invalid": "Кукилердин өмүрү жараксыз.",
+  "ender.http.cookie_name_or_path_invalid": "Кукилердин аталышы же жолу жараксыз.",
+  "ender.http.cookie_policy_invalid": "Куки саясаты жараксыз.",
+  "ender.http.cookie_security_invalid": "Куки талап кылынган коопсуздук саясатына жооп бербейт.",
+  "ender.http.exception_status_invalid": "HTTP ката статусу талап кылынат.",
+  "ender.http.problem_response_invalid": "Катага жооп берүү үчүн HTTP ката статусу жана аталышы талап кылынат.",
+  "ender.http.redirect_destination_invalid": "Башка багытка багыттоо жараксыз.",
+  "ender.http.redirect_status_invalid": "Башка жакка багыттоо статусу жараксыз.",
+  "ender.http.request_attribute_required": "Суранычтын атрибутунун аталышы талап кылынат.",
+  "ender.http.request_json_invalid": "Сураныч берүүчү органда жараксыз JSON бар.",
+  "ender.http.request_json_structure": "Сураныч берүүчү орган JSON объектиси же массиви болушу керек.",
+  "ender.http.request_target_invalid": "Суранычтын ыкмасы же жолу жараксыз.",
+  "ender.http.response_header_invalid": "Жооп берүүчү баш тамга жараксыз.",
+  "ender.http.response_status_invalid": "Жооп берүү статусу жараксыз."
+}

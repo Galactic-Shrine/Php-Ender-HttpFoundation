@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">መጋቢት አግኝቷል</text>
+  <text key="ender.http.access_denied">መኖሪያ ቤት ጓደኛ</text>
+  <text key="ender.http.cookie_lifetime_invalid">የክክክዎት የክክክዎት የክክክዎት የክክክዎት የክክክዎት የክክክዎት የክክክዎት የክክክዎት</text>
+  <text key="ender.http.cookie_name_or_path_invalid">የኮክዎን ስም ወይም የክክክዎን መኖሪያ ቤት አግኝቷል.</text>
+  <text key="ender.http.cookie_policy_invalid">የ Cookie Policy በይነሰ ነው.</text>
+  <text key="ender.http.cookie_security_invalid">የክክክዎን የክክክዎን የክክክዎን የክክክዎን የክክክዎን የክክክዎን የክክክዎን የክክክዎን የክክክዎን የክክክዎን የክክክዎን የክክክዎን የክክክዎን</text>
+  <text key="ender.http.exception_status_invalid">የ HTTP ስሪት ስሪት ይፈልጋሉ.</text>
+  <text key="ender.http.problem_response_invalid">በ HTTP ስሪት ስሪት ስሪት ስሪት ስሪት ስሪት ስሪት ስሪት ስሪት ስሪት ስሪት ስሪት ስሪት</text>
+  <text key="ender.http.redirect_destination_invalid">መጨረሻው መጨረሻው መጨረሻው መጨረሻው መጨረሻው መጨረሻው መጨረሻው</text>
+  <text key="ender.http.redirect_status_invalid">የሙከራ ስሜት አግኝቷል.</text>
+  <text key="ender.http.request_attribute_required">እባክዎን አግኝቷል ፡፡ ፡፡ ፡፡</text>
+  <text key="ender.http.request_json_invalid">የፈጠራ የ JSON የተወሰነ ነው.</text>
+  <text key="ender.http.request_json_structure">የሙከራ መድሃኒት የ JSON መድሃኒት ወይም መድሃኒት ነው.</text>
+  <text key="ender.http.request_target_invalid">የሙከራ መሣሪያ ወይም የሙከራ መሣሪያ የሙከራ መሣሪያ ወይም የሙከራ መሣሪያ ወይም የሙከራ መሣሪያ ወይም የሙከራ መሣሪያ ወይም የሙከራ መሣሪያ ወይም የሙከራ መሣሪያ ወይም የሙከራ መሣሪያ.</text>
+  <text key="ender.http.response_header_invalid">የሙከራ መጋቢት አግኝቷል.</text>
+  <text key="ender.http.response_status_invalid">የመስመር ላይ ስሜት አግኝቷል.</text>
+</translations>

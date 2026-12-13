@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Ƙungiyar Ƙungiyar</text>
+  <text key="ender.http.access_denied">Tuntun Dai</text>
+  <text key="ender.http.cookie_lifetime_invalid">The cookie ne mai amfani da tafiya.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">The cookie name or path ne mai amfani.</text>
+  <text key="ender.http.cookie_policy_invalid">The Cookie Policy ne mai amfani.</text>
+  <text key="ender.http.cookie_security_invalid">The cookie ne sa&#x27;an aiki da kayan aiki da kayan aiki.</text>
+  <text key="ender.http.exception_status_invalid">HTTP error status ne mai kyau.</text>
+  <text key="ender.http.problem_response_invalid">The error response requires a HTTP error status da kuma a title.</text>
+  <text key="ender.http.redirect_destination_invalid">The redirect destination ne mai kyau.</text>
+  <text key="ender.http.redirect_status_invalid">The redirect status ne mai kyau.</text>
+  <text key="ender.http.request_attribute_required">Ina da wani wani wani wani wani wani wani wani wani wani wani wani wani wani wani wani wani wani wani wani wani wani.</text>
+  <text key="ender.http.request_json_invalid">Yadda ya ce ne JSON.</text>
+  <text key="ender.http.request_json_structure">The tafiya body must be a JSON object or array.</text>
+  <text key="ender.http.request_target_invalid">The tafiya ko tafiya da tafiya da tafiya da tafiya da tafiya.</text>
+  <text key="ender.http.response_header_invalid">Sa&#x27;an yanar yanar yanar yanar yanar yanar yanar.</text>
+  <text key="ender.http.response_status_invalid">The respons status ne mai amfani.</text>
+</translations>

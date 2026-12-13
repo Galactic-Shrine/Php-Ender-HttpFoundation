@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Lelo</text>
+  <text key="ender.http.access_denied">Kombo</text>
+  <text key="ender.http.cookie_lifetime_invalid">Kokomi Kokomi Kokomi Kokomi Kokomi Kokomi Kokomi Kokomi</text>
+  <text key="ender.http.cookie_name_or_path_invalid">Cookie na nama na lalango ya makolinhot.</text>
+  <text key="ender.http.cookie_policy_invalid">Cookie politika ya makolinhot.</text>
+  <text key="ender.http.cookie_security_invalid">Kokomi na kokomi na kokomi na kokomi na kokomi.</text>
+  <text key="ender.http.exception_status_invalid">ETENI YA HTTP.</text>
+  <text key="ender.http.problem_response_invalid">Posa ya makolinhot na makolinhot na makolinhot na makolinhot na makolinhot na makolinhot.</text>
+  <text key="ender.http.redirect_destination_invalid">ETENI YA ETENI YA ETENI YA ETENI YA ETENI YA ETENI YA ETENI YA ETENI</text>
+  <text key="ender.http.redirect_status_invalid">Na na na na na na na na na na na</text>
+  <text key="ender.http.request_attribute_required">Na na na na na na na na na na na na na na</text>
+  <text key="ender.http.request_json_invalid">Lelo ya melo ya melo ya melo ya melo ya melo ya melo ya melo ya melo ya melo ya melo ya melo ya melo ya melo ya melo ya melo ya melo.</text>
+  <text key="ender.http.request_json_structure">Lelo ya melo ya melo ya melo ya melo ya melo ya melo ya melo ya melo ya melo ya melo ya melo ya melo ya melo ya melo ya melo.</text>
+  <text key="ender.http.request_target_invalid">Metoda ya melo ya melo ya melo ya melo ya melo.</text>
+  <text key="ender.http.response_header_invalid">Sango ya makolinhot na makolinhot.</text>
+  <text key="ender.http.response_status_invalid">Na na na na na na na na na na</text>
+</translations>

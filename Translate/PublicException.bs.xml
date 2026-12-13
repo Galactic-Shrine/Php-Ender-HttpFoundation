@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Zahtjev neuspješan</text>
+  <text key="ender.http.access_denied">Odbijanje pristupa</text>
+  <text key="ender.http.cookie_lifetime_invalid">Životni vijek kolačića je nevažeći.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">Ime kolačića ili put je nevažeći.</text>
+  <text key="ender.http.cookie_policy_invalid">Politika kolačića je nevažeća.</text>
+  <text key="ender.http.cookie_security_invalid">Kolačić ne ispunjava potrebnu sigurnosnu politiku.</text>
+  <text key="ender.http.exception_status_invalid">Potrebna je HTTP greška.</text>
+  <text key="ender.http.problem_response_invalid">Odgovor na grešku zahtijeva status greške HTTP i naslov.</text>
+  <text key="ender.http.redirect_destination_invalid">Odredište za preusmjeravanje je nevažeće.</text>
+  <text key="ender.http.redirect_status_invalid">Stanje preusmjeravanja je nevažeće.</text>
+  <text key="ender.http.request_attribute_required">Potrebno je dodijeliti ime za prijavu.</text>
+  <text key="ender.http.request_json_invalid">Zahtjevni organ sadrži nevažeći JSON.</text>
+  <text key="ender.http.request_json_structure">Zahtjevni organ mora biti JSON objekt ili red.</text>
+  <text key="ender.http.request_target_invalid">Metoda ili put zahteva je nevažeći.</text>
+  <text key="ender.http.response_header_invalid">Naslov odgovora je nevažeći.</text>
+  <text key="ender.http.response_status_invalid">Status odgovora je nevažeći.</text>
+</translations>

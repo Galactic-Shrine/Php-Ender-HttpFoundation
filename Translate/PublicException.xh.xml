@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Ukucaciswa</text>
+  <text key="ender.http.access_denied">Ukucaciswa</text>
+  <text key="ender.http.cookie_lifetime_invalid">I-Cookie ye-Lifetime ye-Lifetime ye-Lifetime ye-Lifetime ye-Lifetime ye-Lifetime ye-Lifetime ye-Lifetime ye-Lifetime ye-Lifetime.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">I-cookie amacebiso okanye i-roads isikhwama.</text>
+  <text key="ender.http.cookie_policy_invalid">I-Cookie isikhwama isikhwama.</text>
+  <text key="ender.http.cookie_security_invalid">I-cookie ayikwazi ukufumana iinkqubo ye-security.</text>
+  <text key="ender.http.exception_status_invalid">I-HTTP error status isicelo.</text>
+  <text key="ender.http.problem_response_invalid">I-Error Response kufuneka i-HTTP error status kunye ne-Title.</text>
+  <text key="ender.http.redirect_destination_invalid">Ukusetyenziswa kwindawo ye-redirect kuyinto kwakhona.</text>
+  <text key="ender.http.redirect_status_invalid">I-status ye-redirect ayikwazi.</text>
+  <text key="ender.http.request_attribute_required">I-Addition Name is required.</text>
+  <text key="ender.http.request_json_invalid">I-customer ye-customer ye-customer ye-customer ye-customer ye-customer ye-customer ye-customer ye-customer ye-customer ye-customer.</text>
+  <text key="ender.http.request_json_structure">Umthamo leyo leyo leyo leyo leyo leyo leyo leyo leyo leyo.</text>
+  <text key="ender.http.request_target_invalid">I-methode okanye i-path yeentlawulo yeentlawulo yeentlawulo.</text>
+  <text key="ender.http.response_header_invalid">I-Header ye-Response ye-Invalid.</text>
+  <text key="ender.http.response_status_invalid">Ukusetyenziswa kwisetyenziswa kwisetyenziswa.</text>
+</translations>

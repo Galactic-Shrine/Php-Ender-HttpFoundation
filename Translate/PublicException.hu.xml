@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">A kérelem nem sikerült</text>
+  <text key="ender.http.access_denied">Hozzáférés megtagadva</text>
+  <text key="ender.http.cookie_lifetime_invalid">A süti élete érvénytelen.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">A cookie név vagy útvonal érvénytelen.</text>
+  <text key="ender.http.cookie_policy_invalid">A sütis szabály érvénytelen.</text>
+  <text key="ender.http.cookie_security_invalid">A cookie nem felel meg a szükséges biztonsági politikának.</text>
+  <text key="ender.http.exception_status_invalid">HTTP hibaállapot szükséges.</text>
+  <text key="ender.http.problem_response_invalid">A hibajelzés HTTP hibaállapotot és címet igényel.</text>
+  <text key="ender.http.redirect_destination_invalid">Az átirányított célállomás érvénytelen.</text>
+  <text key="ender.http.redirect_status_invalid">Az átirányított állapot érvénytelen.</text>
+  <text key="ender.http.request_attribute_required">Kérés attribútum név szükséges.</text>
+  <text key="ender.http.request_json_invalid">A kérvényező szerv érvénytelen JSON-t tartalmaz.</text>
+  <text key="ender.http.request_json_structure">A kérõ szerv legyen JSON objektum vagy tömb.</text>
+  <text key="ender.http.request_target_invalid">A kérési módszer vagy útvonal érvénytelen.</text>
+  <text key="ender.http.response_header_invalid">A válaszfejléc érvénytelen.</text>
+  <text key="ender.http.response_status_invalid">A válasz állapota érvénytelen.</text>
+</translations>

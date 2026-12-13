@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Заявы не справіліся</text>
+  <text key="ender.http.access_denied">Адказаны доступ</text>
+  <text key="ender.http.cookie_lifetime_invalid">Свіслач для археолага - сапраўдны рай.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">Імёны cookie або шлях невызначаны.</text>
+  <text key="ender.http.cookie_policy_invalid">Cookie-паліцыя невядомая.</text>
+  <text key="ender.http.cookie_security_invalid">Cookie не адпавядае вызначанай палітыкай бяспекі.</text>
+  <text key="ender.http.exception_status_invalid">Забяспечаны статус HTTP.</text>
+  <text key="ender.http.problem_response_invalid">Заявы пра абмежаванне адказнасці патрабуюць статусу HTTP і заголову.</text>
+  <text key="ender.http.redirect_destination_invalid">Медыцынскія даследаванні небяспечныя.</text>
+  <text key="ender.http.redirect_status_invalid">Статус перадачы невызначаны.</text>
+  <text key="ender.http.request_attribute_required">Заявы аб атыфікацыі імёнаў.</text>
+  <text key="ender.http.request_json_invalid">Заявы ў корпусе ўключае невядомае JSON.</text>
+  <text key="ender.http.request_json_structure">Запрашальны корпус павінна быць JSON-аб&#x27;ект або рэй.</text>
+  <text key="ender.http.request_target_invalid">Заявы і абмоўкі пра абмежаванне адказнасці не працуюць.</text>
+  <text key="ender.http.response_header_invalid">Заявы пра абмежаванне адказнасці невызначаны.</text>
+  <text key="ender.http.response_status_invalid">Статус адказнасці невызначаны.</text>
+</translations>

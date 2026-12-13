@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">मागणी असफल</text>
+  <text key="ender.http.access_denied">प्रवेश अस्वीकार</text>
+  <text key="ender.http.cookie_lifetime_invalid">कुकीच्या आयुष्याची अभाव आहे.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">कुकीचा नाव किंवा मार्ग अयोग्य आहे.</text>
+  <text key="ender.http.cookie_policy_invalid">कुकीच्या राजकारणा अयोग्य आहे.</text>
+  <text key="ender.http.cookie_security_invalid">कुकीज आवश्यक सुरक्षा राजकारण पूर्ण करत नाही.</text>
+  <text key="ender.http.exception_status_invalid">HTTP त्रुटिची परिस्थिती आवश्यक आहे.</text>
+  <text key="ender.http.problem_response_invalid">त्रुटि प्रतिक्रियासाठी एक HTTP त्रुटि स्थिती आणि एक शीर्षक आवश्यक आहे.</text>
+  <text key="ender.http.redirect_destination_invalid">रीडायरेक्ट डिजिटल अयोग्य आहे.</text>
+  <text key="ender.http.redirect_status_invalid">रिकॉर्डिंग स्थिती अयोग्य आहे.</text>
+  <text key="ender.http.request_attribute_required">एक अनुरोध अनुदान नावाची गरज आहे.</text>
+  <text key="ender.http.request_json_invalid">या प्रकरणामध्ये अयोग्य JSON आहे.</text>
+  <text key="ender.http.request_json_structure">अनुरोध शरीर एक JSON ऑब्जेक्ट किंवा आरेट होण्याची आवश्यकता आहे.</text>
+  <text key="ender.http.request_target_invalid">अनुरोध पद्धती किंवा मार्ग अयोग्य आहे.</text>
+  <text key="ender.http.response_header_invalid">एक प्रतिक्रिया हेडर अयोग्य आहे.</text>
+  <text key="ender.http.response_status_invalid">प्रतिक्रिया स्थिती अयोग्य आहे.</text>
+</translations>

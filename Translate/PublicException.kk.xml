@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Жабдықтар қабығы</text>
+  <text key="ender.http.access_denied">Доқылды</text>
+  <text key="ender.http.cookie_lifetime_invalid">Бисквитке ұшыратын ұшыратын.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">«Cookie» және «Cookie» бағдарламасы бар.</text>
+  <text key="ender.http.cookie_policy_invalid">Бисквиттік политикасы негiлiлiлi.</text>
+  <text key="ender.http.cookie_security_invalid">«Cookie» және «Safety Policy» бағдарламасы бар.</text>
+  <text key="ender.http.exception_status_invalid">Қандай HTTP-дегігінің қағидалар бар.</text>
+  <text key="ender.http.problem_response_invalid">Қаншалықты қағидалар мен қағидалар мен қағидалар мен қағидалар бар.</text>
+  <text key="ender.http.redirect_destination_invalid">Қазіргі уақытта редиректтік контенттер негiлiлi.</text>
+  <text key="ender.http.redirect_status_invalid">Қандай-ақ редиректтік статусiн негiлiлi.</text>
+  <text key="ender.http.request_attribute_required">Қазіргі уақытта жабдықтар дағдарыста.</text>
+  <text key="ender.http.request_json_invalid">Жабдықтау органдасы JSON-ге негiлiлi емес.</text>
+  <text key="ender.http.request_json_structure">Қаланың тұрақты тұрғындарының саны JSON объекті бар.</text>
+  <text key="ender.http.request_target_invalid">Қандай-ақ жабдықтар мен жабдықтар мен жабдықтар мен жабдықтар мен жабдықтар бар.</text>
+  <text key="ender.http.response_header_invalid">Ауымда қауымдастырылған қауымдастырылған қауымдастырылған.</text>
+  <text key="ender.http.response_status_invalid">Ауыздан басқа да реакциялық жағдайлар.</text>
+</translations>

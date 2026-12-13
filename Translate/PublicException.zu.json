@@ -1,0 +1,18 @@
+{
+  "ender.http.request_failed": "Ukusebenza",
+  "ender.http.access_denied": "Ukusekelwa",
+  "ender.http.cookie_lifetime_invalid": "I-cookie kuyinto isilinganiso.",
+  "ender.http.cookie_name_or_path_invalid": "I-cookie ama-name noma isitimela isitimela.",
+  "ender.http.cookie_policy_invalid": "I-cookie isikhwama isikhwama.",
+  "ender.http.cookie_security_invalid": "I-cookie ayikwazi ukufumanisa kwe-akhawunti ye-akhawunti.",
+  "ender.http.exception_status_invalid": "I-HTTP error status isicelo.",
+  "ender.http.problem_response_invalid": "Ukusebenza kwe-error ayikeza i-HTTP error status kanye ne-titles.",
+  "ender.http.redirect_destination_invalid": "Ukusebenza kwe-redirect isayizi isayizi.",
+  "ender.http.redirect_status_invalid": "Umthamo ye-redirect isikhumba.",
+  "ender.http.request_attribute_required": "I-Attribute nomthamo isikhwama.",
+  "ender.http.request_json_invalid": "I-crowd entlawuli kuhlanganise i-JSON.",
+  "ender.http.request_json_structure": "I-custom must be a JSON object or array. I-custom must be a JSON object or array.",
+  "ender.http.request_target_invalid": "I-methode noma isitimela isitimela isitimela.",
+  "ender.http.response_header_invalid": "I-Header ye-Response ye-Invalid.",
+  "ender.http.response_status_invalid": "Umthamo we-respons isikhwama."
+}

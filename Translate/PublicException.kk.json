@@ -1,0 +1,18 @@
+{
+  "ender.http.request_failed": "Жабдықтар қабығы",
+  "ender.http.access_denied": "Доқылды",
+  "ender.http.cookie_lifetime_invalid": "Бисквитке ұшыратын ұшыратын.",
+  "ender.http.cookie_name_or_path_invalid": "«Cookie» және «Cookie» бағдарламасы бар.",
+  "ender.http.cookie_policy_invalid": "Бисквиттік политикасы негiлiлiлi.",
+  "ender.http.cookie_security_invalid": "«Cookie» және «Safety Policy» бағдарламасы бар.",
+  "ender.http.exception_status_invalid": "Қандай HTTP-дегігінің қағидалар бар.",
+  "ender.http.problem_response_invalid": "Қаншалықты қағидалар мен қағидалар мен қағидалар мен қағидалар бар.",
+  "ender.http.redirect_destination_invalid": "Қазіргі уақытта редиректтік контенттер негiлiлi.",
+  "ender.http.redirect_status_invalid": "Қандай-ақ редиректтік статусiн негiлiлi.",
+  "ender.http.request_attribute_required": "Қазіргі уақытта жабдықтар дағдарыста.",
+  "ender.http.request_json_invalid": "Жабдықтау органдасы JSON-ге негiлiлi емес.",
+  "ender.http.request_json_structure": "Қаланың тұрақты тұрғындарының саны JSON объекті бар.",
+  "ender.http.request_target_invalid": "Қандай-ақ жабдықтар мен жабдықтар мен жабдықтар мен жабдықтар мен жабдықтар бар.",
+  "ender.http.response_header_invalid": "Ауымда қауымдастырылған қауымдастырылған қауымдастырылған.",
+  "ender.http.response_status_invalid": "Ауыздан басқа да реакциялық жағдайлар."
+}

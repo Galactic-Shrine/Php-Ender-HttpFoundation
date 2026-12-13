@@ -1,0 +1,18 @@
+{
+  "ender.http.request_failed": "자주 묻는 질문",
+  "ender.http.access_denied": "접근성 Denied",
+  "ender.http.cookie_lifetime_invalid": "쿠키 수명은 유효하지 않습니다.",
+  "ender.http.cookie_name_or_path_invalid": "쿠키 이름 또는 경로는 유효하지 않습니다.",
+  "ender.http.cookie_policy_invalid": "쿠키 정책은 유효하지 않습니다.",
+  "ender.http.cookie_security_invalid": "쿠키는 필수 보안 정책을 충족하지 않습니다.",
+  "ender.http.exception_status_invalid": "HTTP 오류 상태가 필요합니다.",
+  "ender.http.problem_response_invalid": "오류 응답은 HTTP 오류 상태와 제목을 요구합니다.",
+  "ender.http.redirect_destination_invalid": "리디렉션 대상은 유효하지 않습니다.",
+  "ender.http.redirect_status_invalid": "리디렉션 상태는 유효하지 않습니다.",
+  "ender.http.request_attribute_required": "요청 속성 이름은 필수입니다.",
+  "ender.http.request_json_invalid": "요청 몸은 잘못된 JSON이 포함되어 있습니다.",
+  "ender.http.request_json_structure": "요청 몸은 JSON 객체 또는 배열이어야 합니다.",
+  "ender.http.request_target_invalid": "요청 방법 또는 경로는 유효하지 않습니다.",
+  "ender.http.response_header_invalid": "응답 헤더는 유효하지 않습니다.",
+  "ender.http.response_status_invalid": "응답 상태는 유효하지 않습니다."
+}

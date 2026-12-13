@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Neizdevās pieprasīt</text>
+  <text key="ender.http.access_denied">Piekļuve liegta</text>
+  <text key="ender.http.cookie_lifetime_invalid">Sīkdatņu kalpošanas laiks nav derīgs.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">Sīkdatņu nosaukums vai ceļš nav derīgs.</text>
+  <text key="ender.http.cookie_policy_invalid">Sīkdatņu politika nav derīga.</text>
+  <text key="ender.http.cookie_security_invalid">Sīkdatne neatbilst nepieciešamajai drošības politikai.</text>
+  <text key="ender.http.exception_status_invalid">Nepieciešams HTTP kļūdu statuss.</text>
+  <text key="ender.http.problem_response_invalid">Kļūdas atbildei nepieciešams HTTP kļūdas statuss un virsraksts.</text>
+  <text key="ender.http.redirect_destination_invalid">Mērķa pārvirzīšana nav derīga.</text>
+  <text key="ender.http.redirect_status_invalid">Novirzīšanas statuss nav derīgs.</text>
+  <text key="ender.http.request_attribute_required">Nepieciešams pieprasījuma atribūta nosaukums.</text>
+  <text key="ender.http.request_json_invalid">Pieprasījuma struktūra satur nederīgu JSON.</text>
+  <text key="ender.http.request_json_structure">Pieprasījuma saņēmējai iestādei jābūt JSON objektam vai masīvam.</text>
+  <text key="ender.http.request_target_invalid">Pieprasījuma metode vai ceļš nav derīgs.</text>
+  <text key="ender.http.response_header_invalid">Atbildes galvene nav derīga.</text>
+  <text key="ender.http.response_status_invalid">Atbildes statuss nav derīgs.</text>
+</translations>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Verlangen féieren</text>
+  <text key="ender.http.access_denied">Accès gëtt negéiert.</text>
+  <text key="ender.http.cookie_lifetime_invalid">D&#x27;Licht vum Cookie ass invalid.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">De Cookie-Name oder Path ass invalid.</text>
+  <text key="ender.http.cookie_policy_invalid">D&#x27;Cookiepolitik ass invalid.</text>
+  <text key="ender.http.cookie_security_invalid">D&#x27;Cookie voldoet déi erforderlechen Sicherheitspolitik.</text>
+  <text key="ender.http.exception_status_invalid">Et gëtt eng HTTP Error Status benötigt.</text>
+  <text key="ender.http.problem_response_invalid">D&#x27;Error Reaktioun erfordert eng HTTP Error Status an eng Titel.</text>
+  <text key="ender.http.redirect_destination_invalid">D&#x27;Redirect Destinatioun ass invalid.</text>
+  <text key="ender.http.redirect_status_invalid">De Redirect Status ass invalid.</text>
+  <text key="ender.http.request_attribute_required">Et gëtt et den Appell an den Attribut.</text>
+  <text key="ender.http.request_json_invalid">D&#x27;Verlangen enthält invalid JSON.</text>
+  <text key="ender.http.request_json_structure">D&#x27;Berecht muss eng JSON Objet oder Array sinn.</text>
+  <text key="ender.http.request_target_invalid">D&#x27;Recherche Method oder Path ass invalid.</text>
+  <text key="ender.http.response_header_invalid">De Reaktionsheader ass invalid.</text>
+  <text key="ender.http.response_status_invalid">D&#x27;Status ass invalid.</text>
+</translations>

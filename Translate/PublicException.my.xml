@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">အဆိုပါ ပြန်ကြားချက်</text>
+  <text key="ender.http.access_denied">အဆိုပါ Access ကို</text>
+  <text key="ender.http.cookie_lifetime_invalid">အဆိုပါ cookie ကိုအဘယ်သူမျှမအဘယ်သူမျှမအဘယ်သူမျှမအဘယ်သူမျှမအဘယ်သူမျှမအဘယ်သူမျှမ</text>
+  <text key="ender.http.cookie_name_or_path_invalid">အဆိုပါ cookie name ကို သို့မဟုတ် route ကို invalid ဖြစ်ပါသည်.</text>
+  <text key="ender.http.cookie_policy_invalid">အဆိုပါ Cookie Policy ကိုအဆိုပါ invalid ဖြစ်ပါသည်.</text>
+  <text key="ender.http.cookie_security_invalid">အဆိုပါ cookie ကိုအလိုအပ်သောအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြား</text>
+  <text key="ender.http.exception_status_invalid">အဆိုပါ HTTP error status ကိုအလိုအပ်ပါသည်။</text>
+  <text key="ender.http.problem_response_invalid">အဆိုပါ error response ကို HTTP error status ကိုနှင့် Title ကိုကိုလိုအပ်ပါသည်။</text>
+  <text key="ender.http.redirect_destination_invalid">အဆိုပါ redirect destination ကို invalid ဖြစ်ပါသည်.</text>
+  <text key="ender.http.redirect_status_invalid">အဆိုပါ redirect status ကို invalid ဖြစ်ပါသည်.</text>
+  <text key="ender.http.request_attribute_required">အဆိုပါ Application Attribute Name အဆိုပါ Application Attribute Name အဆိုပါ Application Attribute Name အဆိုပါ Application Attribute Name အဆိုပါ Application Attribute Name အဆိုပါ Application Attribute Name အဆိုပါ Application Attribute Name အဆိုပါ Application</text>
+  <text key="ender.http.request_json_invalid">အဆိုပါ JSON အဆိုပါ JSON အဆိုပါ JSON အဆိုပါ JSON အဆိုပါ JSON အဆိုပါ JSON အဆိုပါ JSON အဆိုပါ</text>
+  <text key="ender.http.request_json_structure">အဆိုပါ Request Body ကို JSON အဆိုပါ Object သို့မဟုတ် Array ကိုဖြစ်ပါသည်.</text>
+  <text key="ender.http.request_target_invalid">သို့မဟုတ် သို့မဟုတ် သို့မဟုတ် သို့မဟုတ် သို့မဟုတ် သို့မဟုတ် သို့မဟုတ် သို့မဟုတ် သို့မဟုတ် သို့မဟုတ်</text>
+  <text key="ender.http.response_header_invalid">အဆိုပါ Reply Header ကို invalid ဖြစ်ပါသည်။</text>
+  <text key="ender.http.response_status_invalid">အဆိုပါ respons status ကို invalid ဖြစ်ပါသည်.</text>
+</translations>

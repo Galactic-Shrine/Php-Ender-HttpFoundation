@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">ການຝຶກອົບຮົມ Failed</text>
+  <text key="ender.http.access_denied">ຄວາມຄິດເຫັນ</text>
+  <text key="ender.http.cookie_lifetime_invalid">ການປິ່ນປົວຂອງ cookies ແມ່ນບໍ່ຈໍາເປັນ.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">ລະຫັດ QR ຂອງ cookie ແມ່ນ invalid.</text>
+  <text key="ender.http.cookie_policy_invalid">ລະບົບ cookie ແມ່ນບໍ່ມີ.</text>
+  <text key="ender.http.cookie_security_invalid">ການຄຸ້ມຄອງ cookies ແມ່ນບໍ່ມີຄຸນນະພາບຄຸນນະພາບຄຸນນະພາບຄຸນນະພາບ.</text>
+  <text key="ender.http.exception_status_invalid">ຄວາມຄິດເຫັນທີ່ HTTP Error Status</text>
+  <text key="ender.http.problem_response_invalid">ຄວາມຄິດເຫັນທີ່ ຄວາມຄິດເຫັນທີ່ ຄວາມຄິດເຫັນທີ່ HTTP Error Status ແລະ Title</text>
+  <text key="ender.http.redirect_destination_invalid">ການຝຶກອົບຮົມການຝຶກອົບຮົມແມ່ນ invalid.</text>
+  <text key="ender.http.redirect_status_invalid">ສະພາບອາກາດ redirect ແມ່ນ invalid.</text>
+  <text key="ender.http.request_attribute_required">ການຊອບແວການຊອບແວທີ່ຕ້ອງການ.</text>
+  <text key="ender.http.request_json_invalid">ການຝຶກອົບຮົມການຝຶກອົບຮົມມີ JSON invalid.</text>
+  <text key="ender.http.request_json_structure">ການຝຶກອົບຮົມການຝຶກອົບຮົມການຝຶກອົບຮົມການຝຶກອົບຮົມການຝຶກອົບຮົມການຝຶກອົບຮົມການຝຶກອົບຮົມການຝຶກອົບຮົມ JSON</text>
+  <text key="ender.http.request_target_invalid">ການຝຶກອົບຮົມການຝຶກອົບຮົມແລະການຝຶກອົບຮົມແມ່ນບໍ່ມີ.</text>
+  <text key="ender.http.response_header_invalid">ຄວາມຄິດເຫັນທີ່ Reaction Header ແມ່ນ invalid.</text>
+  <text key="ender.http.response_status_invalid">ສະພາບອາກາດການປິ່ນປົວແມ່ນ invalid.</text>
+</translations>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Cerere eșuată</text>
+  <text key="ender.http.access_denied">Acces refuzat</text>
+  <text key="ender.http.cookie_lifetime_invalid">Durata de viaţă a prăjiturilor nu este valabilă.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">Numele sau calea cookie-ului nu este validă.</text>
+  <text key="ender.http.cookie_policy_invalid">Politica cookie-ului este invalidă.</text>
+  <text key="ender.http.cookie_security_invalid">Cookie-ul nu îndeplinește politica de securitate necesară.</text>
+  <text key="ender.http.exception_status_invalid">Este necesar un status de eroare HTTP.</text>
+  <text key="ender.http.problem_response_invalid">Răspunsul de eroare necesită un statut de eroare HTTP și un titlu.</text>
+  <text key="ender.http.redirect_destination_invalid">Destinaţia de redirecţionare este invalidă.</text>
+  <text key="ender.http.redirect_status_invalid">Starea de redirecţionare este invalidă.</text>
+  <text key="ender.http.request_attribute_required">Este necesară o denumire a atributului cererii.</text>
+  <text key="ender.http.request_json_invalid">Organismul de solicitare conține JSON invalid.</text>
+  <text key="ender.http.request_json_structure">Corpul de cerere trebuie să fie un obiect JSON sau matrice.</text>
+  <text key="ender.http.request_target_invalid">Metoda de solicitare sau calea este invalidă.</text>
+  <text key="ender.http.response_header_invalid">Un antet de răspuns este invalid.</text>
+  <text key="ender.http.response_status_invalid">Starea de răspuns este invalidă.</text>
+</translations>

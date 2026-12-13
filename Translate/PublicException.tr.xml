@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">İstek Başarısızlık İstedi</text>
+  <text key="ender.http.access_denied">Erişim reddedildi</text>
+  <text key="ender.http.cookie_lifetime_invalid">Kurabiye süresi geçersizdir.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">kurabiye adı veya yolu geçersizdir.</text>
+  <text key="ender.http.cookie_policy_invalid">kurabiye politikası geçersizdir.</text>
+  <text key="ender.http.cookie_security_invalid">Kurabiye gerekli güvenlik politikasıyla karşılaşmaz.</text>
+  <text key="ender.http.exception_status_invalid">HTTP hatası statüsü gereklidir.</text>
+  <text key="ender.http.problem_response_invalid">Hata cevabı HTTP hata durumu ve bir başlık gerektirir.</text>
+  <text key="ender.http.redirect_destination_invalid">yönlendirme hedefi geçersizdir.</text>
+  <text key="ender.http.redirect_status_invalid">Yönlendirme durumu geçersizdir.</text>
+  <text key="ender.http.request_attribute_required">Bir istek özelliği adı gereklidir.</text>
+  <text key="ender.http.request_json_invalid">İstek gövdesi geçersiz JSON içerir.</text>
+  <text key="ender.http.request_json_structure">İstek vücudu JSON nesnesi veya dizi olmalıdır.</text>
+  <text key="ender.http.request_target_invalid">İstek yöntemi veya yol geçersizdir.</text>
+  <text key="ender.http.response_header_invalid">Bir yanıt başlığı geçersizdir.</text>
+  <text key="ender.http.response_status_invalid">Yanıt durumu geçersizdir.</text>
+</translations>

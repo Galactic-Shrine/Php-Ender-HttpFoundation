@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">请求失败</text>
+  <text key="ender.http.access_denied">拒绝访问</text>
+  <text key="ender.http.cookie_lifetime_invalid">饼干寿命无效。</text>
+  <text key="ender.http.cookie_name_or_path_invalid">饼干名称或路径无效。</text>
+  <text key="ender.http.cookie_policy_invalid">饼干策略无效。</text>
+  <text key="ender.http.cookie_security_invalid">饼干不符合规定的安全政策。</text>
+  <text key="ender.http.exception_status_invalid">需要一个 HTTP 错误状态。</text>
+  <text key="ender.http.problem_response_invalid">出错响应需要HTTP出错状态和标题.</text>
+  <text key="ender.http.redirect_destination_invalid">重定向目标无效。</text>
+  <text key="ender.http.redirect_status_invalid">重定向状态无效。</text>
+  <text key="ender.http.request_attribute_required">需要一个请求属性名称。</text>
+  <text key="ender.http.request_json_invalid">请求体包含无效的JSON.</text>
+  <text key="ender.http.request_json_structure">请求体必须是JSON对象或阵列.</text>
+  <text key="ender.http.request_target_invalid">请求方法或路径无效。</text>
+  <text key="ender.http.response_header_invalid">响应头无效。</text>
+  <text key="ender.http.response_status_invalid">响应状态无效。</text>
+</translations>

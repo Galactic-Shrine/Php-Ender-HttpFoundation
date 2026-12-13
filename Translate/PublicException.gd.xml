@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Tha an fàs</text>
+  <text key="ender.http.access_denied">Dùn Dè an</text>
+  <text key="ender.http.cookie_lifetime_invalid">Tha e cookie a &#x27;s àireamh-fòn.</text>
+  <text key="ender.http.cookie_policy_invalid">Tha cookies a &#x27;s an invalid.</text>
+  <text key="ender.http.cookie_security_invalid">The cookie does not comply with the required security policy.</text>
+  <text key="ender.http.exception_status_invalid">Tha an HTTP error status àm.</text>
+  <text key="ender.http.problem_response_invalid">The error response requires a HTTP error status and a title.</text>
+  <text key="ender.http.redirect_destination_invalid">Tha iad fìor mu dàimh an invalid.</text>
+  <text key="ender.http.redirect_status_invalid">Tha an post an invalid.</text>
+  <text key="ender.http.request_attribute_required">Tha e a dèanamh a tha e a dèanamh.</text>
+  <text key="ender.http.request_json_invalid">Tha e a tha thu fìor mu dàimh, fìor mu dàimh.</text>
+  <text key="ender.http.request_target_invalid">Tha an tèid o tèid o tèid an tèid an tèid an tèid an tèid an tèid.</text>
+  <text key="ender.http.response_header_invalid">Tha sin dìreach lazy.</text>
+  <text key="ender.http.response_status_invalid">Tha sin dìreach lazy.</text>
+</translations>

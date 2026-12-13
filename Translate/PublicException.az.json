@@ -1,0 +1,18 @@
+{
+  "ender.http.request_failed": "İstehsalçılıq",
+  "ender.http.access_denied": "Qeydiyyat",
+  "ender.http.cookie_lifetime_invalid": "Şəkil ömrü qədərdir.",
+  "ender.http.cookie_name_or_path_invalid": "Şəkil adı və yolu qeyd edir.",
+  "ender.http.cookie_policy_invalid": "Şəkil siyasəti qeyd edir.",
+  "ender.http.cookie_security_invalid": "cookie lazımi təhlükəsizliyi siyasəti ilə tanış deyil.",
+  "ender.http.exception_status_invalid": "Bir HTTP səhifə statusu tələb olunur.",
+  "ender.http.problem_response_invalid": "Qeyd cavab bir HTTP səviyyə statusu və ünvanı tələb edir.",
+  "ender.http.redirect_destination_invalid": "Daxili yer qeyd edir.",
+  "ender.http.redirect_status_invalid": "Daxili statusu mövcuddur.",
+  "ender.http.request_attribute_required": "İstehsalçının adı tələb olunur.",
+  "ender.http.request_json_invalid": "İstehsalçılıq böyük Britaniyası daxildir.",
+  "ender.http.request_json_structure": "İstehsalçının böyük bir JSON Obktoru və ya xüsusi olmalıdır.",
+  "ender.http.request_target_invalid": "İstehsalat metodu və ya yol qeyd edir.",
+  "ender.http.response_header_invalid": "Bir cavab başlığı qeyd edir.",
+  "ender.http.response_status_invalid": "cavab statusu mövcuddur."
+}

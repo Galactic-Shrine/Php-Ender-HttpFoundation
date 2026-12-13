@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Недостатокот на барањето</text>
+  <text key="ender.http.access_denied">Одбиен пристап</text>
+  <text key="ender.http.cookie_lifetime_invalid">Животот на колачињата е невалиден.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">Името или патот на колачињата е невалиден.</text>
+  <text key="ender.http.cookie_policy_invalid">Политиката за колачиња е невалидна.</text>
+  <text key="ender.http.cookie_security_invalid">Бисквитката не ги исполнува потребните правила за безбедност.</text>
+  <text key="ender.http.exception_status_invalid">Потребен е статус на HTTP грешка.</text>
+  <text key="ender.http.problem_response_invalid">Одговорот на грешка бара HTTP грешка статус и наслов.</text>
+  <text key="ender.http.redirect_destination_invalid">Редиректната дестинација е невалидна.</text>
+  <text key="ender.http.redirect_status_invalid">Статусот на пренасочување е невалиден.</text>
+  <text key="ender.http.request_attribute_required">Потребно е име за атрибут на барање.</text>
+  <text key="ender.http.request_json_invalid">Телото за барање содржи невалиден JSON.</text>
+  <text key="ender.http.request_json_structure">Телото на барање мора да биде JSON објект или раса.</text>
+  <text key="ender.http.request_target_invalid">Методот или патот на барање е невалиден.</text>
+  <text key="ender.http.response_header_invalid">Главниот одговор е невалиден.</text>
+  <text key="ender.http.response_status_invalid">Статусот на одговор е невалиден.</text>
+</translations>

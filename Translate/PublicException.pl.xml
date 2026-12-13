@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Wniosek nie powiódł się</text>
+  <text key="ender.http.access_denied">Dostęp odmówiony</text>
+  <text key="ender.http.cookie_lifetime_invalid">Życie ciastek jest nieważne.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">Nazwa lub ścieżka plików cookie jest niepoprawna.</text>
+  <text key="ender.http.cookie_policy_invalid">Polityka cookies jest nieważna.</text>
+  <text key="ender.http.cookie_security_invalid">Ciasteczko nie spełnia wymaganej polityki bezpieczeństwa.</text>
+  <text key="ender.http.exception_status_invalid">Wymagany jest status błędu HTTP.</text>
+  <text key="ender.http.problem_response_invalid">Odpowiedź na błąd wymaga statusu błędu HTTP i tytułu.</text>
+  <text key="ender.http.redirect_destination_invalid">Przekierowanie miejsca przeznaczenia jest nieważne.</text>
+  <text key="ender.http.redirect_status_invalid">Status przekierowania jest niepoprawny.</text>
+  <text key="ender.http.request_attribute_required">Wymagana jest nazwa atrybutu żądania.</text>
+  <text key="ender.http.request_json_invalid">Organ wnioskujący zawiera niepoprawny JSON.</text>
+  <text key="ender.http.request_json_structure">Organ żądający musi być obiektem lub tablicą JSON.</text>
+  <text key="ender.http.request_target_invalid">Metoda żądania lub ścieżka jest nieprawidłowa.</text>
+  <text key="ender.http.response_header_invalid">Nagłówek odpowiedzi jest nieprawidłowy.</text>
+  <text key="ender.http.response_status_invalid">Status odpowiedzi jest niepoprawny.</text>
+</translations>

@@ -1,0 +1,18 @@
+{
+  "ender.http.request_failed": "Verlangen féieren",
+  "ender.http.access_denied": "Accès gëtt negéiert.",
+  "ender.http.cookie_lifetime_invalid": "D'Licht vum Cookie ass invalid.",
+  "ender.http.cookie_name_or_path_invalid": "De Cookie-Name oder Path ass invalid.",
+  "ender.http.cookie_policy_invalid": "D'Cookiepolitik ass invalid.",
+  "ender.http.cookie_security_invalid": "D'Cookie voldoet déi erforderlechen Sicherheitspolitik.",
+  "ender.http.exception_status_invalid": "Et gëtt eng HTTP Error Status benötigt.",
+  "ender.http.problem_response_invalid": "D'Error Reaktioun erfordert eng HTTP Error Status an eng Titel.",
+  "ender.http.redirect_destination_invalid": "D'Redirect Destinatioun ass invalid.",
+  "ender.http.redirect_status_invalid": "De Redirect Status ass invalid.",
+  "ender.http.request_attribute_required": "Et gëtt et den Appell an den Attribut.",
+  "ender.http.request_json_invalid": "D'Verlangen enthält invalid JSON.",
+  "ender.http.request_json_structure": "D'Berecht muss eng JSON Objet oder Array sinn.",
+  "ender.http.request_target_invalid": "D'Recherche Method oder Path ass invalid.",
+  "ender.http.response_header_invalid": "De Reaktionsheader ass invalid.",
+  "ender.http.response_status_invalid": "D'Status ass invalid."
+}

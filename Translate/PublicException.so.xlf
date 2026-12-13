@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="so" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.http.request_failed" xml:space="preserve"><source>Request Failed</source><target>QEEBE EEBE EEBE</target></trans-unit>
+      <trans-unit id="ender.http.access_denied" xml:space="preserve"><source>Access Denied</source><target>QEEBE HAYAN</target></trans-unit>
+      <trans-unit id="ender.http.cookie_lifetime_invalid" xml:space="preserve"><source>The cookie lifetime is invalid.</source><target>Haku ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee.</target></trans-unit>
+      <trans-unit id="ender.http.cookie_name_or_path_invalid" xml:space="preserve"><source>The cookie name or path is invalid.</source><target>Ku&#x27;aan ku&#x27;aan ku&#x27;aan ku&#x27;aan ku&#x27;aan ku&#x27;aan ku&#x27;aan ku&#x27;aan ku&#x27;aan ku&#x27;aan ku&#x27;aan ku&#x27;aan.</target></trans-unit>
+      <trans-unit id="ender.http.cookie_policy_invalid" xml:space="preserve"><source>The cookie policy is invalid.</source><target>Hakuqaalka ee cookies waa inalka.</target></trans-unit>
+      <trans-unit id="ender.http.cookie_security_invalid" xml:space="preserve"><source>The cookie does not meet the required security policy.</source><target>Kuqiyo ayaa la soo xiriir ka dib markii ay ku dib markii ay ku dib markii ay ku dib markii ay ku dib markii ay ku dib markii ay ku dib markii.</target></trans-unit>
+      <trans-unit id="ender.http.exception_status_invalid" xml:space="preserve"><source>An HTTP error status is required.</source><target>HTTP error status waa mid ka mid ah.</target></trans-unit>
+      <trans-unit id="ender.http.problem_response_invalid" xml:space="preserve"><source>The error response requires an HTTP error status and a title.</source><target>Sida loo soo soo xiriir, waxaan ku soo soo xiriir HTTP iyo soo xiriir.</target></trans-unit>
+      <trans-unit id="ender.http.redirect_destination_invalid" xml:space="preserve"><source>The redirect destination is invalid.</source><target>Haku soo xiriir oo ku saabsan uu uu uu uu uu uu uu uu uu uu uu.</target></trans-unit>
+      <trans-unit id="ender.http.redirect_status_invalid" xml:space="preserve"><source>The redirect status is invalid.</source><target>Haku soo xiriir oo ku saabsan uu uu uu ka mid ah.</target></trans-unit>
+      <trans-unit id="ender.http.request_attribute_required" xml:space="preserve"><source>A request attribute name is required.</source><target>Ka dib markii ay ku dib markii ay ku dib markii ay ku dib markii ay ku dib markii ay ku dib markii ay ku dib markii ay ku dib markii.</target></trans-unit>
+      <trans-unit id="ender.http.request_json_invalid" xml:space="preserve"><source>The request body contains invalid JSON.</source><target>Haku waa mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid.</target></trans-unit>
+      <trans-unit id="ender.http.request_json_structure" xml:space="preserve"><source>The request body must be a JSON object or array.</source><target>Qalabka ah oo ku dib markii ay ka mid ah ee JSON ama array.</target></trans-unit>
+      <trans-unit id="ender.http.request_target_invalid" xml:space="preserve"><source>The request method or path is invalid.</source><target>Haku ku saabsan la ka mid ah ama ka mid ah oo ku saabsan la mid ah oo ku saabsan la mid ah oo ku saabsan la mid ah.</target></trans-unit>
+      <trans-unit id="ender.http.response_header_invalid" xml:space="preserve"><source>A response header is invalid.</source><target>Qalabka soo soo soo xiriir waa inaal.</target></trans-unit>
+      <trans-unit id="ender.http.response_status_invalid" xml:space="preserve"><source>The response status is invalid.</source><target>Xalabka soo xiriir waa inalka.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

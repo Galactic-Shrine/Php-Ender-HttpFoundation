@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Päring nurjus</text>
+  <text key="ender.http.access_denied">Juurdepääs keelatud</text>
+  <text key="ender.http.cookie_lifetime_invalid">Küpsiste eluiga on kehtetu.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">Küpsise nimi või asukoht on vigane.</text>
+  <text key="ender.http.cookie_policy_invalid">Küpsisepoliitika on kehtetu.</text>
+  <text key="ender.http.cookie_security_invalid">Küpsis ei vasta nõutud turvapoliitikale.</text>
+  <text key="ender.http.exception_status_invalid">Vajalik on HTTP veaolek.</text>
+  <text key="ender.http.problem_response_invalid">Veavastuseks on vaja HTTP veaolekut ja pealkirja.</text>
+  <text key="ender.http.redirect_destination_invalid">Ümbersuunamise sihtkoht on vigane.</text>
+  <text key="ender.http.redirect_status_invalid">Ümbersuunamise olek on vigane.</text>
+  <text key="ender.http.request_attribute_required">Nõutav on taotluse atribuudi nimi.</text>
+  <text key="ender.http.request_json_invalid">Taotlev organ sisaldab kehtetut JSON-i.</text>
+  <text key="ender.http.request_json_structure">Nõudeorgan peab olema JSON-objekt või massiiv.</text>
+  <text key="ender.http.request_target_invalid">Taotluse meetod või tee on vigane.</text>
+  <text key="ender.http.response_header_invalid">Vastuse päis on vigane.</text>
+  <text key="ender.http.response_status_invalid">Vastuse olek on vigane.</text>
+</translations>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">要求失敗</text>
+  <text key="ender.http.access_denied">被拒絕存取</text>
+  <text key="ender.http.cookie_lifetime_invalid">Cookie活生生是無效的.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">Cookie 名稱或路由不合法。</text>
+  <text key="ender.http.cookie_policy_invalid">Cookie 政策不合法。</text>
+  <text key="ender.http.cookie_security_invalid">有克克有克有克有克有克有克有克有克有克有克有克有克有克有克有克有克有克有克有克有克有克有克有克有克有克有克有克.</text>
+  <text key="ender.http.exception_status_invalid">有需要的 HTTP 錯誤狀態。</text>
+  <text key="ender.http.problem_response_invalid">錯誤回應需要 HTTP 錯誤狀態和標題。</text>
+  <text key="ender.http.redirect_destination_invalid">重定向目的地不合法。</text>
+  <text key="ender.http.redirect_status_invalid">重定向狀態不合法。</text>
+  <text key="ender.http.request_attribute_required">需要要求屬性名稱。</text>
+  <text key="ender.http.request_json_invalid">要求的正文包含無效的 JSON。</text>
+  <text key="ender.http.request_json_structure">要求的正體必須是 JSON 物件或陣列。</text>
+  <text key="ender.http.request_target_invalid">要求的方法或路由不合法。</text>
+  <text key="ender.http.response_header_invalid">回應信頭是無效的。</text>
+  <text key="ender.http.response_status_invalid">反應狀態不合法。</text>
+</translations>

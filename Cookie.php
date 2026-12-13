@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace GalacticShrine\Ender\HttpFoundation;
 
+use GalacticShrine\Translation\Contracts\ExceptionMessages;
 use InvalidArgumentException;
 
 /** Secure Set-Cookie serializer. Value is URL-encoded, never interpolated raw. */
@@ -20,21 +21,41 @@ final readonly class Cookie
     ) {
         if (preg_match('/\A[!#$%&\x27*+.^_`|~0-9A-Za-z-]+\z/D', $Name) !== 1
             || $Path === '' || $Path[0] !== '/' || preg_match('/[\x00-\x1f\x7f;]/', $Path)) {
-            throw new InvalidArgumentException('Invalid cookie name or path.');
+            throw ExceptionMessages::Attach(
+                new InvalidArgumentException('Invalid cookie name or path.'),
+                'ender.http.cookie_name_or_path_invalid',
+            );
         }
         if (!in_array($SameSite, ['Strict', 'Lax', 'None'], true)) {
-            throw new InvalidArgumentException('Invalid SameSite policy.');
+            throw ExceptionMessages::Attach(
+                new InvalidArgumentException('Invalid SameSite policy.'),
+                'ender.http.cookie_policy_invalid',
+            );
         }
         if ($SameSite === 'None' && !$Secure) {
-            throw new InvalidArgumentException('SameSite=None requires Secure.');
+            throw ExceptionMessages::Attach(
+                new InvalidArgumentException('SameSite=None requires Secure.'),
+                'ender.http.cookie_security_invalid',
+            );
         }
         if (str_starts_with($Name, '__Host-') && (!$Secure || $Path !== '/')) {
-            throw new InvalidArgumentException('__Host- cookies require Secure and Path=/ (no Domain).');
+            throw ExceptionMessages::Attach(
+                new InvalidArgumentException('__Host- cookies require Secure and Path=/ (no Domain).'),
+                'ender.http.cookie_security_invalid',
+            );
         }
         if (str_starts_with($Name, '__Secure-') && !$Secure) {
-            throw new InvalidArgumentException('__Secure- cookies require Secure.');
+            throw ExceptionMessages::Attach(
+                new InvalidArgumentException('__Secure- cookies require Secure.'),
+                'ender.http.cookie_security_invalid',
+            );
         }
-        if ($MaxAge !== null && $MaxAge < 0) { throw new InvalidArgumentException('Invalid cookie lifetime.'); }
+        if ($MaxAge !== null && $MaxAge < 0) {
+            throw ExceptionMessages::Attach(
+                new InvalidArgumentException('Invalid cookie lifetime.'),
+                'ender.http.cookie_lifetime_invalid',
+            );
+        }
     }
 
     public function ToHeaderValue(): string

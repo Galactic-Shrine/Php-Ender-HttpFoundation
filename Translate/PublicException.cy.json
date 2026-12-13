@@ -1,0 +1,18 @@
+{
+  "ender.http.request_failed": "Ymchwiliad",
+  "ender.http.access_denied": "Ymchwiliad",
+  "ender.http.cookie_lifetime_invalid": "Mae'r cwsmeriaid cookie yn cael ei ddefnyddio.",
+  "ender.http.cookie_name_or_path_invalid": "Mae'r nom o cookie neu'r tragedio yn cael ei ddefnyddio.",
+  "ender.http.cookie_policy_invalid": "Mae'r ffeil cookie yn cael ei ffeil.",
+  "ender.http.cookie_security_invalid": "Mae'r cookie yn cael ei wneud yn cael ei wneud yn cael ei wneud yn cael ei wneud yn cael ei wneud yn cael ei wneud yn cael ei wneud yn cael ei wneud yn ôl.",
+  "ender.http.exception_status_invalid": "Mae'r ffeil HTTP yn cael ei ddefnyddio.",
+  "ender.http.problem_response_invalid": "Mae'r defnyddiwr y defnyddiwr yn cael ei ddefnyddio i'r status y defnyddiwr HTTP a'r titl.",
+  "ender.http.redirect_destination_invalid": "Mae'r cwsmeriaid ar gyfer y cwsmeriaid yn defnydd.",
+  "ender.http.redirect_status_invalid": "Mae'r status redirect yn defnyddiol.",
+  "ender.http.request_attribute_required": "Mae'r cwsmeriaid yn cael ei ddefnyddio i'r cwsmeriaid.",
+  "ender.http.request_json_invalid": "Mae'r cwsmeriaid yn cynnwys JSON yn defnyddiol.",
+  "ender.http.request_json_structure": "Mae'r cwsmeriaid yn cael ei wneud yn y cwsmeriaid JSON neu array.",
+  "ender.http.request_target_invalid": "Mae'r metodau o yr yr yr yr yr yr yr yr yr yr yr yr yr yr yr yr yr yr yr yr yr yr yr yr yr.",
+  "ender.http.response_header_invalid": "Mae'r cwsmeriaid y cwsmeriaid yn defnydd.",
+  "ender.http.response_status_invalid": "Mae'r rheoli yn defnyddol."
+}

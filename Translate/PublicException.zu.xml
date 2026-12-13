@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Ukusebenza</text>
+  <text key="ender.http.access_denied">Ukusekelwa</text>
+  <text key="ender.http.cookie_lifetime_invalid">I-cookie kuyinto isilinganiso.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">I-cookie ama-name noma isitimela isitimela.</text>
+  <text key="ender.http.cookie_policy_invalid">I-cookie isikhwama isikhwama.</text>
+  <text key="ender.http.cookie_security_invalid">I-cookie ayikwazi ukufumanisa kwe-akhawunti ye-akhawunti.</text>
+  <text key="ender.http.exception_status_invalid">I-HTTP error status isicelo.</text>
+  <text key="ender.http.problem_response_invalid">Ukusebenza kwe-error ayikeza i-HTTP error status kanye ne-titles.</text>
+  <text key="ender.http.redirect_destination_invalid">Ukusebenza kwe-redirect isayizi isayizi.</text>
+  <text key="ender.http.redirect_status_invalid">Umthamo ye-redirect isikhumba.</text>
+  <text key="ender.http.request_attribute_required">I-Attribute nomthamo isikhwama.</text>
+  <text key="ender.http.request_json_invalid">I-crowd entlawuli kuhlanganise i-JSON.</text>
+  <text key="ender.http.request_json_structure">I-custom must be a JSON object or array. I-custom must be a JSON object or array.</text>
+  <text key="ender.http.request_target_invalid">I-methode noma isitimela isitimela isitimela.</text>
+  <text key="ender.http.response_header_invalid">I-Header ye-Response ye-Invalid.</text>
+  <text key="ender.http.response_status_invalid">Umthamo we-respons isikhwama.</text>
+</translations>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Η αίτηση απέτυχε</text>
+  <text key="ender.http.access_denied">Άρνηση πρόσβασης</text>
+  <text key="ender.http.cookie_lifetime_invalid">Η ζωή των μπισκότων είναι άκυρη.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">Το όνομα ή η διαδρομή του cookie είναι άκυρη.</text>
+  <text key="ender.http.cookie_policy_invalid">Η πολιτική cookie είναι άκυρη.</text>
+  <text key="ender.http.cookie_security_invalid">Το cookie δεν πληροί την απαιτούμενη πολιτική ασφαλείας.</text>
+  <text key="ender.http.exception_status_invalid">Απαιτείται μια κατάσταση σφάλματος HTTP.</text>
+  <text key="ender.http.problem_response_invalid">Η απάντηση σφάλματος απαιτεί μια κατάσταση σφάλματος HTTP και έναν τίτλο.</text>
+  <text key="ender.http.redirect_destination_invalid">Ο προορισμός ανακατευθύνσεων είναι άκυρος.</text>
+  <text key="ender.http.redirect_status_invalid">Η κατάσταση ανακατεύθυνσης είναι άκυρη.</text>
+  <text key="ender.http.request_attribute_required">Απαιτείται όνομα χαρακτηριστικού της αίτησης.</text>
+  <text key="ender.http.request_json_invalid">Το σώμα αίτησης περιέχει άκυρη JSON.</text>
+  <text key="ender.http.request_json_structure">Το σώμα αίτησης πρέπει να είναι ένα αντικείμενο ή μια σειρά JSON.</text>
+  <text key="ender.http.request_target_invalid">Η μέθοδος ή η διαδρομή της αίτησης είναι άκυρη.</text>
+  <text key="ender.http.response_header_invalid">Μια κεφαλίδα απάντησης είναι άκυρη.</text>
+  <text key="ender.http.response_status_invalid">Η κατάσταση απόκρισης είναι άκυρη.</text>
+</translations>

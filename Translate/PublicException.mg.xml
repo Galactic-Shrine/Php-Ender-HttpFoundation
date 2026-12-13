@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Ny fangatahana dia tsy</text>
+  <text key="ender.http.access_denied">Ny fahazoan-dalana dia voafetra</text>
+  <text key="ender.http.cookie_lifetime_invalid">Ny fiainana mandrakizay ny cookies dia tsy azo atao.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">Ny anaran&#x27;ny cookie na ny lalana dia tsy azo atao.</text>
+  <text key="ender.http.cookie_policy_invalid">Ny politika cookies dia tsy misy.</text>
+  <text key="ender.http.cookie_security_invalid">Ny cookie dia tsy mifanaraka amin&#x27;ny politika fiarovana voatery.</text>
+  <text key="ender.http.exception_status_invalid">Ny fahadisoana HTTP dia ilaina.</text>
+  <text key="ender.http.problem_response_invalid">Ny valin&#x27;ny fahadisoana dia mila ny fahadisoana HTTP sy ny lohahevitra.</text>
+  <text key="ender.http.redirect_destination_invalid">Ny tanjon&#x27;ny famerenana dia tsy azo atao.</text>
+  <text key="ender.http.redirect_status_invalid">Ny fahazoan-dalana dia tsy azo atao.</text>
+  <text key="ender.http.request_attribute_required">Tokony ny famantarana ny anaran&#x27;ny famantarana.</text>
+  <text key="ender.http.request_json_invalid">Ny vatana fangatahana dia ahitana JSON tsy misy.</text>
+  <text key="ender.http.request_json_structure">Ny vatana ny fangatahana dia tokony ho ny JSON fitaovana na ny fitaovana.</text>
+  <text key="ender.http.request_target_invalid">Ny fomba na ny lalana dia tsy azo atao.</text>
+  <text key="ender.http.response_header_invalid">Ny fanehoan-kevitra dia tsy misy.</text>
+  <text key="ender.http.response_status_invalid">Ny fahazoan-dalana dia tsy azo atao.</text>
+</translations>

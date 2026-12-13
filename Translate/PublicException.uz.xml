@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">İsteyizdi</text>
+  <text key="ender.http.access_denied">Aksizdan bo‘di</text>
+  <text key="ender.http.cookie_lifetime_invalid">Cookie&#x27;nin ömür bo‘zadi va‘zadi.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">Cookie&#x27;nin adı ya koʻyʻyʻyʻyʻyʻyʻyʻyʻyʻyʻy.</text>
+  <text key="ender.http.cookie_policy_invalid">Cookie politikat bilan valib.</text>
+  <text key="ender.http.cookie_security_invalid">Cookie&#x27;nin va&#x27;qiziziziziziziziziziziziz.</text>
+  <text key="ender.http.exception_status_invalid">Bir HTTP error status va‘zadi.</text>
+  <text key="ender.http.problem_response_invalid">Bir HTTP error status və bir baştadi va‘zadi.</text>
+  <text key="ender.http.redirect_destination_invalid">Tariftir bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan.</text>
+  <text key="ender.http.redirect_status_invalid">U&#x27;qizga bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan.</text>
+  <text key="ender.http.request_attribute_required">Bir isnami isnami isnami isnami isnami isnami.</text>
+  <text key="ender.http.request_json_invalid">U&#x27;qotni bilan bilan bilan bilan bilan bilan bilan bilan qotni.</text>
+  <text key="ender.http.request_json_structure">U&#x27;qotni o&#x27;qotni o&#x27;qotni o&#x27;qotni o&#x27;qotni o&#x27;qotni o&#x27;qotni o&#x27;qotni o&#x27;qotni o&#x27;qotni o&#x27;qotni o&#x27;qotni o&#x27;qotni o&#x27;qotni o&#x27;qotni o&#x27;qotni o&#x27;qotni o&#x27;qotni o&#x27;qotni o&#x27;qotni o&#x27;qotni o&#x27;qotni o&#x27;qotni o&#x27;qotni o&#x27;qotni o&#x27;</text>
+  <text key="ender.http.request_target_invalid">Yiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiy</text>
+  <text key="ender.http.response_header_invalid">Reaksiyat bir başlar valib.</text>
+  <text key="ender.http.response_status_invalid">Reaksiyat bilan bilan valib.</text>
+</translations>

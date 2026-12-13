@@ -1,0 +1,16 @@
+{
+  "ender.http.request_failed": "Tha an fàs",
+  "ender.http.access_denied": "Dùn Dè an",
+  "ender.http.cookie_lifetime_invalid": "Tha e cookie a 's àireamh-fòn.",
+  "ender.http.cookie_policy_invalid": "Tha cookies a 's an invalid.",
+  "ender.http.cookie_security_invalid": "The cookie does not comply with the required security policy.",
+  "ender.http.exception_status_invalid": "Tha an HTTP error status àm.",
+  "ender.http.problem_response_invalid": "The error response requires a HTTP error status and a title.",
+  "ender.http.redirect_destination_invalid": "Tha iad fìor mu dàimh an invalid.",
+  "ender.http.redirect_status_invalid": "Tha an post an invalid.",
+  "ender.http.request_attribute_required": "Tha e a dèanamh a tha e a dèanamh.",
+  "ender.http.request_json_invalid": "Tha e a tha thu fìor mu dàimh, fìor mu dàimh.",
+  "ender.http.request_target_invalid": "Tha an tèid o tèid o tèid an tèid an tèid an tèid an tèid an tèid.",
+  "ender.http.response_header_invalid": "Tha sin dìreach lazy.",
+  "ender.http.response_status_invalid": "Tha sin dìreach lazy."
+}

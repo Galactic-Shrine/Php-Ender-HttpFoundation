@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="si" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.http.request_failed" xml:space="preserve"><source>Request Failed</source><target>ඉල්ලීම අසාර්ථක</target></trans-unit>
+      <trans-unit id="ender.http.access_denied" xml:space="preserve"><source>Access Denied</source><target>ප් රතික්ෂේප</target></trans-unit>
+      <trans-unit id="ender.http.cookie_lifetime_invalid" xml:space="preserve"><source>The cookie lifetime is invalid.</source><target>Cookie lifetime එක අසාර්ථකයි.</target></trans-unit>
+      <trans-unit id="ender.http.cookie_name_or_path_invalid" xml:space="preserve"><source>The cookie name or path is invalid.</source><target>cookie නම හෝ මාර්ගය අසාර්ථක වේ.</target></trans-unit>
+      <trans-unit id="ender.http.cookie_policy_invalid" xml:space="preserve"><source>The cookie policy is invalid.</source><target>Cookie Policy එක අසාර්ථකයි.</target></trans-unit>
+      <trans-unit id="ender.http.cookie_security_invalid" xml:space="preserve"><source>The cookie does not meet the required security policy.</source><target>මෙම cookie අවශ්ය ආරක්ෂක පෞද්ගලිකත්වය පෞද්ගලිකත්වය පෞද්ගලිකත්වය පෞද්ගලිකත්වය පෞද්ගලිකත්වය.</target></trans-unit>
+      <trans-unit id="ender.http.exception_status_invalid" xml:space="preserve"><source>An HTTP error status is required.</source><target>HTTP error status අවශ් ය වේ.</target></trans-unit>
+      <trans-unit id="ender.http.problem_response_invalid" xml:space="preserve"><source>The error response requires an HTTP error status and a title.</source><target>වැරදි ප්රශ්නය සඳහා HTTP වැරදි තත්ත්වය සහ ලිපිනය අවශ්ය වේ.</target></trans-unit>
+      <trans-unit id="ender.http.redirect_destination_invalid" xml:space="preserve"><source>The redirect destination is invalid.</source><target>ප් රදර්ශන ඉලක්කය අසාර්ථකයි.</target></trans-unit>
+      <trans-unit id="ender.http.redirect_status_invalid" xml:space="preserve"><source>The redirect status is invalid.</source><target>ප් රතිපත්ති තත්වය අසාර්ථකයි.</target></trans-unit>
+      <trans-unit id="ender.http.request_attribute_required" xml:space="preserve"><source>A request attribute name is required.</source><target>ඉල්ලීම සඳහා අංකයක් අවශ් ය වේ.</target></trans-unit>
+      <trans-unit id="ender.http.request_json_invalid" xml:space="preserve"><source>The request body contains invalid JSON.</source><target>ප්රශ්න කොමිසම අසාධාරණ JSON ඇතුළත් වේ.</target></trans-unit>
+      <trans-unit id="ender.http.request_json_structure" xml:space="preserve"><source>The request body must be a JSON object or array.</source><target>ඉල්ලුම ශරීරයක් JSON object හෝ array විය යුතුය.</target></trans-unit>
+      <trans-unit id="ender.http.request_target_invalid" xml:space="preserve"><source>The request method or path is invalid.</source><target>ප්රශ්න ක් රමය හෝ ක් රමය අසාර්ථක වේ.</target></trans-unit>
+      <trans-unit id="ender.http.response_header_invalid" xml:space="preserve"><source>A response header is invalid.</source><target>ප් රතිචාර අංකය අසාර්ථකයි.</target></trans-unit>
+      <trans-unit id="ender.http.response_status_invalid" xml:space="preserve"><source>The response status is invalid.</source><target>ප් රතිචාර තත්වය අසාර්ථකයි.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

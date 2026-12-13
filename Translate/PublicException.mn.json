@@ -1,0 +1,18 @@
+{
+  "ender.http.request_failed": "Хамгийн сүүлийн үеийн туршилт",
+  "ender.http.access_denied": "Долоо хоногийн",
+  "ender.http.cookie_lifetime_invalid": "Бисквит нь жизнесийн хугацаа негсан байна.",
+  "ender.http.cookie_name_or_path_invalid": "Бисквиттын нэр эсвэл маршрут ямар ч байдаг.",
+  "ender.http.cookie_policy_invalid": "Cookie Policy нь ямар ч зүйл юм.",
+  "ender.http.cookie_security_invalid": "Cookie нь шаардлагагүй аюулгүй байдлын бодлого дагуу байна.",
+  "ender.http.exception_status_invalid": "Энэ нь HTTP-ийн хуваалтыг харах хэрэгтэй.",
+  "ender.http.problem_response_invalid": "Эдүүлбэр нь HTTP эдүүлбэр болон нэртэй байх ёстой.",
+  "ender.http.redirect_destination_invalid": "Дараа нь галт тэрэгний галт тэрэгний галт тэрэгний галт тэрэгний.",
+  "ender.http.redirect_status_invalid": "Аж үйлдлийн статус нь негэх юм.",
+  "ender.http.request_attribute_required": "Загварын атрибутын нэр хэрэгтэй.",
+  "ender.http.request_json_invalid": "Загварын тоног төхөөрөмж нь ямар ч JSON-ийн байдаг.",
+  "ender.http.request_json_structure": "Загварын орган нь JSON объект эсвэл аррей байх ёстой.",
+  "ender.http.request_target_invalid": "Загвар метод эсвэл хоолой нь негвартай юм.",
+  "ender.http.response_header_invalid": "Reaction Head нь хязгааргүй байна.",
+  "ender.http.response_status_invalid": "Эдүүлбэр нь неадекват юм."
+}

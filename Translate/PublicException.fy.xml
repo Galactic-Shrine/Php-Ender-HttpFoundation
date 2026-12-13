@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">It ferzoek fûn</text>
+  <text key="ender.http.access_denied">De oankomst waard negearre</text>
+  <text key="ender.http.cookie_lifetime_invalid">De levensduur fan de cookie is in nije.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">De cookie-naam of route is in neige.</text>
+  <text key="ender.http.cookie_policy_invalid">De cookie-polycy is ynleefd.</text>
+  <text key="ender.http.cookie_security_invalid">De cookie voldoet niet aan it vereiste sûnderheidsbeleid.</text>
+  <text key="ender.http.exception_status_invalid">It is in HTTP error status.</text>
+  <text key="ender.http.problem_response_invalid">De foardere reaksje krekt in HTTP foardere status en in titel.</text>
+  <text key="ender.http.redirect_destination_invalid">De redirect-destination is in nul.</text>
+  <text key="ender.http.redirect_status_invalid">De redirect-status is in nul.</text>
+  <text key="ender.http.request_attribute_required">In oanbieding fan &#x27;e oanbieding is in oanbieding.</text>
+  <text key="ender.http.request_json_invalid">De ferkeafingsorganen binne ynlêkt JSON.</text>
+  <text key="ender.http.request_json_structure">De begjin bod moet in JSON-object of array binne.</text>
+  <text key="ender.http.request_target_invalid">De ferkeapingsmethode of ferkeapingsmethode is in feroar.</text>
+  <text key="ender.http.response_header_invalid">De reaksje header is in nije.</text>
+  <text key="ender.http.response_status_invalid">De reaksje status is in nul.</text>
+</translations>

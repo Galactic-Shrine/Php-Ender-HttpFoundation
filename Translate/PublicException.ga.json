@@ -1,0 +1,18 @@
+{
+  "ender.http.request_failed": "Iarratas Failed",
+  "ender.http.access_denied": "Rochtain Diúscairt",
+  "ender.http.cookie_lifetime_invalid": "Tá saol an fhianáin neamhbhailí.",
+  "ender.http.cookie_name_or_path_invalid": "Tá an t-ainm fianán nó an cosán neamhbhailí.",
+  "ender.http.cookie_policy_invalid": "Tá an polasaí fianán neamhbhailí.",
+  "ender.http.cookie_security_invalid": "Ní chomhlíonann an fianán an beartas slándála is gá.",
+  "ender.http.exception_status_invalid": "Tá gá le stádas earráide HTTP.",
+  "ender.http.problem_response_invalid": "Éilíonn an freagra earráid stádas earráide HTTP agus teideal.",
+  "ender.http.redirect_destination_invalid": "Is é an ceann scríbe atreorú neamhbhailí.",
+  "ender.http.redirect_status_invalid": "Tá an stádas atreorú neamhbhailí.",
+  "ender.http.request_attribute_required": "Tá ainm tréith iarraidh ag teastáil.",
+  "ender.http.request_json_invalid": "Tá JSON neamhbhailí sa chomhlacht iarrata.",
+  "ender.http.request_json_structure": "Ní mór don chomhlacht iarrata a bheith ina rud JSON nó eagar.",
+  "ender.http.request_target_invalid": "Tá an modh nó an cosán a iarraidh neamhbhailí.",
+  "ender.http.response_header_invalid": "Tá header freagartha neamhbhailí.",
+  "ender.http.response_status_invalid": "Tá an stádas freagartha neamhbhailí."
+}

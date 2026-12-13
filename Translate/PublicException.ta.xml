@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">தேசிய விருது நஷ்டம்</text>
+  <text key="ender.http.access_denied">Access நிராகரிப்பு</text>
+  <text key="ender.http.cookie_lifetime_invalid">வாழ்க்கை காலம் cookie invalid ஆகும்.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">* கோப்பை பெயர் அல்லது வழி தவறானது.</text>
+  <text key="ender.http.cookie_policy_invalid">Cookie Policy தவறானது.</text>
+  <text key="ender.http.cookie_security_invalid">பாதுகாப்பு கொள்கை தேவையான பாதுகாப்பு கொள்கைகளை நிறைவேற்றவில்லை.</text>
+  <text key="ender.http.exception_status_invalid">HTTP error status தேவைப்படுகிறது.</text>
+  <text key="ender.http.problem_response_invalid">error response ஒரு HTTP error status மற்றும் ஒரு தலைப்பு தேவை.</text>
+  <text key="ender.http.redirect_destination_invalid">மாற்று இலக்கு அநியாயமாக உள்ளது.</text>
+  <text key="ender.http.redirect_status_invalid">மாற்றுத் திறனாளிகள் நிலைமை நியாயமானது.</text>
+  <text key="ender.http.request_attribute_required">தேவைப்படும் ஒரு பெயர் தேவைப்படும்.</text>
+  <text key="ender.http.request_json_invalid">தேவையான அம்சம் தவறான JSON உள்ளது.</text>
+  <text key="ender.http.request_json_structure">தேவையான அம்சம் ஒரு JSON பொருள் அல்லது துண்டு ஆக இருக்க வேண்டும்.</text>
+  <text key="ender.http.request_target_invalid">வழக்கறிஞர் அல்லது வழக்கறிஞர் அந்நிய செலாவணி அந்நிய செலாவணி அந்நிய செலாவணி அந்நிய செலாவணி அந்நிய செலாவணி அந்நிய செலாவணி அந்நிய செலாவணி அந்நிய செலாவணி அந்நிய செலாவணி</text>
+  <text key="ender.http.response_header_invalid">Reaction header தவறானது.</text>
+  <text key="ender.http.response_status_invalid">Reaction status நியாயமானது.</text>
+</translations>

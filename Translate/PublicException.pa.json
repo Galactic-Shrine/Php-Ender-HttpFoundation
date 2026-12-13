@@ -1,0 +1,18 @@
+{
+  "ender.http.request_failed": "ਪੋਸਟ ਕੀਤਾ",
+  "ender.http.access_denied": "ਪ੍ਰਾਈਵੇਟ ਜਵਾਬ",
+  "ender.http.cookie_lifetime_invalid": "Cookie ਦੀ ਲੰਬਾਈ ਨਹੀ ਹੈ.",
+  "ender.http.cookie_name_or_path_invalid": "Cookie ਦਾ ਨਾਮ ਜ ਟਾਕਰੇ ਨਹੀ ਹੈ.",
+  "ender.http.cookie_policy_invalid": "Cookie Policy ਨਹੀ ਹੈ.",
+  "ender.http.cookie_security_invalid": "Cookie ਦੀ ਲੋੜ ਹੈ ਦੀ ਸੁਰੱਖਿਅਤ ਪ੍ਰਬੰਧਨ ਦੀ ਲੋੜ ਹੈ.",
+  "ender.http.exception_status_invalid": "HTTP error status ਦੀ ਲੋੜ ਹੈ.",
+  "ender.http.problem_response_invalid": "ਫਲੈਟ ਜਵਾਬ ਇੱਕ HTTP ਫਲੈਟ ਜਵਾਬ ਹੈ ਅਤੇ ਇੱਕ ਟਿੱਪਣੀ ਹੈ.",
+  "ender.http.redirect_destination_invalid": "ਪ੍ਰਾਈਵੇਟ ਟੈਟੂ ਡਿਜ਼ਾਇਨ ਨਹੀ ਹੈ.",
+  "ender.http.redirect_status_invalid": "ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ",
+  "ender.http.request_attribute_required": "ਇੱਕ ਸਵਾਲ atribut ਦਾ ਨਾਮ ਦੀ ਲੋੜ ਹੈ.",
+  "ender.http.request_json_invalid": "ਪੋਸਟ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ JSON.",
+  "ender.http.request_json_structure": "ਕਲਾ ਦੇ ਕਲਾ ਦੇ ਕਲਾ ਦੇ ਕਲਾ ਦੇ ਕਲਾ ਦੇ ਕਲਾ ਦੇ ਕਲਾ ਦੇ ਕਲਾ ਦੇ ਕਲਾ ਦੇ ਕਲਾ ਦੇ ਕਲਾ ਦੇ ਕਲਾ ਦੇ ਕਲਾ ਦੇ ਕਲਾ ਦੇ ਕਲਾ ਦੇ ਕਲਾ ਦੇ ਕਲਾ ਦੇ ਕਲਾ ਦੇ ਕਲਾ ਦੇ ਕਲਾ ਹੈ.",
+  "ender.http.request_target_invalid": "ਸਹਾਇਤਾ / ਸਹਾਇਤਾ / ਸਹਾਇਤਾ / ਸਹਾਇਤਾ / ਸਹਾਇਤਾ / ਸਹਾਇਤਾ",
+  "ender.http.response_header_invalid": "ਇੱਕ ਜਵਾਬ ਹਾਈਡਿਅਰ ਨਹੀ ਹੈ.",
+  "ender.http.response_status_invalid": "ਜਵਾਬ ਦੀ ਸਥਿਤੀ ਨਹੀ ਹੈ."
+}

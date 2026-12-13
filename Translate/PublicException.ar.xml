@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">الطلب فشل</text>
+  <text key="ender.http.access_denied">رُفض الوصول</text>
+  <text key="ender.http.cookie_lifetime_invalid">حياة الكعكة باطلة</text>
+  <text key="ender.http.cookie_name_or_path_invalid">اسم البسكويت أو المسار باطل</text>
+  <text key="ender.http.cookie_policy_invalid">سياسة البسكويت باطلة</text>
+  <text key="ender.http.cookie_security_invalid">البسكويت لا يفي بالسياسة الأمنية المطلوبة.</text>
+  <text key="ender.http.exception_status_invalid">ولا بد من وجود حالة خطأ في برنامج HTTP.</text>
+  <text key="ender.http.problem_response_invalid">ويقتضي رد الفعل الخطأ وضع خطأ من جانب شركة HTTP ولقبها.</text>
+  <text key="ender.http.redirect_destination_invalid">الوجهة المعاد توجيهها باطلة</text>
+  <text key="ender.http.redirect_status_invalid">مركز إعادة التوجيه غير صحيح.</text>
+  <text key="ender.http.request_attribute_required">ويُطلب اسم إسناد الطلب.</text>
+  <text key="ender.http.request_json_invalid">يحتوي متن الطلب على JSON غير صالح.</text>
+  <text key="ender.http.request_json_structure">يجب أن يكون متن الطلب كائن JSON أو مصفوفة JSON.</text>
+  <text key="ender.http.request_target_invalid">وطريقة الطلب أو المسار غير صحيح.</text>
+  <text key="ender.http.response_header_invalid">رئيس الرد باطل</text>
+  <text key="ender.http.response_status_invalid">رمز حالة الاستجابة غير صالح.</text>
+</translations>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Request fehlgeschlagen</text>
+  <text key="ender.http.access_denied">Zugang verweigert</text>
+  <text key="ender.http.cookie_lifetime_invalid">Die Cookie-Lebensdauer ist ungültig.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">Der Cookie-Name oder Pfad ist ungültig.</text>
+  <text key="ender.http.cookie_policy_invalid">Die Cookie-Richtlinie ist ungültig.</text>
+  <text key="ender.http.cookie_security_invalid">Das Cookie erfüllt nicht die erforderliche Sicherheitsrichtlinie.</text>
+  <text key="ender.http.exception_status_invalid">Ein HTTP-Fehlerstatus ist erforderlich.</text>
+  <text key="ender.http.problem_response_invalid">Die Fehlerantwort erfordert einen HTTP-Fehlerstatus und einen Titel.</text>
+  <text key="ender.http.redirect_destination_invalid">Das Redirect-Ziel ist ungültig.</text>
+  <text key="ender.http.redirect_status_invalid">Der Redirect-Status ist ungültig.</text>
+  <text key="ender.http.request_attribute_required">Ein Request-Attributname ist erforderlich.</text>
+  <text key="ender.http.request_json_invalid">Der Request Body enthält ungültiges JSON.</text>
+  <text key="ender.http.request_json_structure">Der Request-Body muss ein JSON-Objekt oder Array sein.</text>
+  <text key="ender.http.request_target_invalid">Die Anforderungsmethode oder der Pfad ist ungültig.</text>
+  <text key="ender.http.response_header_invalid">Ein Response Header ist ungültig.</text>
+  <text key="ender.http.response_status_invalid">Der Antwortstatus ist ungültig.</text>
+</translations>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">İstehsalçılıq</text>
+  <text key="ender.http.access_denied">Qeydiyyat</text>
+  <text key="ender.http.cookie_lifetime_invalid">Şəkil ömrü qədərdir.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">Şəkil adı və yolu qeyd edir.</text>
+  <text key="ender.http.cookie_policy_invalid">Şəkil siyasəti qeyd edir.</text>
+  <text key="ender.http.cookie_security_invalid">cookie lazımi təhlükəsizliyi siyasəti ilə tanış deyil.</text>
+  <text key="ender.http.exception_status_invalid">Bir HTTP səhifə statusu tələb olunur.</text>
+  <text key="ender.http.problem_response_invalid">Qeyd cavab bir HTTP səviyyə statusu və ünvanı tələb edir.</text>
+  <text key="ender.http.redirect_destination_invalid">Daxili yer qeyd edir.</text>
+  <text key="ender.http.redirect_status_invalid">Daxili statusu mövcuddur.</text>
+  <text key="ender.http.request_attribute_required">İstehsalçının adı tələb olunur.</text>
+  <text key="ender.http.request_json_invalid">İstehsalçılıq böyük Britaniyası daxildir.</text>
+  <text key="ender.http.request_json_structure">İstehsalçının böyük bir JSON Obktoru və ya xüsusi olmalıdır.</text>
+  <text key="ender.http.request_target_invalid">İstehsalat metodu və ya yol qeyd edir.</text>
+  <text key="ender.http.response_header_invalid">Bir cavab başlığı qeyd edir.</text>
+  <text key="ender.http.response_status_invalid">cavab statusu mövcuddur.</text>
+</translations>

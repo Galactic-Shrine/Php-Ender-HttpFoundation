@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">അപേക്ഷ പരാജയപ്പെട്ടു</text>
+  <text key="ender.http.access_denied">Access നിഷേധിച്ചു</text>
+  <text key="ender.http.cookie_lifetime_invalid">Cookie lifetime നിരോധനം.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">Cookie Name or Path is invalid എന്നതാണ്.</text>
+  <text key="ender.http.cookie_policy_invalid">Cookie Policy അവിശ്വസനീയമാണ്.</text>
+  <text key="ender.http.cookie_security_invalid">Cookie ആവശ്യമായ സുരക്ഷിതമായ പോലീസും അനുവദിക്കുന്നില്ല.</text>
+  <text key="ender.http.exception_status_invalid">HTTP error status ആവശ്യമാണ്.</text>
+  <text key="ender.http.problem_response_invalid">ഒരു തെറ്റായ പ്രതികരണം ഒരു HTTP തെറ്റായ നിലവും ഒരു പേജും ആവശ്യമാണ്.</text>
+  <text key="ender.http.redirect_destination_invalid">തിരിച്ചുവിട്ട ലക്ഷ്യം അവിശ്വസനീയമാണ്.</text>
+  <text key="ender.http.redirect_status_invalid">ഡ്രൈവിംഗ് സ്റ്റേഷൻ അവിശ്വസനീയമാണ്.</text>
+  <text key="ender.http.request_attribute_required">ആവശ്യമായ ഒരു അക്കൗണ്ട് പേര് ആവശ്യപ്പെടുന്നു.</text>
+  <text key="ender.http.request_json_invalid">അക്കൗണ്ടികമായ ഒരു JSON അക്കൗണ്ടികമായ ഒരു JSON ഉണ്ട്.</text>
+  <text key="ender.http.request_json_structure">ഒരു JSON പ്രവൃത്തി അല്ലെങ്കിൽ റേറ്റിൽ ആർഡ് ആർഡ് ആർഡ് ആയിരിക്കണം.</text>
+  <text key="ender.http.request_target_invalid">ആവശ്യമായ വഴി അല്ലെങ്കിൽ വഴി അവിശ്വസനീയമാണ്.</text>
+  <text key="ender.http.response_header_invalid">ഒരു പ്രതികരണം ഹെഡർ ഇല്ലാത്തതാണ്.</text>
+  <text key="ender.http.response_status_invalid">ഉത്തരം നിലവിൽ അവിശ്വസനീയമാണ്.</text>
+</translations>

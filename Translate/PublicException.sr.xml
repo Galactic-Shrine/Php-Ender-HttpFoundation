@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Захтев није успео</text>
+  <text key="ender.http.access_denied">Доступ одбијен</text>
+  <text key="ender.http.cookie_lifetime_invalid">Живот колачића је немогућ.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">Име колачића или пут је немогућ.</text>
+  <text key="ender.http.cookie_policy_invalid">Политика колачића је неважећа.</text>
+  <text key="ender.http.exception_status_invalid">Потребан је статус грешке ХТТП.</text>
+  <text key="ender.http.redirect_destination_invalid">Преусмеравање дестинације је немогуће.</text>
+  <text key="ender.http.redirect_status_invalid">Статус преусмеравања је немогућ.</text>
+  <text key="ender.http.request_attribute_required">Потребно је име атрибута за захтев.</text>
+  <text key="ender.http.request_json_invalid">Захтевни орган садржи неважећи ЈСОН.</text>
+  <text key="ender.http.request_json_structure">Захтевни орган мора бити ЈСОН објекат или опсег.</text>
+  <text key="ender.http.request_target_invalid">Метод или пут захтева је немогућ.</text>
+  <text key="ender.http.response_header_invalid">Наслов одговора је немогућ.</text>
+  <text key="ender.http.response_status_invalid">Статус одговора је невалидан.</text>
+</translations>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Agbiruk iti</text>
+  <text key="ender.http.access_denied">Agbiruk iti</text>
+  <text key="ender.http.cookie_lifetime_invalid">Ti cookies ket inaramid iti kalidad.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">Ti maysa a cookie ket maysa a cookie ket maysa a cookie.</text>
+  <text key="ender.http.cookie_policy_invalid">Ti politika ti cookies ket inaramidda.</text>
+  <text key="ender.http.cookie_security_invalid">Ti cookies ket agturong iti agturo nga politika ti seguridad.</text>
+  <text key="ender.http.exception_status_invalid">Agbiruk iti HTTP error status.</text>
+  <text key="ender.http.problem_response_invalid">Ti error response ket maysa a HTTP error status ket maysa a title.</text>
+  <text key="ender.http.redirect_destination_invalid">Ti redirect destination ket inaramid.</text>
+  <text key="ender.http.redirect_status_invalid">Ti redirect status ket inaramid.</text>
+  <text key="ender.http.request_attribute_required">Agtawenak idi iti maysa a nominal.</text>
+  <text key="ender.http.request_json_invalid">Agtawenak idi iti inaramid ni JSON.</text>
+  <text key="ender.http.request_json_structure">Ti maysa ket ti maysa ket ti maysa ket ti maysa ket ti maysa ket ti maysa ket ti maysa.</text>
+  <text key="ender.http.request_target_invalid">Ti meto o ti laluan ket inaramidda.</text>
+  <text key="ender.http.response_header_invalid">Agtawenak idi iti Invalid response.</text>
+  <text key="ender.http.response_status_invalid">Ti reaksion ket isu iti invalidity.</text>
+</translations>

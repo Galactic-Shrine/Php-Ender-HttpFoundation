@@ -1,0 +1,18 @@
+{
+  "ender.http.request_failed": "Ha fallat la petició",
+  "ender.http.access_denied": "S' ha denegat l' accés",
+  "ender.http.cookie_lifetime_invalid": "La vida de galeta no és vàlida.",
+  "ender.http.cookie_name_or_path_invalid": "El nom de la galeta o el camí no és vàlid.",
+  "ender.http.cookie_policy_invalid": "La política de galetes no és vàlida.",
+  "ender.http.cookie_security_invalid": "La galeta no coneix la política de seguretat requerida.",
+  "ender.http.exception_status_invalid": "Es requereix un estat d' error HTTP.",
+  "ender.http.problem_response_invalid": "La resposta d' error requereix un estat d' error HTTP i un títol.",
+  "ender.http.redirect_destination_invalid": "El destí de redirecció no és vàlid.",
+  "ender.http.redirect_status_invalid": "L' estat de redirecció no és vàlid.",
+  "ender.http.request_attribute_required": "Es requereix un nom d' atribut de sol· licitud.",
+  "ender.http.request_json_invalid": "El cos de sol·licitud conté un JSON no vàlid.",
+  "ender.http.request_json_structure": "El cos de peticions ha de ser un objecte o matriu JSON.",
+  "ender.http.request_target_invalid": "El mètode de sol· licitud o ruta no és vàlid.",
+  "ender.http.response_header_invalid": "Una capçalera de resposta no és vàlida.",
+  "ender.http.response_status_invalid": "L' estat de la resposta no és vàlid."
+}

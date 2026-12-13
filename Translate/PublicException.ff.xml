@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Mo Di Mi Do Fr Sa So</text>
+  <text key="ender.http.access_denied">Hunde</text>
+  <text key="ender.http.cookie_lifetime_invalid">« Cookie» – «Cookie» – «Cookie» – «Cookie» – «Cookie» – «Cookie» – «Cookie» – «Cookie» – «Cookie» – «Cookie» – «Cookie» – «Cookie» – «Cookie» – «Cookie» – «Cookie» – «Cookie» – «Cookie» – «Cookie» – «Cookie» – «Cookie» – «Cookie» – «Cookie» – «Cookie» – «Cookie» – «Cookie» – «Cookie</text>
+  <text key="ender.http.cookie_name_or_path_invalid">« Cookie» / « Cookie» / « Cookie» / « Cookie» / « Cookie» / « Cookie» / « Cookie» / « Cookie» / « Cookie» / « Cookie» / « Cookie» / « Cookie»</text>
+  <text key="ender.http.cookie_policy_invalid">« Cookie Policy» – «Cookie Policy» – «Cookie Policy» – «Cookie Policy» – «Cookie Policy» – «Cookie Policy» – «Cookie Policy» – «Cookie Policy» – «Cookie Policy» – «Cookie Policy» – «Cookie Policy» – «Cookie Policy» – «Cookie Policy» – «Cookie Policy» – «Cookie Policy» – «Cookie Policy» – «Cookie Policy» – «Cookie Policy» – «Cookie Policy» – «Cookie Policy» – «Cookie Policy» – «Cook</text>
+  <text key="ender.http.cookie_security_invalid">Cookie no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no</text>
+  <text key="ender.http.exception_status_invalid">HTTP error status.</text>
+  <text key="ender.http.problem_response_invalid">HTTP error response requires a HTTP error status and a title.</text>
+  <text key="ender.http.redirect_destination_invalid">Mo, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do.</text>
+  <text key="ender.http.redirect_status_invalid">Mo, Do, Do, Do, Do, Do, Do, Do, Do.</text>
+  <text key="ender.http.request_attribute_required">Mo, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do!</text>
+  <text key="ender.http.request_json_invalid">Mo, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do.</text>
+  <text key="ender.http.request_json_structure">Mo, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do.</text>
+  <text key="ender.http.request_target_invalid">Mo, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do.</text>
+  <text key="ender.http.response_header_invalid">Mo, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do.</text>
+  <text key="ender.http.response_status_invalid">Mo, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do!</text>
+</translations>

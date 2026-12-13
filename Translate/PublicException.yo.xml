@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Iṣakoso ti wa ni</text>
+  <text key="ender.http.access_denied">Iṣakoso ni ibamu</text>
+  <text key="ender.http.cookie_lifetime_invalid">Ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">Awọn aṣayan ti cookie ati awọn aṣayan ti cookie ni aṣayan.</text>
+  <text key="ender.http.cookie_policy_invalid">Ti o dara julọ ti cookies ni ibamu.</text>
+  <text key="ender.http.cookie_security_invalid">Ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba.</text>
+  <text key="ender.http.exception_status_invalid">O ti wa ni a HTTP error status.</text>
+  <text key="ender.http.problem_response_invalid">Iṣakoso iṣakoso iṣakoso iṣakoso iṣakoso iṣakoso iṣakoso iṣakoso iṣakoso iṣakoso iṣakoso iṣakoso iṣakoso iṣakoso.</text>
+  <text key="ender.http.redirect_destination_invalid">Iṣakoso iṣakoso ni ibamu.</text>
+  <text key="ender.http.redirect_status_invalid">Iṣakoso ti iṣakoso ni iṣakoso.</text>
+  <text key="ender.http.request_attribute_required">O ti wa ni a ti wa ni a ti wa ni a ti wa ni a ti wa ni a ti wa ni a ti wa.</text>
+  <text key="ender.http.request_json_invalid">Iṣakoso iṣakoso ni iṣakoso iṣakoso JSON.</text>
+  <text key="ender.http.request_json_structure">Awọn ọja ti o wa ni a JSON ọja tabi array.</text>
+  <text key="ender.http.request_target_invalid">Awọn ọna tabi ọna ti o wa ni ibamu ni ibamu.</text>
+  <text key="ender.http.response_header_invalid">Awọn aṣayan aṣayan aṣayan ni aṣayan aṣayan.</text>
+  <text key="ender.http.response_status_invalid">Ni ibamu ni ibamu ni ibamu.</text>
+</translations>

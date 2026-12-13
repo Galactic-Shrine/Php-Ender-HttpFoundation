@@ -1,0 +1,18 @@
+{
+  "ender.http.request_failed": "İstek Başarısızlık İstedi",
+  "ender.http.access_denied": "Erişim reddedildi",
+  "ender.http.cookie_lifetime_invalid": "Kurabiye süresi geçersizdir.",
+  "ender.http.cookie_name_or_path_invalid": "kurabiye adı veya yolu geçersizdir.",
+  "ender.http.cookie_policy_invalid": "kurabiye politikası geçersizdir.",
+  "ender.http.cookie_security_invalid": "Kurabiye gerekli güvenlik politikasıyla karşılaşmaz.",
+  "ender.http.exception_status_invalid": "HTTP hatası statüsü gereklidir.",
+  "ender.http.problem_response_invalid": "Hata cevabı HTTP hata durumu ve bir başlık gerektirir.",
+  "ender.http.redirect_destination_invalid": "yönlendirme hedefi geçersizdir.",
+  "ender.http.redirect_status_invalid": "Yönlendirme durumu geçersizdir.",
+  "ender.http.request_attribute_required": "Bir istek özelliği adı gereklidir.",
+  "ender.http.request_json_invalid": "İstek gövdesi geçersiz JSON içerir.",
+  "ender.http.request_json_structure": "İstek vücudu JSON nesnesi veya dizi olmalıdır.",
+  "ender.http.request_target_invalid": "İstek yöntemi veya yol geçersizdir.",
+  "ender.http.response_header_invalid": "Bir yanıt başlığı geçersizdir.",
+  "ender.http.response_status_invalid": "Yanıt durumu geçersizdir."
+}

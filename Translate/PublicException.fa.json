@@ -1,0 +1,18 @@
+{
+  "ender.http.request_failed": "درخواست شکست",
+  "ender.http.access_denied": "دسترسی به Denied",
+  "ender.http.cookie_lifetime_invalid": "طول عمر کوکی بی اعتبار است.",
+  "ender.http.cookie_name_or_path_invalid": "نام کوکی یا مسیر بی اعتبار است.",
+  "ender.http.cookie_policy_invalid": "سیاست کوکی بی اعتبار است.",
+  "ender.http.cookie_security_invalid": "کوکی سیاست امنیتی مورد نیاز را برآورده نمی کند.",
+  "ender.http.exception_status_invalid": "وضعیت خطای HTTP مورد نیاز است.",
+  "ender.http.problem_response_invalid": "پاسخ خطا نیاز به یک وضعیت خطای HTTP و عنوان دارد.",
+  "ender.http.redirect_destination_invalid": "مقصد تغییر مسیر بی اعتبار است.",
+  "ender.http.redirect_status_invalid": "وضعیت تغییر مسیر بی اعتبار است.",
+  "ender.http.request_attribute_required": "یک نام ویژگی درخواست مورد نیاز است.",
+  "ender.http.request_json_invalid": "بدنه درخواست شامل JSON نامعتبر است.",
+  "ender.http.request_json_structure": "بدنه درخواست باید یک شی یا آرایه JSON باشد.",
+  "ender.http.request_target_invalid": "روش درخواست یا مسیر بی اعتبار است.",
+  "ender.http.response_header_invalid": "یک هدر پاسخ بی اعتبار است.",
+  "ender.http.response_status_invalid": "وضعیت پاسخ بی اعتبار است."
+}

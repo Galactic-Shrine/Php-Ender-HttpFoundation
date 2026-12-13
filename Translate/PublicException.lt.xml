@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Noun, name of the user action</text>
+  <text key="ender.http.access_denied">Prieiga atmesta</text>
+  <text key="ender.http.cookie_lifetime_invalid">Slapuko galiojimo laikas netinkamas.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">Slapuko pavadinimas arba kelias yra neteisingas.</text>
+  <text key="ender.http.cookie_policy_invalid">Slapukų politika netinkama.</text>
+  <text key="ender.http.cookie_security_invalid">Slapukas neatitinka saugumo politikos reikalavimų.</text>
+  <text key="ender.http.exception_status_invalid">HTTP klaidos būsena yra būtina.</text>
+  <text key="ender.http.problem_response_invalid">Klaidų atsakas reikalauja HTTP klaidos būsenos ir pavadinimo.</text>
+  <text key="ender.http.redirect_destination_invalid">Kreiptis į kitą vietą yra netinkama.</text>
+  <text key="ender.http.redirect_status_invalid">Kreipimosi būsena yra netinkama.</text>
+  <text key="ender.http.request_attribute_required">Noun, name of the user action</text>
+  <text key="ender.http.request_json_invalid">Prašančiojoje institucijoje yra neteisingas JSON.</text>
+  <text key="ender.http.request_json_structure">Prašančioji institucija turi būti JSON objektas arba masyvas.</text>
+  <text key="ender.http.request_target_invalid">NAME OF TRANSLATORS</text>
+  <text key="ender.http.response_header_invalid">@ info: whatsthis</text>
+  <text key="ender.http.response_status_invalid">@ info: whatsthis</text>
+</translations>

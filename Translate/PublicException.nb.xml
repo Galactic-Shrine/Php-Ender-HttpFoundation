@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Forespørselen mislyktes</text>
+  <text key="ender.http.access_denied">Adgang nektet</text>
+  <text key="ender.http.cookie_lifetime_invalid">Informasjonskapselens levetid er ugyldig.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">Navnet på informasjonskapslene eller stien er ugyldig.</text>
+  <text key="ender.http.cookie_policy_invalid">Informasjonskapselpolitikken er ugyldig.</text>
+  <text key="ender.http.cookie_security_invalid">Informasjonskapselen oppfyller ikke den nødvendige sikkerhetspolitikken.</text>
+  <text key="ender.http.exception_status_invalid">Det kreves en HTTP-feilstatus.</text>
+  <text key="ender.http.problem_response_invalid">Feilsvaret krever en HTTP-feilstatus og tittel.</text>
+  <text key="ender.http.redirect_destination_invalid">Omdirigeringsdestinasjonen er ugyldig.</text>
+  <text key="ender.http.redirect_status_invalid">Omdirigeringsstatusen er ugyldig.</text>
+  <text key="ender.http.request_attribute_required">Et navn på forespørselsattributt kreves.</text>
+  <text key="ender.http.request_json_invalid">Forespørselsorganet inneholder ugyldig JSON.</text>
+  <text key="ender.http.request_json_structure">Forespørselsorganet må være et JSON-objekt eller -arrangement.</text>
+  <text key="ender.http.request_target_invalid">Forespørselsmetoden eller banen er ugyldig.</text>
+  <text key="ender.http.response_header_invalid">Et responshode er ugyldig.</text>
+  <text key="ender.http.response_status_invalid">Svarstatusen er ugyldig.</text>
+</translations>

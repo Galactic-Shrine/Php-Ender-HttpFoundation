@@ -1,0 +1,18 @@
+{
+  "ender.http.request_failed": "נאכן נאכן נאכן נאכן",
+  "ender.http.access_denied": "נייַך נייַך",
+  "ender.http.cookie_lifetime_invalid": "דער קוקי איז אַ קוואלינט.",
+  "ender.http.cookie_name_or_path_invalid": "דער שם או שביל איז אפקט.",
+  "ender.http.cookie_policy_invalid": "די קובייקט איז אפקטיבי.",
+  "ender.http.cookie_security_invalid": "די קובייקט איז לא עומד באקראן מדיניות אבטחה.",
+  "ender.http.exception_status_invalid": "אַ HTTP שגיאה סטאַטיע איז נדרש.",
+  "ender.http.problem_response_invalid": "די שגיאה ענטפער דורש אַ HTTP שגיאה מצב און אַ כותרת.",
+  "ender.http.redirect_destination_invalid": "דער דיקטע דיקטע אין פוגע.",
+  "ender.http.redirect_status_invalid": "די מעגדיט איז אפקט.",
+  "ender.http.request_attribute_required": "דעריבער איז דעריבער דעריבער.",
+  "ender.http.request_json_invalid": "דער טעלעפאָנירן אַלאַבלע JSON.",
+  "ender.http.request_json_structure": "די ביקוש גוף חייב להיות א JSON אובייקט או ראַרי.",
+  "ender.http.request_target_invalid": "דער שיטה או שביל איז אפקט.",
+  "ender.http.response_header_invalid": "די כותרת תגובה אין פוגע.",
+  "ender.http.response_status_invalid": "די ענטפער איז אין פאַנטפער."
+}

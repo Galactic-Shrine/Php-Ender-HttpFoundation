@@ -1,0 +1,18 @@
+{
+  "ender.http.request_failed": "İsteyizdi",
+  "ender.http.access_denied": "Aksizdan bo‘di",
+  "ender.http.cookie_lifetime_invalid": "Cookie'nin ömür bo‘zadi va‘zadi.",
+  "ender.http.cookie_name_or_path_invalid": "Cookie'nin adı ya koʻyʻyʻyʻyʻyʻyʻyʻyʻyʻyʻy.",
+  "ender.http.cookie_policy_invalid": "Cookie politikat bilan valib.",
+  "ender.http.cookie_security_invalid": "Cookie'nin va'qiziziziziziziziziziziziz.",
+  "ender.http.exception_status_invalid": "Bir HTTP error status va‘zadi.",
+  "ender.http.problem_response_invalid": "Bir HTTP error status və bir baştadi va‘zadi.",
+  "ender.http.redirect_destination_invalid": "Tariftir bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan.",
+  "ender.http.redirect_status_invalid": "U'qizga bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan.",
+  "ender.http.request_attribute_required": "Bir isnami isnami isnami isnami isnami isnami.",
+  "ender.http.request_json_invalid": "U'qotni bilan bilan bilan bilan bilan bilan bilan bilan qotni.",
+  "ender.http.request_json_structure": "U'qotni o'qotni o'qotni o'qotni o'qotni o'qotni o'qotni o'qotni o'qotni o'qotni o'qotni o'qotni o'qotni o'qotni o'qotni o'qotni o'qotni o'qotni o'qotni o'qotni o'qotni o'qotni o'qotni o'qotni o'qotni o'",
+  "ender.http.request_target_invalid": "Yiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiy",
+  "ender.http.response_header_invalid": "Reaksiyat bir başlar valib.",
+  "ender.http.response_status_invalid": "Reaksiyat bilan bilan valib."
+}

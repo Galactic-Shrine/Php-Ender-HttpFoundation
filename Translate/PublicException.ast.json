@@ -1,0 +1,18 @@
+{
+  "ender.http.request_failed": "La demanda ye fallida",
+  "ender.http.access_denied": "Accesu negáu",
+  "ender.http.cookie_lifetime_invalid": "La duración de la cookie ye invalida.",
+  "ender.http.cookie_name_or_path_invalid": "El nome o ruta de la cookie ye invalida.",
+  "ender.http.cookie_policy_invalid": "La política de cookies ye invalida.",
+  "ender.http.cookie_security_invalid": "La cookie nun cumple la política de seguridá requerida.",
+  "ender.http.exception_status_invalid": "Un error HTTP ye necesariu.",
+  "ender.http.problem_response_invalid": "La respuesta d'error requieren un estatus d'error HTTP y un títulu.",
+  "ender.http.redirect_destination_invalid": "El destín de redirigción ye invalida.",
+  "ender.http.redirect_status_invalid": "El estatus de redirigción ye inadecuáu.",
+  "ender.http.request_attribute_required": "El nome de l'atribución ye necesariu.",
+  "ender.http.request_json_invalid": "El cuerpu de la solicitud contién JSON inadecuáu.",
+  "ender.http.request_json_structure": "El cuerpu de solicitud debe ser un objetu o array JSON.",
+  "ender.http.request_target_invalid": "El procedimientu o ruta de la solicitud ye invalida.",
+  "ender.http.response_header_invalid": "Un xefe de respuesta ye invalida.",
+  "ender.http.response_status_invalid": "El estatus de respuesta ye inadecuáu."
+}

@@ -1,0 +1,18 @@
+{
+  "ender.http.request_failed": "अनुरोध असफल",
+  "ender.http.access_denied": "अस्वीकार",
+  "ender.http.cookie_lifetime_invalid": "यो मूल्य विगतको अवधि अयोग्य हो ।",
+  "ender.http.cookie_name_or_path_invalid": "कुम्भ- बढी खर्च हुनेछ, व्यर्थमा खर्च हुनेछ ।",
+  "ender.http.cookie_policy_invalid": "कुकीकरण नीति अयोग्य छ ।",
+  "ender.http.cookie_security_invalid": "यो मामला हुनेछ, उदाहरणका लागि, यदि एक लेनदेन एक पतिबाट ऋण को हस्तांतरण को मांग गर्नेछ।",
+  "ender.http.exception_status_invalid": "एचटीटीपी त्रुटिको स्थिति आवश्यक छ ।",
+  "ender.http.problem_response_invalid": "त्रुटि प्रतिक्रियाको आवश्यकता एक HTTP त्रुटि स्थिति र एक शीर्षक हो।",
+  "ender.http.redirect_destination_invalid": "रिसको उद्देश्य अयोग्य छ ।",
+  "ender.http.redirect_status_invalid": "रिसोर्टको स्थिति अयोग्य छ ।",
+  "ender.http.request_attribute_required": "एक अनुरोध अनुदान नाम आवश्यक छ ।",
+  "ender.http.request_json_invalid": "जहाँ इन्फेक्सन भएको त्यहाँ लसुनको तेल लगाउनुपर्छ ।",
+  "ender.http.request_json_structure": "जहाँ इन्फेक्सन भएको त्यहाँ लसुनको तेल लगाउनुपर्छ ।",
+  "ender.http.request_target_invalid": "अनुरोधका विधि या मार्ग अभाव छ ।",
+  "ender.http.response_header_invalid": "प्रश्नको उत्तर अयोग्य हो ।",
+  "ender.http.response_status_invalid": "प्रतिक्रियाको स्थिति अभाव छ ।"
+}

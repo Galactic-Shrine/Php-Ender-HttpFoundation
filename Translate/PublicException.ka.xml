@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">მოთხოვნილება არ გაკეთებულა</text>
+  <text key="ender.http.access_denied">მიმოხილვა არასამთავრობო</text>
+  <text key="ender.http.cookie_lifetime_invalid">Cookie-ის სიცოცხლე არ არის invalid.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">Cookie სახელი ან ტრანსპორტი არასოდეს არასოდეს არასოდეს არასოდეს არასოდეს.</text>
+  <text key="ender.http.cookie_policy_invalid">Cookie რეგისტრაციის გარეშე არასამთავრობო.</text>
+  <text key="ender.http.cookie_security_invalid">Cookie არ შეგიძლიათ გააკეთოთ მოთხოვნილი უსაფრთხოების პროცესორი.</text>
+  <text key="ender.http.exception_status_invalid">HTTP error status-ის გამოცდილება საჭიროა.</text>
+  <text key="ender.http.problem_response_invalid">პასუხი პასუხი პასუხი პასუხი პასუხი პასუხი პასუხი პასუხი პასუხი პასუხი პასუხი პასუხი პასუხი პასუხი</text>
+  <text key="ender.http.redirect_destination_invalid">გამოგზავნილია: 16 Jul, 2017 · პროფილი · პირადი მიმოწერა · ჩატი · ჩატი · ელფოსტა</text>
+  <text key="ender.http.redirect_status_invalid">გამოგზავნილია: 16 Jul, 2017 · პროფილი · პირადი მიმოწერა · ჩატი · ჩატი · ელფოსტა</text>
+  <text key="ender.http.request_attribute_required">მოთხოვნილება მოთხოვნილება მოთხოვნილება მოთხოვნილება მოთხოვნილება მოთხოვნილება მოთხოვნილება მოთხოვნილება მოთხოვნილება მოთხოვნილება მოთხოვნილება მოთხოვნილება</text>
+  <text key="ender.http.request_json_invalid">გამოგზავნილია: 16 May 2018, 14:44 #517617 · პროფილი · პირადი მიმოწერა · ჩატი · ელფოსტა</text>
+  <text key="ender.http.request_json_structure">The request body must be a JSON object or array (გამარჯვებული JSON ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგი</text>
+  <text key="ender.http.request_target_invalid">გამოგზავნილია: 16 May 2018, 14:44 #517417 · პროფილი · პირადი მიმოწერა · ჩატი · ელფოსტა</text>
+  <text key="ender.http.response_header_invalid">პასუხია აქ პასუხია აქ პასუხია აქ პასუხია აქ პასუხია აქ პასუხია აქ</text>
+  <text key="ender.http.response_status_invalid">პასუხისმგებლობის მდგომარეობა არასოდეს შეუძლია.</text>
+</translations>

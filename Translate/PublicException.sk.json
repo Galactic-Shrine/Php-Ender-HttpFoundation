@@ -1,0 +1,18 @@
+{
+  "ender.http.request_failed": "Požiadavka zlyhala",
+  "ender.http.access_denied": "Prístup zamietnutý",
+  "ender.http.cookie_lifetime_invalid": "Životnosť súborov cookie je neplatná.",
+  "ender.http.cookie_name_or_path_invalid": "Názov alebo cesta cookie je neplatná.",
+  "ender.http.cookie_policy_invalid": "Politika cookie je neplatná.",
+  "ender.http.cookie_security_invalid": "Súbor cookie nespĺňa požadovanú bezpečnostnú politiku.",
+  "ender.http.exception_status_invalid": "Vyžaduje sa stav chyby HTTP.",
+  "ender.http.problem_response_invalid": "Chybová odpoveď vyžaduje stav chyby HTTP a titulok.",
+  "ender.http.redirect_destination_invalid": "Cieľ presmerovania je neplatný.",
+  "ender.http.redirect_status_invalid": "Stav presmerovania je neplatný.",
+  "ender.http.request_attribute_required": "Vyžaduje sa názov atribútu žiadosti.",
+  "ender.http.request_json_invalid": "Orgán žiadosti obsahuje neplatné JSON.",
+  "ender.http.request_json_structure": "Orgánom žiadosti musí byť objekt alebo pole JSON.",
+  "ender.http.request_target_invalid": "Spôsob žiadosti alebo cesta je neplatná.",
+  "ender.http.response_header_invalid": "Záhlavie odpovede je neplatné.",
+  "ender.http.response_status_invalid": "Stav odpovede je neplatný."
+}

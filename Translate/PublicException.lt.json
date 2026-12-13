@@ -1,0 +1,18 @@
+{
+  "ender.http.request_failed": "Noun, name of the user action",
+  "ender.http.access_denied": "Prieiga atmesta",
+  "ender.http.cookie_lifetime_invalid": "Slapuko galiojimo laikas netinkamas.",
+  "ender.http.cookie_name_or_path_invalid": "Slapuko pavadinimas arba kelias yra neteisingas.",
+  "ender.http.cookie_policy_invalid": "Slapukų politika netinkama.",
+  "ender.http.cookie_security_invalid": "Slapukas neatitinka saugumo politikos reikalavimų.",
+  "ender.http.exception_status_invalid": "HTTP klaidos būsena yra būtina.",
+  "ender.http.problem_response_invalid": "Klaidų atsakas reikalauja HTTP klaidos būsenos ir pavadinimo.",
+  "ender.http.redirect_destination_invalid": "Kreiptis į kitą vietą yra netinkama.",
+  "ender.http.redirect_status_invalid": "Kreipimosi būsena yra netinkama.",
+  "ender.http.request_attribute_required": "Noun, name of the user action",
+  "ender.http.request_json_invalid": "Prašančiojoje institucijoje yra neteisingas JSON.",
+  "ender.http.request_json_structure": "Prašančioji institucija turi būti JSON objektas arba masyvas.",
+  "ender.http.request_target_invalid": "NAME OF TRANSLATORS",
+  "ender.http.response_header_invalid": "@ info: whatsthis",
+  "ender.http.response_status_invalid": "@ info: whatsthis"
+}

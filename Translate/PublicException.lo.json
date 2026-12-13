@@ -1,0 +1,18 @@
+{
+  "ender.http.request_failed": "ການຝຶກອົບຮົມ Failed",
+  "ender.http.access_denied": "ຄວາມຄິດເຫັນ",
+  "ender.http.cookie_lifetime_invalid": "ການປິ່ນປົວຂອງ cookies ແມ່ນບໍ່ຈໍາເປັນ.",
+  "ender.http.cookie_name_or_path_invalid": "ລະຫັດ QR ຂອງ cookie ແມ່ນ invalid.",
+  "ender.http.cookie_policy_invalid": "ລະບົບ cookie ແມ່ນບໍ່ມີ.",
+  "ender.http.cookie_security_invalid": "ການຄຸ້ມຄອງ cookies ແມ່ນບໍ່ມີຄຸນນະພາບຄຸນນະພາບຄຸນນະພາບຄຸນນະພາບ.",
+  "ender.http.exception_status_invalid": "ຄວາມຄິດເຫັນທີ່ HTTP Error Status",
+  "ender.http.problem_response_invalid": "ຄວາມຄິດເຫັນທີ່ ຄວາມຄິດເຫັນທີ່ ຄວາມຄິດເຫັນທີ່ HTTP Error Status ແລະ Title",
+  "ender.http.redirect_destination_invalid": "ການຝຶກອົບຮົມການຝຶກອົບຮົມແມ່ນ invalid.",
+  "ender.http.redirect_status_invalid": "ສະພາບອາກາດ redirect ແມ່ນ invalid.",
+  "ender.http.request_attribute_required": "ການຊອບແວການຊອບແວທີ່ຕ້ອງການ.",
+  "ender.http.request_json_invalid": "ການຝຶກອົບຮົມການຝຶກອົບຮົມມີ JSON invalid.",
+  "ender.http.request_json_structure": "ການຝຶກອົບຮົມການຝຶກອົບຮົມການຝຶກອົບຮົມການຝຶກອົບຮົມການຝຶກອົບຮົມການຝຶກອົບຮົມການຝຶກອົບຮົມການຝຶກອົບຮົມ JSON",
+  "ender.http.request_target_invalid": "ການຝຶກອົບຮົມການຝຶກອົບຮົມແລະການຝຶກອົບຮົມແມ່ນບໍ່ມີ.",
+  "ender.http.response_header_invalid": "ຄວາມຄິດເຫັນທີ່ Reaction Header ແມ່ນ invalid.",
+  "ender.http.response_status_invalid": "ສະພາບອາກາດການປິ່ນປົວແມ່ນ invalid."
+}

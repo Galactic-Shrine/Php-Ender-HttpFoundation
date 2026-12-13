@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">Ha fallat la petició</text>
+  <text key="ender.http.access_denied">S&#x27; ha denegat l&#x27; accés</text>
+  <text key="ender.http.cookie_lifetime_invalid">La vida de galeta no és vàlida.</text>
+  <text key="ender.http.cookie_name_or_path_invalid">El nom de la galeta o el camí no és vàlid.</text>
+  <text key="ender.http.cookie_policy_invalid">La política de galetes no és vàlida.</text>
+  <text key="ender.http.cookie_security_invalid">La galeta no coneix la política de seguretat requerida.</text>
+  <text key="ender.http.exception_status_invalid">Es requereix un estat d&#x27; error HTTP.</text>
+  <text key="ender.http.problem_response_invalid">La resposta d&#x27; error requereix un estat d&#x27; error HTTP i un títol.</text>
+  <text key="ender.http.redirect_destination_invalid">El destí de redirecció no és vàlid.</text>
+  <text key="ender.http.redirect_status_invalid">L&#x27; estat de redirecció no és vàlid.</text>
+  <text key="ender.http.request_attribute_required">Es requereix un nom d&#x27; atribut de sol· licitud.</text>
+  <text key="ender.http.request_json_invalid">El cos de sol·licitud conté un JSON no vàlid.</text>
+  <text key="ender.http.request_json_structure">El cos de peticions ha de ser un objecte o matriu JSON.</text>
+  <text key="ender.http.request_target_invalid">El mètode de sol· licitud o ruta no és vàlid.</text>
+  <text key="ender.http.response_header_invalid">Una capçalera de resposta no és vàlida.</text>
+  <text key="ender.http.response_status_invalid">L&#x27; estat de la resposta no és vàlid.</text>
+</translations>

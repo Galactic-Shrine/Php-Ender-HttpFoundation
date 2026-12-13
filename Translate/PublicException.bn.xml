@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.request_failed">অনুরোধ বিফল হয়েছে</text>
+  <text key="ender.http.access_denied">প্রবেশাধিকার প্রত্যাখ্যাত</text>
+  <text key="ender.http.cookie_lifetime_invalid">কুকি জীবন যাপন অবৈধ ।</text>
+  <text key="ender.http.cookie_name_or_path_invalid">কুকি অথবা পাথ- এর নাম বৈধ নয় ।</text>
+  <text key="ender.http.cookie_policy_invalid">কুকি পলিসি অবৈধ ।</text>
+  <text key="ender.http.cookie_security_invalid">কুকি প্রয়োজনীয় নিরাপত্তা নীতির সাথে পরিচিত নয়।</text>
+  <text key="ender.http.exception_status_invalid">একটি HTTP ত্রুটির অনুরোধ আবশ্যক।</text>
+  <text key="ender.http.problem_response_invalid">একটি HTTP ত্রুটির কারণে স্ট্যাটাস এবং শিরোনাম প্রয়োজন।</text>
+  <text key="ender.http.redirect_destination_invalid">গন্তব্যস্থল রূপে চিহ্নিত সামগ্রীর ধরন বৈধ নয়।</text>
+  <text key="ender.http.redirect_status_invalid">স্ট্যাটাস-র অবস্থা বৈধ নয়।</text>
+  <text key="ender.http.request_attribute_required">অনুরোধকৃত বৈশিষ্ট্যের নাম উল্লেখ করা আবশ্যক।</text>
+  <text key="ender.http.request_json_invalid">অনুরোধ করা দেহ মধ্যে অবৈধ JSON ।</text>
+  <text key="ender.http.request_json_structure">অনুরোধ করা দেহটি JSON অবজেক্ট অথবা অ্যারের একটি হতে হবে।</text>
+  <text key="ender.http.request_target_invalid">অনুরোধটি অবৈধ অথবা পথ ।</text>
+  <text key="ender.http.response_header_invalid">একটি হেডার সঠিক নয়।</text>
+  <text key="ender.http.response_status_invalid">অবস্থার প্রতিক্রিয়া বৈধ নয়।</text>
+</translations>

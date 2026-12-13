@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="bn" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.http.request_failed" xml:space="preserve"><source>Request Failed</source><target>অনুরোধ বিফল হয়েছে</target></trans-unit>
+      <trans-unit id="ender.http.access_denied" xml:space="preserve"><source>Access Denied</source><target>প্রবেশাধিকার প্রত্যাখ্যাত</target></trans-unit>
+      <trans-unit id="ender.http.cookie_lifetime_invalid" xml:space="preserve"><source>The cookie lifetime is invalid.</source><target>কুকি জীবন যাপন অবৈধ ।</target></trans-unit>
+      <trans-unit id="ender.http.cookie_name_or_path_invalid" xml:space="preserve"><source>The cookie name or path is invalid.</source><target>কুকি অথবা পাথ- এর নাম বৈধ নয় ।</target></trans-unit>
+      <trans-unit id="ender.http.cookie_policy_invalid" xml:space="preserve"><source>The cookie policy is invalid.</source><target>কুকি পলিসি অবৈধ ।</target></trans-unit>
+      <trans-unit id="ender.http.cookie_security_invalid" xml:space="preserve"><source>The cookie does not meet the required security policy.</source><target>কুকি প্রয়োজনীয় নিরাপত্তা নীতির সাথে পরিচিত নয়।</target></trans-unit>
+      <trans-unit id="ender.http.exception_status_invalid" xml:space="preserve"><source>An HTTP error status is required.</source><target>একটি HTTP ত্রুটির অনুরোধ আবশ্যক।</target></trans-unit>
+      <trans-unit id="ender.http.problem_response_invalid" xml:space="preserve"><source>The error response requires an HTTP error status and a title.</source><target>একটি HTTP ত্রুটির কারণে স্ট্যাটাস এবং শিরোনাম প্রয়োজন।</target></trans-unit>
+      <trans-unit id="ender.http.redirect_destination_invalid" xml:space="preserve"><source>The redirect destination is invalid.</source><target>গন্তব্যস্থল রূপে চিহ্নিত সামগ্রীর ধরন বৈধ নয়।</target></trans-unit>
+      <trans-unit id="ender.http.redirect_status_invalid" xml:space="preserve"><source>The redirect status is invalid.</source><target>স্ট্যাটাস-র অবস্থা বৈধ নয়।</target></trans-unit>
+      <trans-unit id="ender.http.request_attribute_required" xml:space="preserve"><source>A request attribute name is required.</source><target>অনুরোধকৃত বৈশিষ্ট্যের নাম উল্লেখ করা আবশ্যক।</target></trans-unit>
+      <trans-unit id="ender.http.request_json_invalid" xml:space="preserve"><source>The request body contains invalid JSON.</source><target>অনুরোধ করা দেহ মধ্যে অবৈধ JSON ।</target></trans-unit>
+      <trans-unit id="ender.http.request_json_structure" xml:space="preserve"><source>The request body must be a JSON object or array.</source><target>অনুরোধ করা দেহটি JSON অবজেক্ট অথবা অ্যারের একটি হতে হবে।</target></trans-unit>
+      <trans-unit id="ender.http.request_target_invalid" xml:space="preserve"><source>The request method or path is invalid.</source><target>অনুরোধটি অবৈধ অথবা পথ ।</target></trans-unit>
+      <trans-unit id="ender.http.response_header_invalid" xml:space="preserve"><source>A response header is invalid.</source><target>একটি হেডার সঠিক নয়।</target></trans-unit>
+      <trans-unit id="ender.http.response_status_invalid" xml:space="preserve"><source>The response status is invalid.</source><target>অবস্থার প্রতিক্রিয়া বৈধ নয়।</target></trans-unit>
+    </body>
+  </file>
+</xliff>
